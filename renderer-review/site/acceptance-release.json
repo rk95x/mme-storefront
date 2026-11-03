@@ -1,0 +1,48 @@
+{
+  "version": "0.1.32-mobile-adaptive-candidate",
+  "type": "PARTIAL_ACCEPTANCE_WITH_PRIVATE_REPORTING",
+  "fullJourney": false,
+  "containerAllocated": false,
+  "backendConnected": false,
+  "checkoutEnabled": false,
+  "emailEnabled": true,
+  "managerAvailable": false,
+  "viewer": "Approved mount v3, Bee298 three-metal scope only; GBL3/GW3 pending",
+  "preservedCandidate": "29692b4d084b47bfca0cda4e60aef9f9946cf4e1",
+  "materialLocks": [
+    "Gold D1 x4",
+    "Silver S-2 x4",
+    "Rose R-depth-2 +16%",
+    "GBL3 1.0.0 retained",
+    "GW3 1.0.0 retained"
+  ],
+  "testing": {
+    "schema": "mme.acceptance/1.0",
+    "build": "8ee8e4db679525c595f29516eb6283780fe6c3cb29fa18d1f796ec27678cf11b",
+    "reporting": "Pages Function + isolated D1; owner authentication required",
+    "codexAutoDelivery": false,
+    "privateImageFeedback": true,
+    "release": "0.1.32-mobile-adaptive-candidate"
+  },
+  "intelligence": {
+    "schema": "mme.intelligence/1",
+    "dataset": "TEST",
+    "quality": "SHADOW_ONLY"
+  },
+  "emailScope": "configured-owner-test-inbox",
+  "savedRecovery": true,
+  "customerIntegration": {
+    "catalogueDesigns": 35,
+    "publishedSizeVariants": 70,
+    "firstVisitWelcome": true,
+    "finalCataloguePhotography": false,
+    "checkout": false,
+    "turboUpdate": false
+  },
+  "primaryPresentation": {
+    "style": "standalone-studio",
+    "styleHash": "4c596e12dbb51571995261e9a0fba039a02484fbd6a7c594f7abaa5e8b959689",
+    "completeStartingDesigns": 35,
+    "startingColourways": 2
+  }
+}

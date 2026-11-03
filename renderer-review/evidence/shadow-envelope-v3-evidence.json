@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-27T13:23:37.535Z",
+  "schema": "mme-visual-shadow-envelope-v3",
+  "envelopeKey": "192dbed380e8958ad6ef3c2643bb8f2d864b2c64ceb607ffb8b9219c85c825e4",
+  "source": "new-bee-42",
+  "independentComparisons": [
+    "new-bee-43",
+    "new-tree-44"
+  ],
+  "evidenceSHA256": {
+    "geometryProof": "8074ec0eab3d8d6f962326c148e63157c20c826d9d491a21e8c4695bddfa7a51",
+    "rawComparison": "5e6f6d18f2b41e8b0b0549ae71f06f5c2a96c7a9452fccad29169dde17ff7566",
+    "appearanceComparison": "8324e7b81558f683adbcf441d0f3ea89f7c46515535aa627a3a794bd9af8dbd9",
+    "visualReview": "22ed46e12446bea9a934861c967bd5c4bc3f2d1c5ec345ece9b8e18a85c8df03",
+    "crossDesignGeometryProof": "970ffef1a90de813d9a4205c386063991457f8f5ebe057152b29240265cfa6c3",
+    "crossDesignAppearanceComparison": "bec6324051659cf5208469cd283d391b38001ba464f7cdfa16bd839f30b54b15",
+    "crossDesignVisualReview": "4e8102d4839876c6af23ce08021521b275627d3a78f738a78b46b9c033aae05e"
+  },
+  "change": "Only productVersionId removed after actual canonical physical-envelope proof. Other full dependencies remain.",
+  "limits": [
+    "ADHESIVE only",
+    "convex matching outer walls",
+    "closed unperforated backing",
+    "unchanged full lighting/environment/receiver/sampling",
+    "not bit-identical; maximum one channel step in tested finished images",
+    "no physical-phone acceptance",
+    "no per-word exact-cache write"
+  ]
+}

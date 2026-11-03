@@ -1,0 +1,140 @@
+{
+  "at": "2026-10-27T15:01:06.687Z",
+  "revision": "s24-startup-1",
+  "viewerBuild": "8ee8e4db679525c595f29516eb6283780fe6c3cb29fa18d1f796ec27678cf11b",
+  "viewerFilesUnchanged": [
+    {
+      "file": "mobile-adaptive-v032/adaptive-policy.mjs",
+      "sha256": "8da9065220e3512e40591209074f0050751acc8cffd241686e3e269295c5f342"
+    },
+    {
+      "file": "mobile-adaptive-v032/gpu-product.mjs",
+      "sha256": "080d53d3e86831d5d42b5f6b281ef10c95f27ce6edd654cb1ad519f837921df3"
+    },
+    {
+      "file": "weekend/app.js",
+      "sha256": "dad5e5223b035792196f0d7c817c64da869ba5fefbd7d18c6a6c4f0c479c5678"
+    },
+    {
+      "file": "testing/release.json",
+      "sha256": "6d783f55801e08c30f1baa309ec0f4e31710f5a1c953611c004a7ce5811ff3c6"
+    },
+    {
+      "file": "acceptance-release.json",
+      "sha256": "f18cfbcfb5234adf0978a3b9acd5acdc4c93651964d1b3ba842296bb94edf44e"
+    }
+  ],
+  "instrumentationFiles": {
+    "_worker.js": "8cd25c4e38f2f2e3a73f6031cd65de90f8bd8932880a03d900835f21c632be8c",
+    "startup-collector.mjs": "ffc6c3be2adc86254c45851f5a91e9352939f774b0584f68d44d2614ba01bf75",
+    "weekend/mobile-review.mjs": "0edd4013c33ddcd29056e271c8c2ce33bbd86f3e667988b5044591910070f8d3",
+    "weekend/startup-check.mjs": "595194d10b0bd6a8cdd28f05395da82d5908deb7c3e18fefb892f432c69bb5fb",
+    "weekend/bootstrap.js": "c19245bdb1b7e838ecde28de57904129a1276c0b9a16c02a1038780932982844",
+    "mobile-adaptive-v032/exact-shadow-cache.mjs": "1da85638deb287f651e9020bf079bda2f9c5408ff301b8f00089b0b300c0be0b",
+    "mobile-adaptive-v032/gpu-ready.mjs": "e97181aea5fd376d3ddac1510de7251ad324f9ad48dd33a2e6c7f84f99b0b2b3",
+    "mobile-adaptive-v032/environment-client.mjs": "70974053b28456ae5c222194996a9d529220354d7ba93a51af9d8a81238d9b37",
+    "development-collector.mjs": "0cf2d76ac0943776513235acfa3565ccebea194551b028c9b76a854dd07af800"
+  },
+  "branch": "mobile-adaptive-v032-review",
+  "scope": "Verified normal-button recorder unchanged. Startup optimisation v1 changes exact shadow caching, GPU wait scheduling, canonical geometry reuse, environment readiness and context preparation; approved recipes and manufacturing geometry unchanged. Remote visual verification pending.",
+  "bootstrapOriginalSHA256": "1c3d6331493a34c7df8b65c26ca7f249c90ff4376e6e814f356eb94c9b998d8d",
+  "clientRevision": "normal-button-3",
+  "instrumentedViewerFiles": [
+    {
+      "file": "mobile-adaptive-v032/driver.mjs",
+      "sha256": "753b94d1e3dcb4d1a08dee29bfb8ddf307bbb2d9fa4e43d138ddeb9a1ea42ebb",
+      "originalSHA256": "d0a43652d0d56ac4397b38e7426a1f0009012d656c106decbc463db10f98542c"
+    },
+    {
+      "file": "mobile-adaptive-v032/telemetry.mjs",
+      "sha256": "f9d53c515d74c948a67190bf71075cfaf9159eba1e883b67d789a63a4670a208",
+      "originalSHA256": "a3b64b32db2cde713cf43de5b804b23abd13ff18bbeb3837696ce4db33f5e4e0"
+    },
+    {
+      "file": "mobile-adaptive-v032/live-adapter.js",
+      "sha256": "f15a6316dfd3dc82aeb355bad4fb41d58d5f88af290883dc3c8fbf4acaab2463",
+      "originalSHA256": "e9fd8fd510c39f3d17782e8575b08ec50ab6549a82d21a17abac408ad27d4323",
+      "reason": "startup-optimisation-v1; renderer operations preserved, cache/scheduling/instrumentation changed"
+    },
+    {
+      "file": "mobile-adaptive-v032/live-driver.js",
+      "sha256": "6ae98076884d5fa099ac946ea91bdbad1ba2abcf846f326377d988921a6dec41",
+      "originalSHA256": "47a898173e7a529ff9a6688e3058a2b94c763248978e7b550f0bc2d381d97792",
+      "reason": "startup-optimisation-v1; renderer operations preserved, cache/scheduling/instrumentation changed"
+    },
+    {
+      "file": "mobile-adaptive-v032/resources.mjs",
+      "sha256": "15b7503073cce4346488754822a52f7b036c4874222ea45c66c5b5187b602ae3",
+      "originalSHA256": "ea834d18bc7bb7e9cb0b4ee2612661be3f3126d61e08b4df0be87c93585d87cb",
+      "reason": "startup-optimisation-v1; renderer operations preserved, cache/scheduling/instrumentation changed"
+    },
+    {
+      "file": "mobile-adaptive-v032/still-app.js",
+      "sha256": "9db37e306a9bdfac5eacbb4a6552ad267a304979cd3b0cf3e22424bdff1132f6",
+      "originalSHA256": "c558cb33f04e50b9effba689150a2e8a9c77a6b65e33ad809f80378a4281c097",
+      "reason": "startup-optimisation-v1; renderer operations preserved, cache/scheduling/instrumentation changed"
+    },
+    {
+      "file": "weekend/browser-stills/renderer/geometry-worker.mjs",
+      "sha256": "c984dcabce071a9f0a52dffc8659f85186403161102f729cb865ab4faf38409e",
+      "originalSHA256": "2e7e3835329d951366ed97086fc7d4fe5942f0b1166645334981aa1de38c5c58"
+    },
+    {
+      "file": "mobile-adaptive-v032/catalogue.mjs",
+      "sha256": "f3f3aac3cfc58f15b236a4c78964320bbfc69e06b89cda9ca8c4d77538d7a61c",
+      "originalSHA256": "7af4ca2f109bcf5066d11a181a94a9ad1a0d7aa6b205d5dc15a2f5b1be785b8c",
+      "reason": "Isolated measured live-model operation; original photographic model remains intact"
+    },
+    {
+      "file": "mobile-adaptive-v032/runtime.mjs",
+      "sha256": "71cec3c650565cefc9d2fe976838df140e5f2f9339f95fd94b0b6d486bd793dc",
+      "originalSHA256": "8357590fa0bb650a3ef3df0be92f6d6225c0b465cf4f450c64d99e606af27ca5",
+      "reason": "Explicit QA-only general geometry GPU qualification; normal admission unchanged"
+    },
+    {
+      "file": "weekend/locked-viewer.js",
+      "sha256": "39aa1e212e1f9eb92a62017b2a0cd7c28280c2cc351d507f0f76f9be19a6f29a",
+      "originalSHA256": "d131ddd0aa53319ce885c515dbdd03c2597be51c4ae64414faa0984bff245411",
+      "reason": "Isolated candidate enables verified preparation choices through the existing normal customer button; pending resources require private QA invitation."
+    },
+    {
+      "file": "mobile-adaptive-v032/scene.html",
+      "sha256": "9640199bc4322442d63b56431d60b3e7b8711efa12823f76d425f40c57ba317c",
+      "originalSHA256": "2eb1f2e3efccd565a8f6ca3044b887576a95fabf4d264fe75aaac93153730506",
+      "reason": "Only modulepreload hints for existing unchanged live input bridge and existing scene module; no early execution or appearance change"
+    },
+    {
+      "file": "mobile-adaptive-v032/exact-draw-index.mjs",
+      "sha256": "60f4ba3198e57f9ef427b2daabe67d99527b74b6d7d4be1de13ca36d23f0af3d"
+    },
+    {
+      "file": "mobile-adaptive-v032/closed-backing-proof.mjs",
+      "sha256": "ecb9c58bed55261c10c08de44fed3e24ac36dee1b93fb9f5e9d08e622de163e8"
+    },
+    {
+      "file": "mobile-adaptive-v032/shadow-envelope.mjs",
+      "sha256": "10212f5a510e4dd0add20fb641c2d363eb4fa3890b58df714038bdd556e98202"
+    },
+    {
+      "file": "mobile-adaptive-v032/shadow-envelope-registry.mjs",
+      "sha256": "9339d851c33902d19f14a31214f7283d09fff95eb2217c3435c6e1da387e491a"
+    },
+    {
+      "file": "mobile-adaptive-v032/reuse-photo-geometry.mjs",
+      "sha256": "5a4eca0edbb7bca48a76bd164b5553c2bcee33c431f3d6421d73c1a23be11508"
+    },
+    {
+      "file": "mobile-adaptive-v032/mesh-validation-fast.mjs",
+      "sha256": "3d40131a1ea888aff59c3b40b9f3c17890554e0dc9c127ea3bc9d608b1785f30"
+    },
+    {
+      "file": "weekend/browser-stills.js",
+      "sha256": "bda03981c30ff7d2811d0ab6b64102b3211a7211633472ba88bf2f0adee9e7c1"
+    },
+    {
+      "file": "mobile-adaptive-v032/shadow-transport-prefetch.mjs",
+      "sha256": "e0aefc8af96a45c8d3f26de4fec33722432b50521afd0b1ce7d929a9039f9501"
+    }
+  ],
+  "optimisationRevision": "startup-optimisation-v1"
+}

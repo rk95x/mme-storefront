@@ -1,0 +1,18 @@
+{
+  "authority": "MME-DIRECT-OWNER-TEMPORARY-20261011",
+  "source": "Unchanged deployed backend temporary-commerce.mjs",
+  "amountMinor": 3999,
+  "currency": "GBP",
+  "priceKind": "TEMPORARY_OWNER_TEST_PRICE",
+  "skuPolicy": "Existing backend assigns registered SKU to each validated configuration on save",
+  "physicalReleaseAllowed": false,
+  "previewOnlyExceptions": [
+    "arch-house",
+    "OFFSET_HORIZONTAL_V1",
+    "OFFSET_SQUARE_V1",
+    "OFFSET_VERTICAL_V1",
+    "CONTOUR_ROUND_V1",
+    "CONTOUR_ARCH_V1",
+    "CONTOUR_CAPSULE_V1"
+  ]
+}

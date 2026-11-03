@@ -1,0 +1,13 @@
+// Documentation template only. No real account/database/project identifiers.
+// Use exclusively a separately provisioned review environment, never canonical bindings.
+{
+  "name": "mme-renderer-review-only",
+  "pages_build_output_dir": "../site",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [{
+    "binding": "TEST_REPORTS",
+    "database_name": "YOUR_SEPARATE_REVIEW_DATABASE",
+    "database_id": "REPLACE_WITH_SEPARATE_REVIEW_DATABASE_ID"
+  }]
+}

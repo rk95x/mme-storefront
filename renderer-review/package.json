@@ -1,0 +1,13 @@
+{
+  "name": "mme-renderer-review-snapshot",
+  "private": true,
+  "version": "0.1.32-review.49",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "verify": "node tools/verify-snapshot.mjs",
+    "test": "node --test tests/*.mjs",
+    "restore-assets": "node tools/restore-assets.mjs",
+    "serve:read-only": "node tools/serve-read-only.mjs"
+  }
+}

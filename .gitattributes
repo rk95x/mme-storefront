@@ -1,0 +1,2 @@
+# Preserve the captured runtime's exact served bytes on every platform.
+renderer-review/site/** -text

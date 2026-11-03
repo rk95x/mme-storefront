@@ -1,0 +1,17 @@
+{
+  "id": "customer-slim-branch-sage-cutwalls-20261018",
+  "cacheVersion": "77bb53afdbdd8c804bf2ad4af83e602edcf846a90806bfec871853c0a7bdeaa5",
+  "baseRendererSha256": "7052489197318a88d3f9fa4f9ed720d9785042c8e16cac4283c629c8ec84d1ea",
+  "canonicalAuthority": "40aae1d2e71f7b618b12066b177318a0a062e7e4a48e9272dd480b0b975b6645",
+  "ownerApprovedBase": "unreal-reference-study-01",
+  "cameraOnlyDelta": {
+    "yawBefore": 12,
+    "yawAfter": 6,
+    "elevation": 1.5
+  },
+  "capturePipelineHash": "77bb53afdbdd8c804bf2ad4af83e602edcf846a90806bfec871853c0a7bdeaa5",
+  "unaffectedCacheVersion": "13e1d7257115176041807694e96ec1571422a81e8c98864a5019511fc5592f37",
+  "materialCorrection": "Preserve approved gold highlight chroma 0.65. Increase neutral indirect irradiance from 0.6 to 2.0 on actual SG acrylic cut sidewalls through the existing diffuse BRDF. Mirror material, HDR, reflection sampling, camera, exposure, front faces and wall unchanged. Other acrylic finishes retain 0.6; genuine shadows retained. Explicitly invalidate the material program when installing the cut-wall shader.",
+  "defaultReflection": "V1",
+  "originalControlsSHA256": "7052489197318a88d3f9fa4f9ed720d9785042c8e16cac4283c629c8ec84d1ea"
+}

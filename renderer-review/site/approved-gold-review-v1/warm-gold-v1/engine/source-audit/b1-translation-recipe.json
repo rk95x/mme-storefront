@@ -1,0 +1,561 @@
+{
+  "schema": "b1-cycles-to-three-source-translation.v1",
+  "status": "SOURCE_BACKED_TRANSLATION_RECOMMENDATION_NOT_RENDER_VALIDATED",
+  "master": {
+    "path": "[preserved-local-source]/new.png",
+    "sha256": "db037eaca36a74852c66bbb76ef7c7e2d9bc0241419549ed1d0e61b44293b3a7",
+    "configuration": {
+      "family": "MR",
+      "productId": "botanical-bee",
+      "sizeId": "210",
+      "number": "57",
+      "address": "CEDAR LANE",
+      "face": "SG",
+      "back": "MG",
+      "fixing": "STANDOFF",
+      "scene": "approved-tall-bee",
+      "profile": "baseline-native",
+      "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+    }
+  },
+  "coordinateSystem": "Use Blender source XYZ/metres unchanged if the existing Three sign lies in XY with +Z facing camera. If using glTF Y-up geometry apply the same (x,y,z)->(x,z,-y) conversion to meshes, all light matrices, camera and environment; never mix conventions.",
+  "materials": {
+    "sageFace": {
+      "Base Color": [
+        0.25739631056785583,
+        0.29832902550697327,
+        0.12208651751279831,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.5,
+      "IOR": 1.4900000095367432,
+      "Specular IOR Level": 0.20000000298023224,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0,
+      "Coat Roughness": 0.11999999731779099,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "sageOuterPerimeter": {
+      "Base Color": [
+        0.1473190039396286,
+        0.1873166710138321,
+        0.07828831672668457,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.2199999988079071,
+      "IOR": 1.4900000095367432,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0,
+      "Coat Roughness": 0.07000000029802322,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "sageInternalApertureWalls": {
+      "Base Color": [
+        0.25739631056785583,
+        0.29832902550697327,
+        0.12208651751279831,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.11999999731779099,
+      "IOR": 1.4900000095367432,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0.18000000715255737,
+      "Coat Roughness": 0.029999999329447746,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "mirrorCoating": {
+      "Base Color": [
+        0.8999999761581421,
+        0.6600000262260437,
+        0.27000001072883606,
+        1
+      ],
+      "Metallic": 1,
+      "Roughness": 0.008999999612569809,
+      "IOR": 1.5,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0.3199999928474426,
+      "Coat Roughness": 0.008999999612569809,
+      "Coat IOR": 1.4900000095367432,
+      "Emission Strength": 0
+    },
+    "mirrorSubstrate": {
+      "Base Color": [
+        0.33000001311302185,
+        0.23000000417232513,
+        0.07500000298023224,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.10999999940395355,
+      "IOR": 1.4900000095367432,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0.1599999964237213,
+      "Coat Weight": 0.4000000059604645,
+      "Coat Roughness": 0.054999999701976776,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "hardware": {
+      "Base Color": [
+        0.5870163440704346,
+        0.47699978947639465,
+        0.24286681413650513,
+        1
+      ],
+      "Metallic": 1,
+      "Roughness": 0.25,
+      "IOR": 1.4900000095367432,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0.699999988079071,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0,
+      "Coat Roughness": 0.1599999964237213,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "wallBounceOnly": {
+      "Base Color": [
+        0.41999998688697815,
+        0.30000001192092896,
+        0.1599999964237213,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.8799999952316284,
+      "IOR": 1.5,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0,
+      "Coat Roughness": 0.029999999329447746,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    }
+  },
+  "lights": [
+    {
+      "name": "VD02 subtle door-edge downlight",
+      "locationMetres": [
+        -0.10000000149011612,
+        0.23100000619888306,
+        0.020999999716877937
+      ],
+      "rotationEulerRadians": [
+        -1.2248278856277466,
+        -0.6556957364082336,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "matrixWorldRows": [
+        [
+          0.7926239371299744,
+          0.5735839605331421,
+          -0.20675776898860931,
+          -0.10000000149011612
+        ],
+        [
+          0,
+          0.3391079008579254,
+          0.9407474994659424,
+          0.23100000619888306
+        ],
+        [
+          0.6097108721733093,
+          -0.7456589341163635,
+          0.2687850296497345,
+          0.020999999716877937
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "colorLinear": [
+        1,
+        0.7599999904632568,
+        0.47999998927116394
+      ],
+      "blenderPowerWatts": 0.09000000357627869,
+      "normalize": true,
+      "widthMetres": 0.04100000113248825,
+      "heightMetres": 0.017999999225139618,
+      "spreadRadians": 3.1415927410125732,
+      "castShadow": true,
+      "emissionDirection": "local -Z",
+      "threeRadianceNumericConvention": 38.81828094421718,
+      "conversionWarning": "This is a numeric relative scene-radiance convention P/(pi*area), not verified physical watts-to-lumens equivalence."
+    },
+    {
+      "name": "VD02 large neutral entrance daylight",
+      "locationMetres": [
+        -0.550000011920929,
+        0.44999998807907104,
+        0.6499999761581421
+      ],
+      "rotationEulerRadians": [
+        -0.45439839363098145,
+        -0.7145708799362183,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "matrixWorldRows": [
+        [
+          0.7553744912147522,
+          0.2876225411891937,
+          -0.5887976288795471,
+          -0.550000011920929
+        ],
+        [
+          0,
+          0.8985252380371094,
+          0.43892183899879456,
+          0.44999998807907104
+        ],
+        [
+          0.655293345451355,
+          -0.33155035972595215,
+          0.6787230968475342,
+          0.6499999761581421
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "colorLinear": [
+        1,
+        0.9850000143051147,
+        0.9700000286102295
+      ],
+      "blenderPowerWatts": 11,
+      "normalize": true,
+      "widthMetres": 0.5,
+      "heightMetres": 0.6499999761581421,
+      "spreadRadians": 3.1415927410125732,
+      "castShadow": true,
+      "emissionDirection": "local -Z",
+      "threeRadianceNumericConvention": 10.773565773700337,
+      "conversionWarning": "This is a numeric relative scene-radiance convention P/(pi*area), not verified physical watts-to-lumens equivalence."
+    },
+    {
+      "name": "VD02 gentle sky bounce",
+      "locationMetres": [
+        0.6499999761581421,
+        0.15000000596046448,
+        0.75
+      ],
+      "rotationEulerRadians": [
+        -0.15181586146354675,
+        0.7247788906097412,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "matrixWorldRows": [
+        [
+          0.7486460208892822,
+          -0.10026316344738007,
+          0.6553444862365723,
+          0.6499999761581421
+        ],
+        [
+          0,
+          0.9884980916976929,
+          0.15123336017131805,
+          0.15000000596046448
+        ],
+        [
+          -0.6629699468612671,
+          -0.11322025209665298,
+          0.7400351762771606,
+          0.75
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "colorLinear": [
+        0.9399999976158142,
+        0.9700000286102295,
+        1
+      ],
+      "blenderPowerWatts": 1.399999976158142,
+      "normalize": true,
+      "widthMetres": 0.699999988079071,
+      "heightMetres": 1,
+      "spreadRadians": 3.1415927410125732,
+      "castShadow": true,
+      "emissionDirection": "local -Z",
+      "threeRadianceNumericConvention": 0.6366197723675814,
+      "conversionWarning": "This is a numeric relative scene-radiance convention P/(pi*area), not verified physical watts-to-lumens equivalence."
+    }
+  ],
+  "world": {
+    "source": "[preserved-local-source]/veranda_8k.hdr",
+    "diffuse": {
+      "mappingEulerDegrees": [
+        90,
+        0,
+        100
+      ],
+      "strength": 0.55,
+      "saturation": 1
+    },
+    "glossy": {
+      "mappingEulerDegrees": [
+        58,
+        0,
+        100
+      ],
+      "strength": 0.55,
+      "saturation": 0.85
+    },
+    "selection": "Blender Light Path Is Glossy Ray; both branches share original source HDR. Old .4 saturation/.25 neutral blend/log lift nodes are disconnected.",
+    "translation": "Separate diffuse irradiance from the diffuse mapping and glossy radiance from the glossy mapping. Use PMREM for rough responses and source-sharp sampled mapped HDR for mirror at .009. Do not apply R01 or apply baked glossy-world-ue HDR to diffuse illumination. Coordinate details delegated to reflection source audit."
+  },
+  "camera": {
+    "type": "PERSP",
+    "lensMm": 95,
+    "sensorWidthMm": 36,
+    "yawDegrees": 24,
+    "pitchDegrees": 2.573,
+    "locationM": [
+      0.26349198818206787,
+      0.029111415147781372,
+      0.6018126606941223
+    ],
+    "targetM": [
+      0,
+      0,
+      0.009999999776482582
+    ],
+    "distanceM": 0.648473354894668,
+    "shift": [
+      -0.00010086864494951442,
+      -0.0072457455098629
+    ],
+    "frameBounds": [
+      0.11999999731779099,
+      0.9200000166893005,
+      0.23745837807655334,
+      0.7625415325164795
+    ],
+    "fitRule": "Class bounds; distance solved without physical scaling"
+  },
+  "display": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.30000001192092896,
+    "gamma": 1,
+    "linearExposureMultiplier": 0.8122523896446279,
+    "chromaPreservationMix": 0,
+    "lut": "Existing agx-reference-65.bin.gz is the same named transform but uses Blender4.5.3 OCIO and 65^3 half-float interpolation; B1 source was4.5.14. Byte identity is not established."
+  },
+  "background": {
+    "path": "[preserved-local-source]/entrance-plate.png",
+    "sha256": "b7a0296066f62bdb985f1469da022469bf971f2ecf9470b320844d68505fcba4",
+    "dimensions": [
+      1024,
+      1280
+    ],
+    "sourceImage": "[preserved-local-source]/warm_sandstone_entrance_with_modern_lighting.png",
+    "sourceImageSha256": "00d3c246920a9556e752acedd991feb74e1c61046939a7c744e4ba2f9734dafc",
+    "sourceToOutputHomography": [
+      [
+        1.272627834111512,
+        0.00989355962691874,
+        -185.12507146979056
+      ],
+      [
+        0.2181349217191925,
+        1.2147415368454013,
+        -229.848663823757
+      ],
+      [
+        0.00011359445778127075,
+        0.00001999051733820031,
+        1
+      ]
+    ],
+    "applyNewWarp": false
+  },
+  "shadow": {
+    "sourceReceiver": {
+      "name": "Entrance wall physical shadow catcher",
+      "type": "MESH",
+      "matrixWorldBlender": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "vertices": 4,
+      "triangles": 2,
+      "boundsMetres": [
+        [
+          -0.12484724074602127,
+          -1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "materials": [
+        "Buff receiver bounce only, never visible texture"
+      ],
+      "isShadowCatcher": true,
+      "visibleCamera": true,
+      "visibleGlossy": true
+    },
+    "sourceMaterial": {
+      "Base Color": [
+        0.41999998688697815,
+        0.30000001192092896,
+        0.1599999964237213,
+        1
+      ],
+      "Metallic": 0,
+      "Roughness": 0.8799999952316284,
+      "IOR": 1.5,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0,
+      "Anisotropic Rotation": 0,
+      "Transmission Weight": 0,
+      "Coat Weight": 0,
+      "Coat Roughness": 0.029999999329447746,
+      "Coat IOR": 1.5,
+      "Emission Strength": 0
+    },
+    "method": "Cycles physical shadow-catcher ratio, with direct occlusion plus indirect contribution. Standard Three RectAreaLight has no shadow support and standard ShadowMaterial is not this ratio.",
+    "translation": "Use actual source light rectangles for radiance. If retaining WebGL, compute a separate physically derived visibility/shadow ratio for those same rectangles and environment, including a disclosed approximation for indirect wall bounce; do not multiply a dark ShadowMaterial mask independently for four unrelated directional lights. Any direct-only ratio must be labelled approximate."
+  },
+  "composite": {
+    "source": "[preserved-local-source]/compose.py",
+    "lines": [
+      17,
+      27
+    ],
+    "formula": "sRGB(linear(AgX_product_sRGB) * alpha + linear(plate_sRGB) * shadow_RGB_ratio * (1-alpha))",
+    "product": "Transparent Cycles Combined PNG after AgX medium-high contrast and EV-.3; straight alpha",
+    "shadow": "RGB Shadow Catcher EXR/NPY linear ratio; do not tone-map it",
+    "plate": "Unchanged display-referred sRGB plate; do not apply scene AgX/exposure to it",
+    "output": "clip0..1, round255*x+.5,8-bitRGB"
+  },
+  "classifications": {
+    "sageFace": "Mix factor clamp((abs(worldNormal.z)-.72)/(.97-.72),0,1) chooses original darker perimeter versus satin face; geometry original normal drives this, before microscopic bump.",
+    "internalWalls": "Face-domain owner_internal_cut_wall = abs(polygon.normal.z)<.95 AND distance(polygon.center.xy millimetres, canonical APERTURE boundaries)<.115mm. Attribute then replaces original branch with internal polished material. Fixing bores and outer perimeter are excluded unless actually present in APERTURE geometry.",
+    "goldFront": "Mix factor clamp((worldNormal.z-.15)/(.85-.15),0,1), no abs(); +Z coating, other faces amber substrate."
+  },
+  "microstructure": {
+    "sage": {
+      "active": "Object-coordinate 3D FBM Noise Texture.001 -> Bump -> Sage satin face Normal",
+      "scale": 10000,
+      "detail": 2,
+      "roughness": 0.5799999833106995,
+      "lacunarity": 2,
+      "distortion": 0,
+      "bumpStrength": 0.11999999731779099,
+      "bumpDistanceMetres": 0.000001500000053056283,
+      "notActive": "Noise52->ColorRamp and Noise52->MapRange have no output connected to face BaseColor or Roughness. Do not invent visible grain or colour variation."
+    },
+    "hardware": {
+      "active": "Generated coordinates minus [.5,.5,.5]; cross with [0,0,1] supplies tangent. Z-axis ring Wave supplies Bump.",
+      "ringScale": 28,
+      "distortion": 0.05000000074505806,
+      "detail": 2,
+      "bumpStrength": 0.30000001192092896,
+      "bumpDistanceMetres": 0.000003000000106112566,
+      "anisotropy": 0.699999988079071
+    }
+  },
+  "implementation": {
+    "existingThree": "0.180.0",
+    "ltcUniforms": "[preserved-local-source]/RectAreaLightUniformsLib.js",
+    "ltcTextures": "[preserved-local-source]/RectAreaLightTexturesLib.js",
+    "initialization": "RectAreaLightUniformsLib.init()",
+    "sageThreeSpecularIntensity": 0.4,
+    "dielectricSpecularConvention": "Blender Specular IOR Level .5 is the full default Fresnel; .2 corresponds to factor .4. Other dielectric .5 levels map to1. Shader BRDF differences still remain.",
+    "noAddedGlobalLighting": true,
+    "removeBaselineOverrides": [
+      "R01 mirror environment",
+      "Sage blue .16",
+      "Sage roughness .34/.16 normal-only override",
+      "Sage specularIntensity1",
+      "75% diffuse environment desaturation",
+      "4 directional lights plus point and hemisphere substitutes",
+      "gold chroma preservation .5 and brass .25",
+      "brass [.83,.60,.27], roughness.2,anisotropy.55,envIntensity1.6",
+      "display-space canvas alpha composite",
+      "fixed 4:3 reference camera"
+    ]
+  },
+  "limits": [
+    "Native Three r180 rectangular LTC lights do not cast shadows. An exact Cycles catcher/bounce solution is not available as a drop-in Three material.",
+    "Three physical BRDF, low-roughness environment filtering, transmission and procedural microstructure are translations rather than byte-equivalent Cycles shaders.",
+    "Use one source-driven recipe. Do not add arbitrary face colour/lighting compensations or per-wording appearance settings.",
+    "Historical edge AOV was empty because its aov_name was not bound; its values are not evidence for pixel classification. The actual material attribute and graph are source evidence."
+  ]
+}

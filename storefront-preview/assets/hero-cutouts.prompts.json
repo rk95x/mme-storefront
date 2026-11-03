@@ -1,0 +1,21 @@
+{
+  "mode": "built-in image_gen edits",
+  "transparent_background": true,
+  "edits": [
+    {
+      "asset": "hero-tree-cutout-v1.png",
+      "saved_path": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/hero-tree-cutout-v1.png",
+      "prompt": "Use case: background-extraction. Edit target: supplied photograph of an exact manufactured house sign (57 / CEDAR LANE, Tree of Life motif). Remove ONLY the entire surrounding studio background, producing an actual transparent RGBA cutout of the existing sign. Preserve this exact sign, its sage green face, mirror-gold surfaces, holes and cutout lettering, metal hardware where present, thickness, edges, perspective and original reflections. Do not redesign or retype any character. Do not introduce holes, new motifs or new hardware. Keep the gold backing visible inside cutout characters; these are NOT transparent holes. Remove the cast shadow outside the sign along with the backdrop; the website will add a soft CSS shadow. Center the full uncropped product on a square transparent canvas, sign occupying approximately 82% of the canvas width, with ample padding on all sides. Crisp realistic product edges. Exact text and motif must remain as in reference: 57 / CEDAR LANE, Tree of Life motif. No external text, logos, watermark, surface or new background. Transparent outside product."
+    },
+    {
+      "asset": "hero-bee-cutout-v1.png",
+      "saved_path": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/hero-bee-cutout-v1.png",
+      "prompt": "Use case: background-extraction. Edit target: supplied photograph of an exact manufactured house sign (195 / WILLOW MEWS, bee motif). Remove ONLY the entire surrounding studio background, producing an actual transparent RGBA cutout of the existing sign. Preserve this exact sign, its sage green face, mirror-gold surfaces, holes and cutout lettering, metal hardware where present, thickness, edges, perspective and original reflections. Do not redesign or retype any character. Do not introduce holes, new motifs or new hardware. Keep the gold backing visible inside cutout characters; these are NOT transparent holes. Remove the cast shadow outside the sign along with the backdrop; the website will add a soft CSS shadow. Center the full uncropped product on a square transparent canvas, sign occupying approximately 82% of the canvas width, with ample padding on all sides. Crisp realistic product edges. Exact text and motif must remain as in reference: 195 / WILLOW MEWS, bee motif. No external text, logos, watermark, surface or new background. Transparent outside product."
+    },
+    {
+      "asset": "hero-number-cutout-v1.png",
+      "saved_path": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/hero-number-cutout-v1.png",
+      "prompt": "Use case: background-extraction. Edit target: supplied photograph of an exact manufactured house sign (57 only, no other text or motif). Remove ONLY the entire surrounding studio background, producing an actual transparent RGBA cutout of the existing sign. Preserve this exact sign, its sage green face, mirror-gold surfaces, holes and cutout lettering, metal hardware where present, thickness, edges, perspective and original reflections. Do not redesign or retype any character. Do not introduce holes, new motifs or new hardware. Keep the gold backing visible inside cutout characters; these are NOT transparent holes. Remove the cast shadow outside the sign along with the backdrop; the website will add a soft CSS shadow. Center the full uncropped product on a square transparent canvas, sign occupying approximately 82% of the canvas width, with ample padding on all sides. Crisp realistic product edges. Exact text and motif must remain as in reference: 57 only, no other text or motif. No external text, logos, watermark, surface or new background. Transparent outside product."
+    }
+  ]
+}

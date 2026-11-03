@@ -1,0 +1,231 @@
+[
+  {
+    "productId": "OFFSET_HORIZONTAL_V1",
+    "sizeId": "500x200",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Actual captured 500 mm sign is fully framed but its left portion overlaps the photographed door jamb at the unchanged approved world placement. No geometry or mounting-safety failure is inferred from this presentation observation. No relocation or material change made; retain for owner inspection without an automatic aesthetic rejection."
+    }
+  },
+  {
+    "productId": "vertical-bee",
+    "sizeId": "400",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "A hard rectangular shadow boundary is visible to the right of the 400 mm plaque in both the independent full approved browser render and composite. The silhouette remains fully framed. Retained unchanged as a presentation warning; no geometry, mounting, materials or shadow recipe modified. Owner visual authority applies.",
+      "sha256": "325e760d7bc704ae4718ffe5891c02e24f77538a558b25f1b49e6721f4b23173"
+    }
+  },
+  {
+    "productId": "loyal-companion-number-street",
+    "sizeId": "210",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "LOYAL_COMPANION_MOTIF_DETAIL_DIAGNOSTIC",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Dog motif reads as a largely solid reflective silhouette with little internal facial detail in both the unchanged full approved browser renderer and the composite. Canonical motif paths and fixed-path hashes are preserved. This comparison does not establish whether upstream preview handling or the approved source explains that appearance; retain evidence for source review. No invented detail, geometry change or material retuning.",
+      "sha256": "0379b6842cf5a4a5b84f6c8d927ba34a4d2d9702ede4010700db086cf34558f9"
+    }
+  },
+  {
+    "productId": "loyal-companion-number-street",
+    "sizeId": "298",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "LOYAL_COMPANION_MOTIF_DETAIL_DIAGNOSTIC",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Dog motif reads as a largely solid reflective silhouette with little internal facial detail in both the unchanged full approved browser renderer and the composite. Canonical motif paths and fixed-path hashes are preserved. This comparison does not establish whether upstream preview handling or the approved source explains that appearance; retain evidence for source review. No invented detail, geometry change or material retuning.",
+      "sha256": "2adee02ea96bfca73e201985cc205e0ef30d39e4c2adbd28afb5d7a7acdb41bc"
+    }
+  },
+  {
+    "wave": "006",
+    "productId": "OFFSET_HORIZONTAL_V1",
+    "sizeId": "400x160",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full front and backing silhouettes fit with the owner-approved 0.165 m backoff. Left portion overlaps the photographed door jamb at unchanged wall placement, in both full reference and composite. No relocation or material change; visual diagnostic only.",
+      "sha256": "5f108eb4a76151239bb0034f588567da25ac78cd947f9854e4c6690d8ae07327"
+    }
+  },
+  {
+    "wave": "007",
+    "productId": "OFFSET_SQUARE_V1",
+    "sizeId": "350x350",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full front and backing silhouettes fit with the owner-approved 0.028 m backoff. Left edge crosses the photographed door jamb at unchanged wall placement in both full reference and composite. No relocation or material change; visual diagnostic only.",
+      "sha256": "8de838c4e056ff86fe7812cd407b2ce47418feabc2b838d680b65c0e1426a5c6"
+    }
+  },
+  {
+    "wave": "007",
+    "productId": "OFFSET_VERTICAL_V1",
+    "sizeId": "180x398",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Visible hard rectangular wall-shadow boundary to the right of the tall plaque occurs in both full reference and composite. Full silhouette remains framed; approved scene and shadow recipe retained. Visual diagnostic, not a manufacturing determination.",
+      "sha256": "947265b0be8d5ec654ee5f37eda598d74168db15bde3d11df6c5cb0043260c8c"
+    }
+  },
+  {
+    "wave": "008",
+    "productId": "CONTOUR_ROUND_V1",
+    "sizeId": "350x350",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full plaque silhouette fits using the owner-approved camera backoff, but its left portion overlaps the photographed door jamb at the unchanged wall placement. No relocation or material change; retained visual diagnostic.",
+      "sha256": "efbcd2bfc5ca04746144215cf835aec4b5162d79f202bd6982f5f5ee47381924"
+    }
+  },
+  {
+    "wave": "008",
+    "productId": "CONTOUR_ARCH_V1",
+    "sizeId": "260x360",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular shadow boundary is visible beside the tall plaque in the existing scene. Full silhouette is framed. Approved scene, geometry and shadow recipe retained; visual diagnostic only.",
+      "sha256": "c27074fae0ebd0bffebc61abe471f6c76f1327b076bfd55ead7dc41d8bd6ffe3"
+    }
+  },
+  {
+    "wave": "009",
+    "productId": "CONTOUR_CAPSULE_V1",
+    "sizeId": "400x160",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full plaque silhouette fits using the owner-approved camera backoff, but its left portion overlaps the photographed door jamb at the unchanged wall placement. No relocation or material change; retained visual diagnostic.",
+      "sha256": "2c27cd5f878194d2cab82d1cce36527fc4e99ae270f61cd71feb0cd9a5bac883"
+    }
+  },
+  {
+    "wave": "009",
+    "productId": "CONTOUR_CAPSULE_V1",
+    "sizeId": "500x200",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full plaque silhouette fits using the owner-approved camera backoff, but its left portion overlaps the photographed door jamb at the unchanged wall placement. No relocation or material change; retained visual diagnostic.",
+      "sha256": "fdf253ad1f32311b2a348cbccade94b216bd4e1283c1f92a2992ba619e10f2fb"
+    }
+  },
+  {
+    "wave": "009",
+    "productId": "MONOLITH_VERTICAL_ADDRESS_V1",
+    "sizeId": "160x398-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular shadow boundary is visible beside the tall plaque in the existing scene. Full silhouette is framed. Approved scene, geometry and shadow recipe retained; visual diagnostic only.",
+      "sha256": "ecfb2b97ac5b17297ffd810db73eea3fe594c58cb10da81ac97dfc9c6e24d598"
+    }
+  },
+  {
+    "wave": "009",
+    "productId": "MONOLITH_NUMBER_ONLY_V1",
+    "sizeId": "160x398-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular shadow boundary is visible beside the tall plaque in the existing scene. Full silhouette is framed. Approved scene, geometry and shadow recipe retained; visual diagnostic only.",
+      "sha256": "be426f7c8a5d8bfc7906ea177abf8954c631946e903ba3f25fd0c8d393b88b48"
+    }
+  },
+  {
+    "wave": "009",
+    "productId": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+    "sizeId": "160x398-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular shadow boundary is visible beside the tall plaque in the existing scene. Full silhouette is framed. Approved scene, geometry and shadow recipe retained; visual diagnostic only.",
+      "sha256": "de9bfb1b683c9b78e4767c52785a44f94750aa993764de25d2079ef3ccbfdedc"
+    }
+  },
+  {
+    "productId": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+    "sizeId": "400x160-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full silhouette fits the approved 0.185 m backoff. Left portion overlaps the photographed door jamb in both full approved reference and composite at unchanged wall placement. No relocation or material change.",
+      "sha256": "548b028c5f886c18b700469e3935b13012fb040ae304b2304c22df548edd782b"
+    }
+  },
+  {
+    "productId": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+    "sizeId": "400x160-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular wall-shadow boundary below the left portion occurs in both full approved reference and composite. Approved scene and shadow recipe retained; visual diagnostic, not a manufacturing determination.",
+      "sha256": "548b028c5f886c18b700469e3935b13012fb040ae304b2304c22df548edd782b"
+    }
+  },
+  {
+    "productId": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+    "sizeId": "400x160-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full silhouette fits the approved 0.185 m backoff. Left portion overlaps the photographed door jamb in both full approved reference and composite at unchanged wall placement. No relocation or material change.",
+      "sha256": "5ed94859e5e938be9f420cbc0eda14196263bfb243b3eb7757e259f5a526bc12"
+    }
+  },
+  {
+    "productId": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+    "sizeId": "400x160-face",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular wall-shadow boundary below the left portion occurs in both full approved reference and composite. Approved scene and shadow recipe retained; visual diagnostic, not a manufacturing determination.",
+      "sha256": "5ed94859e5e938be9f420cbc0eda14196263bfb243b3eb7757e259f5a526bc12"
+    }
+  },
+  {
+    "productId": "DATUM_VERTICAL_ADDRESS_V1",
+    "sizeId": "240x398",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Hard rectangular wall-shadow boundary visible to the right of the tall sign in full approved reference and composite. Full silhouette fits; canonical layout, scene and locked material recipes retained. No automatic aesthetic rejection.",
+      "sha256": "199efd9d097734b020d07f757b8ec10140cabe83aba82d07f393bed9a4a0c203"
+    }
+  },
+  {
+    "productId": "DATUM_LANDSCAPE_V1",
+    "sizeId": "398x240",
+    "mounting": "STANDOFF",
+    "warning": {
+      "code": "WIDE_PLATE_DOOR_JAMB_OVERLAP",
+      "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+      "description": "Full silhouette fits approved 0.165 m camera backoff. Left side overlaps photographed door jamb in both full reference and composite at unchanged wall placement. No relocation or material change; retained for owner inspection.",
+      "sha256": "ad6b0a88490d55e9b69b080f746ee0ffcf56bfff0693821173bd349ca8613fbd"
+    }
+  }
+]

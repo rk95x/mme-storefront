@@ -1,0 +1,15 @@
+# Local tooling, caches and credentials.
+.openai/
+node_modules/
+.asset-cache/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "schema": "mme-owner-method-approval-v1",
+  "id": "mme-compositor-method-owner-20261023",
+  "status": "OWNER_APPROVED_FOR_CATALOGUE_TEST",
+  "authority": {
+    "kind": "DIRECT_OWNER_MESSAGE_VERIFIED",
+    "threadId": "01a14e79-206a-7843-9ee9-b20cfcfe1826",
+    "threadTitle": "Audit MME platform and issues",
+    "turnId": "01a165e4-592d-7b03-8631-3f8006c14eca",
+    "userMessageId": "01a165e4-5a65-75b3-a107-0a9984a13294",
+    "date": "2026-10-23",
+    "timezone": "Europe/London",
+    "text": "OWNER FINAL VISUAL APPROVAL — LIAM'S COMPOSITOR\n\nI have inspected all three previously unseen designs:\n\n- Arch — APPROVED visually\n- Tall Lighthouse — APPROVED visually\n- Tree of Life — APPROVED visually\n\nAll three look BETTER using Liam's composite than the original rendering method.\n\nThis is my SINGLE COMBINED VISUAL SIGN-OFF for proceeding with catalogue-wide acceptance testing. No individual design-by-design owner approval is required.\n\nPROCEED WITH FULL CATALOGUE INTEGRATION.\n\n1. Coordinate with \"Evaluate browser still-image renders\" and reuse its latest verified compositor, recipes and photographic assets.\n\n2. Enable the compositor approach across the entire existing 35-design / 70-variant customer test catalogue, using a controlled, versioned release.\n\n3. Automatically verify canonical geometry, materials, mounting, cutouts, layout and required photographic assets for each supported configuration. Use the existing renderer as fallback wherever the compositor cannot produce a technically valid result. Do not present fallback images as compositor successes.\n\n4. Prepare missing reusable photographic assets through the established pipeline where possible. Do not allocate additional paid GPU resources without approval.\n\n5. Keep the existing catalogue live throughout. Preserve all approved materials, customer functionality and rollback versions.\n\n6. Present the COMPLETE catalogue in the existing customer acceptance portal so I and my testers can browse all designs together. No individual design approval screens.\n\n7. Collect consented tester feedback, optional uploaded photographs/screenshots, device diagnostics and rendering performance through the existing secure reporting system.\n\n8. Automate image comparison and regression testing across the entire catalogue. Flag defects, unsupported cases and visual differences for investigation rather than requiring the owner to inspect every image.\n\n9. Preserve genuine manufacturing geometry and the correct fixing construction, including Lighthouse standoffs. Do not silently override technical warnings.\n\n10. Publish the updated public TEST catalogue, report the URL, exact compositor coverage versus fallback coverage, and continue correcting issues as testers report them.\n\nDo not enable genuine customer payments or production manufacturing through this approval. Those remain subject to separate release gates.\n\nThe approval gate has been passed. Move from isolated examples to catalogue-wide live acceptance testing. Do not restart the research.\n"
+  },
+  "review": {
+    "version": "0.8.1",
+    "deployment": "dd4dac8e-bb11-496c-ac6d-1b825d3ac33d",
+    "url": "https://dd4dac8e.mme-compositor-lab-20261021.pages.dev/multi/review/"
+  },
+  "compositorSha256": "06de1413ba69099b03ed283c1b6bcc97fcfd3e2a31a5bb7e187895228ef94b6f",
+  "scenePresentationHash": "f2949305e066b01b014bb4955fa16110bc1c0309ab4af78fbe866a4018c06e5d",
+  "perDesignVisualApprovalRequired": false,
+  "scope": {
+    "publishedDesigns": 35,
+    "publishedDesignSizeVariants": 70,
+    "separateTallTreeRetained": true
+  },
+  "permits": {
+    "catalogueTestIntegration": true,
+    "technicallyQualifiedPackagesUnderMethod": true
+  },
+  "doesNotPermit": {
+    "customerPayments": true,
+    "productionManufacturing": true,
+    "newPaidCompute": true
+  },
+  "trust": "Portal release must pin this record and qualified inventory hash; client input cannot create or alter approval."
+}

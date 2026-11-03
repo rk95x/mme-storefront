@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';import{createShadowTransport}from'../site/mobile-adaptive-v032/shadow-transport-prefetch.mjs';
+const entry={file:'a'.repeat(64)+'.f32.gz',packedBytes:3};let calls=0,resolve;const records=[];
+const transport=createShadowTransport({fetcher:async()=>{calls++;return new Promise(r=>resolve=r)},record:r=>records.push(r),maximumMs:1000});
+const first=transport.start(entry);assert.equal(transport.start(entry),first);assert.equal(calls,1);
+resolve(new Response(new Uint8Array([1,2,3])));await first;
+const read=await transport.read('/mobile-adaptive-v032/prepared-shadows/'+entry.file,{signal:AbortSignal.timeout(100)});assert.deepEqual(new Uint8Array(await read.arrayBuffer()),new Uint8Array([1,2,3]));assert.equal(calls,1);assert.equal(records[0].status,'downloaded');transport.dispose();assert.equal(transport.start(entry),null);
+let aborted=false;const pending=createShadowTransport({fetcher:(_,o)=>new Promise((_,reject)=>o.signal.addEventListener('abort',()=>{aborted=true;reject(o.signal.reason)})),maximumMs:1000});
+const p=pending.start(entry);pending.dispose();await assert.rejects(p,/disposed/);assert(aborted);
+const bad=createShadowTransport({fetcher:async()=>new Response(new Uint8Array([1]))});await assert.rejects(bad.start(entry),/length mismatch/);bad.dispose();
+console.log('PASS: download deduplication, identical bytes, disposal cancellation, invalid length rejection. Tiny CPU fixtures only.');

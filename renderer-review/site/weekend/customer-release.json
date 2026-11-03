@@ -1,0 +1,19 @@
+{
+  "release": "live-colour-drawer-motion-20261018",
+  "revision": "280e829063c806c9ba55d4f059887e2a6bd1b61b",
+  "products": 35,
+  "families": 11,
+  "colourPresentations": 70,
+  "defaultReflection": "V1 Slim Branch",
+  "recipes": 5,
+  "previewOnlyProducts": 7,
+  "backendChanged": false,
+  "physicalAndroidVerified": false,
+  "rollbackDeployment": "077ef717-45c2-45ae-b5d6-ab13b12d36c6",
+  "geometryPreparation": {
+    "mountingCombinations": 95,
+    "sizes": 69,
+    "version": "2d4003111433c5659b7f3811d9744d32b93971161a51f52a8dd4b88e62b2fbe6",
+    "designs": 35
+  }
+}

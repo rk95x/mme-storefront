@@ -1,0 +1,18 @@
+/* Frame pixels are delivered by the qualified photographic pipeline. No crop/zoom. */
+.standalone-primary,.standalone-catalogue .sign-photo{background:#c9c3b8}
+.standalone-primary>img,.standalone-catalogue .sign-photo>.card-base,.standalone-catalogue .sign-photo>.card-new{width:100%;height:100%;object-fit:contain;object-position:center;transform:none!important}
+.standalone-catalogue .sign-photo:hover>.card-base{transform:none}
+.standalone-catalogue .photo-number{color:#45504c;text-shadow:none}
+.product-photo-views{display:flex;justify-content:center;gap:8px;padding:10px}
+.product-photo-views button{min-height:44px;border:1px solid #c6cdc5;border-radius:24px;padding:8px 20px;background:transparent}
+.product-photo-views button[aria-pressed=true]{color:#fff;background:#173e35;border-color:#173e35}
+.product-photo-status{min-height:1.5em;text-align:center;font-size:12px;line-height:1.5}
+@media(max-width:700px){
+ .standalone-catalogue .sign-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;gap:24px 12px}
+ .standalone-catalogue .sign-card{grid-column:auto;order:0}
+ .standalone-catalogue .sign-card:nth-child(6n+1),.standalone-catalogue .sign-card:nth-child(6n+4){grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.standalone-catalogue .sign-photo img{transition:none}}
+
+/* Give the complete portrait photograph its intended width on mobile. */
+@media(max-width:700px){.standalone-catalogue .editor[open]:not(.live-3d-open):not(.live-3d-loading){grid-template-rows:minmax(160px,min(125vw,60%)) minmax(0,1fr) auto}}

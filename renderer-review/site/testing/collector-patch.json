@@ -1,0 +1,8 @@
+{
+  "version": "turbo-reporting-3.1.2",
+  "transportSchema": "mme.turbo-performance/2",
+  "compactVersion": "mme.turbo-compact/1",
+  "senderBuild": "45ad17f95560f5fd9adc900ac49d7453d2fe4415da93478e71fe1ad08bd93b0e",
+  "portalBaseline": "0.1.7-partial",
+  "uploadLimitBytes": 1048576
+}

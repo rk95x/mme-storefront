@@ -1,0 +1,11 @@
+// Lossless transport for already validated canonical mesh buffers. No geometry calculation.
+const types={Float32Array,Float64Array,Uint8Array,Uint16Array,Uint32Array,Int8Array,Int16Array,Int32Array};
+export function packModel(model){
+ const chunks=[];let total=0;
+ function encode(v){if(ArrayBuffer.isView(v)){const type=v.constructor.name;if(!types[type])throw Error('Unsupported model buffer');total=Math.ceil(total/8)*8;const at=total,bytes=new Uint8Array(v.buffer,v.byteOffset,v.byteLength);chunks.push({at,bytes});total+=bytes.byteLength;return{$modelBuffer:type,offset:at,length:v.length};}if(Array.isArray(v))return v.map(encode);if(v&&typeof v==='object')return Object.fromEntries(Object.entries(v).filter(([k])=>k!=='preparation').map(([k,x])=>[k,encode(x)]));return v;}
+ const meta=new TextEncoder().encode(JSON.stringify({schema:1,model:encode(model)})),start=Math.ceil((8+meta.length)/8)*8,raw=new Uint8Array(start+total),header=new DataView(raw.buffer);header.setUint32(0,0x4d4d4531,true);header.setUint32(4,meta.length,true);raw.set(meta,8);for(const c of chunks)raw.set(c.bytes,start+c.at);return raw.buffer;
+}
+export function unpackModel(raw){
+ if(!(raw instanceof ArrayBuffer)||raw.byteLength<16||raw.byteLength>64*1024*1024)throw Error('Model packet length invalid');const head=new DataView(raw);if(head.getUint32(0,true)!==0x4d4d4531)throw Error('Model packet schema invalid');const length=head.getUint32(4,true),start=Math.ceil((8+length)/8)*8;if(length>1024*1024||start>raw.byteLength)throw Error('Model metadata invalid');const meta=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,8,length)));if(meta.schema!==1)throw Error('Model metadata schema invalid');
+ function decode(v){if(v&&v.$modelBuffer){const C=types[v.$modelBuffer];if(!C||!Number.isInteger(v.offset)||v.offset<0||!Number.isInteger(v.length)||v.length<0||(start+v.offset)%C.BYTES_PER_ELEMENT||start+v.offset+v.length*C.BYTES_PER_ELEMENT>raw.byteLength)throw Error('Model buffer bounds invalid');return new C(raw,start+v.offset,v.length).slice();}if(Array.isArray(v))return v.map(decode);if(v&&typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,decode(x)]));return v;}return decode(meta.model);
+}

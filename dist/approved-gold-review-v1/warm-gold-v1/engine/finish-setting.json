@@ -1,0 +1,19 @@
+{
+  "id": "right-only-brass-colour-calibration-v1",
+  "rightBaseColorLinear": [
+    0.32977064880622803,
+    0.23838842082377928,
+    0.10727478937070069
+  ],
+  "approvedGoldHue": [
+    0.83,
+    0.6,
+    0.27
+  ],
+  "normalization": 0.39731403470629884,
+  "changes": "Right three-part fixing material color uniform only; identical existing shader, tangent, anisotropy0.3369177,roughness0.25,environment and display.",
+  "authority": "Owner-approved Unreal brass hue, normalized once using the current accepted left cap brightness and preserved AgX LUT.",
+  "limit": "Scene-specific appearance compensation on right fixing only; not a measured new brass material or a portal recipe. No per-pixel output adjustment, texture, paint, exposure or tone-map change.",
+  "guard": "Only configuration.back===MG; MS is a no-op",
+  "oneCandidate": true
+}

@@ -1,0 +1,7 @@
+{
+  "at": "2026-10-27T13:38:28.100Z",
+  "status": "REJECTED_NOT_PUBLISHED",
+  "evidence": "remote-prepare-cap-draw-1/result.json",
+  "reason": "Opening image changed 504 pixels, maximum89 channel steps, and trial frame was slower. Retained original draw stream.",
+  "canonicalUnchanged": true
+}

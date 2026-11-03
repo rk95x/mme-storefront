@@ -1,0 +1,193 @@
+{
+  "schema": "mme-exact-existing-hdr-cache-v1",
+  "createdAt": "2026-10-19T19:33:29.029Z",
+  "purpose": "Lossless transport/decode cache of the exact arrays the approved renderer already uses. Not a new HDR, reduced quality mode, material adjustment or renderer change.",
+  "threeRevision": "180",
+  "sourceIdentity": {
+    "rendererPath": "[preserved-local-source]/still-app.js",
+    "rendererSHA256": "3cc08d57c96b7069c3492207b0c772c2f2113db36342bd2ca0e3673867239b2f",
+    "extractedHalfBoxSHA256": "31d6a010a31a22943cb3c77a2cb64d6b3da649b9e68d79d221a7d9a9f2c959e7",
+    "description": "Exact existing createCyclesMasterEnvironment halfBox body extracted unchanged. Archived RGBELoader/HDRLoader and Three r180 DataUtils decode/reduction. Existing target widths only: glossy4096,diffuse2048.",
+    "modules": {
+      "RGBELoader.js": {
+        "path": "[preserved-local-source]/RGBELoader.js",
+        "sha256": "6c08f9c441040a61a188ad7711078da4df48f8c5ac3b3725dd6f10ac9ff81162"
+      },
+      "HDRLoader.js": {
+        "path": "[preserved-local-source]/HDRLoader.js",
+        "sha256": "d7053cfc4019f520335ae07e0fe82b4ef5a66b6766e8b253d066616184995e89"
+      },
+      "three.module.min.js": {
+        "path": "[preserved-local-source]/three.module.min.js",
+        "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+      },
+      "three.core.min.js": {
+        "path": "[preserved-local-source]/three.core.min.js",
+        "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+      }
+    }
+  },
+  "environments": {
+    "glossy": {
+      "kind": "glossy",
+      "sourceFile": "glossy.hdr.gz",
+      "sourceGzipSHA256": "de4e3be7c99444ab092bccb2dc263297589962cb40b434ceab08cf4cf4ed3a18",
+      "sourceGzipBytes": 87933254,
+      "sourceHDRSHA256": "ae02062a40511d07df8a8c3d4bf116f067302beaf0f9ad13f20c76ea60c23aae",
+      "sourceHDRBytes": 100083813,
+      "sourceResolution": [
+        8192,
+        4096
+      ],
+      "loadedResolution": [
+        4096,
+        2048
+      ],
+      "arrayBytes": 67108864,
+      "arraySHA256": "5ce7c5e1320bec7cf0e7c52c5123af09bc0c882fdec994e3fcf6018cb7a260f2",
+      "encoding": "RGBA16F-little-endian-linear",
+      "gzipBytes": 44662814,
+      "gzipSHA256": "ea09621731398f99e53acab50e99a23b007a267fdb72317f8e9ee862f94486d5",
+      "chunks": [
+        {
+          "path": "glossy-rgba16f.gz.part-000.bin",
+          "bytes": 8388608,
+          "sha256": "d5dc943ecfb2403f9c61d2f5e24ebc4d460282dfb527b555d0be322092cff408"
+        },
+        {
+          "path": "glossy-rgba16f.gz.part-001.bin",
+          "bytes": 8388608,
+          "sha256": "fa3b74cc0a049aa175ce413b5e92ac4e04af7f84d8b427065f9be3199192e1b3"
+        },
+        {
+          "path": "glossy-rgba16f.gz.part-002.bin",
+          "bytes": 8388608,
+          "sha256": "5c99ce9fbe8f354a74b97226f695a46c29d3ad278c808c42069d1e7875595e65"
+        },
+        {
+          "path": "glossy-rgba16f.gz.part-003.bin",
+          "bytes": 8388608,
+          "sha256": "097e0ef14d5c1ba97dc9bc256487d3e5f6f4cad233e3fd22b5fb818787cd634d"
+        },
+        {
+          "path": "glossy-rgba16f.gz.part-004.bin",
+          "bytes": 8388608,
+          "sha256": "122ed3d9b0c1da98b0a71e0b6d055095d308eadbb2de21338f7e1191da70623c"
+        },
+        {
+          "path": "glossy-rgba16f.gz.part-005.bin",
+          "bytes": 2719774,
+          "sha256": "93ea9c9e4a817781497756c66315255e57183be41dd5f26dc9dbee7171c7ae6e"
+        }
+      ]
+    },
+    "diffuse": {
+      "kind": "diffuse",
+      "sourceFile": "veranda.hdr.gz",
+      "sourceGzipSHA256": "9c9b9477a410878301e7efb3a373274e6e65feec2955dad37e3799c2928018e6",
+      "sourceGzipBytes": 92377484,
+      "sourceHDRSHA256": "e841ebb8c74d546cce7e274e28b7260a6f83737ffb46fafa74b4cf3aaab31412",
+      "sourceHDRBytes": 104092923,
+      "sourceResolution": [
+        8192,
+        4096
+      ],
+      "loadedResolution": [
+        2048,
+        1024
+      ],
+      "arrayBytes": 16777216,
+      "arraySHA256": "9a9247e1b2d71616b00e383ca9912bdff5e1f49bccd014ccafe8b0bfb8a5aa2c",
+      "encoding": "RGBA16F-little-endian-linear",
+      "gzipBytes": 11917137,
+      "gzipSHA256": "368dcf66b1dd34a3c0fe0841084f7babab9fc6bfda61dc0643a6d0bbad901516",
+      "chunks": [
+        {
+          "path": "diffuse-rgba16f.gz.part-000.bin",
+          "bytes": 8388608,
+          "sha256": "b9c6746e3c311b98c375264a1f15967ca7f1ffe0718fb49ae82d9fbdd3e6eaf2"
+        },
+        {
+          "path": "diffuse-rgba16f.gz.part-001.bin",
+          "bytes": 3528529,
+          "sha256": "75b71950b9238e597dff058a2d89ca427d17587e702ac00053f419c16703b8be"
+        }
+      ]
+    }
+  },
+  "loaderSHA256": "15179960057e1b438588d20785355e4e56b83a3ce3ef6e06dbb24ccedad70284",
+  "preparationScriptSHA256": "db972b61d0cac4670646cff2a7f3d07fb7200908d5743ffd013681dd66efa632",
+  "verification": {
+    "status": "PASS",
+    "path": "verification.json",
+    "sha256": "557d3804b1ad89d7b3c7ad6132f400f8b04e5d7fa53e746c9b0b75f6c7a7fcc5",
+    "method": "Fresh independent decode/recompute of each original HDR, then byte-for-byte comparison against this cache loaded through the browser helper. CPU only."
+  },
+  "limits": {
+    "maximumChunkBytes": 8388608,
+    "noGPU": true,
+    "noRender": true,
+    "noBrowser": true,
+    "sourceAndFrozenRendererUntouched": true
+  },
+  "preparationEvents": [
+    {
+      "at": "2026-10-19T19:33:09.279Z",
+      "stage": "decode-start",
+      "rssBytes": 67219456,
+      "kind": "glossy"
+    },
+    {
+      "at": "2026-10-19T19:33:17.446Z",
+      "stage": "decode-complete",
+      "rssBytes": 641560576,
+      "kind": "glossy",
+      "sourceResolution": [
+        8192,
+        4096
+      ],
+      "loadedResolution": [
+        4096,
+        2048
+      ],
+      "arraySHA256": "5ce7c5e1320bec7cf0e7c52c5123af09bc0c882fdec994e3fcf6018cb7a260f2"
+    },
+    {
+      "at": "2026-10-19T19:33:20.639Z",
+      "stage": "cache-written",
+      "rssBytes": 229031936,
+      "kind": "glossy",
+      "gzipBytes": 44662814,
+      "chunks": 6
+    },
+    {
+      "at": "2026-10-19T19:33:20.656Z",
+      "stage": "decode-start",
+      "rssBytes": 116232192,
+      "kind": "diffuse"
+    },
+    {
+      "at": "2026-10-19T19:33:28.195Z",
+      "stage": "decode-complete",
+      "rssBytes": 640352256,
+      "kind": "diffuse",
+      "sourceResolution": [
+        8192,
+        4096
+      ],
+      "loadedResolution": [
+        2048,
+        1024
+      ],
+      "arraySHA256": "9a9247e1b2d71616b00e383ca9912bdff5e1f49bccd014ccafe8b0bfb8a5aa2c"
+    },
+    {
+      "at": "2026-10-19T19:33:29.025Z",
+      "stage": "cache-written",
+      "rssBytes": 664354816,
+      "kind": "diffuse",
+      "gzipBytes": 11917137,
+      "chunks": 2
+    }
+  ]
+}

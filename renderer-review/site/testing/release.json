@@ -1,0 +1,13 @@
+{
+  "release": "0.1.32-mobile-adaptive-candidate",
+  "build": "8ee8e4db679525c595f29516eb6283780fe6c3cb29fa18d1f796ec27678cf11b",
+  "experience": "full-journey",
+  "checkoutBlocked": true,
+  "schema": "mme.acceptance/1.0",
+  "intelligence": {
+    "schema": "mme.intelligence/1",
+    "dataset": "TEST",
+    "quality": "SHADOW_ONLY"
+  },
+  "savedRecovery": true
+}

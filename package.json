@@ -1,0 +1,10 @@
+{
+  "name": "mme-storefront-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node storefront-preview/server.mjs",
+    "start": "node storefront-preview/server.mjs",
+    "check": "node storefront-preview/check.mjs"
+  }
+}

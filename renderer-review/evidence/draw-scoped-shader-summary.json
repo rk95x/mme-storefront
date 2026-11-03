@@ -1,0 +1,275 @@
+[
+  {
+    "mode": "GOLD",
+    "image": {
+      "maximumChannelDifference": 0,
+      "meanAbsoluteChannelDifference": 0,
+      "changedPixelsOver2Levels": 0
+    },
+    "draws": [
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 10 mm perpendicular barrel_2",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      }
+    ]
+  },
+  {
+    "mode": "SILVER",
+    "image": {
+      "maximumChannelDifference": 0,
+      "meanAbsoluteChannelDifference": 0,
+      "changedPixelsOver2Levels": 0
+    },
+    "draws": [
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 10 mm perpendicular barrel_2",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      }
+    ]
+  },
+  {
+    "mode": "ROSE",
+    "image": {
+      "maximumChannelDifference": 0,
+      "meanAbsoluteChannelDifference": 0,
+      "changedPixelsOver2Levels": 0
+    },
+    "draws": [
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 10 mm perpendicular barrel_2",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": false
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 Hidden through-hole threaded core_3",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Fixing 0 11 mm machined flat cap_4",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Backing",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      },
+      {
+        "mesh": "Face",
+        "context": {
+          "planarCaptureLinear": true
+        },
+        "vertexChanged": true,
+        "fragmentChanged": true,
+        "transferChanges": []
+      }
+    ]
+  }
+]

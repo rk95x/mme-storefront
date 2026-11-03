@@ -1,0 +1,267 @@
+{
+  "version": "6.3.0",
+  "sourceCommit": "808ad2eb5157e13161d0779f2af056b30077cd7e",
+  "scope": {
+    "family": "MR",
+    "productId": "botanical-bee",
+    "sizeId": "298",
+    "number": "57",
+    "address": "CEDAR LANE",
+    "face": "SG",
+    "back": "MG",
+    "fixing": "ADHESIVE",
+    "scene": "buff-ashlar",
+    "profile": "portal",
+    "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+  },
+  "geometryHash": "A6F014791D428CD4BDB5985AE786231BD7B91DCA69CCFF8F459C283A22387B95",
+  "originals": [
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/coverage.js",
+      "sha256": "855a18b234e0616a30e446d074d5d60f6db610e6a6804f0b003cd4e28d80e521"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/driver.js",
+      "sha256": "642cf335d51baacb9b74d891c2a689286b88d53691226dc7ccd448c46623705e"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/live-adapter.js",
+      "sha256": "4f0a4c1b41718ea5d9461bbcc1644160d1cafb5269e8bc13682e40dafdbe0206"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/live-driver.js",
+      "sha256": "3d6486144182aedc879731d8cfa86fb78410686415de8e4323163cf23f28dd35"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/live.css",
+      "sha256": "ced5b234961d301029b95e5b5d7492fc391f30a44481ba53f38ce2bb6bbe6a27"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/mounted-face-axes.js",
+      "sha256": "91a447e1c59090431678b9839d0ff858a054945c6f4c3ab55224a06b17f183c9"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/owner-scene.html",
+      "sha256": "87c86d20e03b9dc225ff2ab1ebaac08288f2bd14b61fe53470ad8c18d80f1775"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/registration.json",
+      "sha256": "541dfe8d942a9d8784432d0190c28c01b9e395c6cb071e6810a95a0707a56f6c"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/review-manifest.json",
+      "sha256": "1b411bd6c356c278476881189e203b35c313f5bc14745eaf271d3c37f7e9a708"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/sandstone-context.js",
+      "sha256": "6a4f29ca3e0cd775a97f788044740e0ff43d8f1e4490d12bef769fd2bef4cc56"
+    },
+    {
+      "path": "approved-gold-review-v1/hero-wall-startup-fix-v1/still-app.js",
+      "sha256": "055c2983210128db136210e8600a6e3ebf5122d0be12a708ac72bd0eaaa80970"
+    },
+    {
+      "path": "approved-gold-review-v1/loved-wall-extension-v1/extension-attempt.png",
+      "sha256": "4d0eb5a3bb89032cfef4f691d6229a5b05f878b702f113208db0c1cc39b34f32"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/background-plate.png",
+      "sha256": "b7a0296066f62bdb985f1469da022469bf971f2ecf9470b320844d68505fcba4"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/finish-setting.json",
+      "sha256": "774830c3d5dd559e24be02cffc030b9140aa8d46f21906898e06d6c451aa9a8e"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/camera-fit.json",
+      "sha256": "2d9e9507e6c88cbbc72d64b44ba787734f06fe636af9b5b170c14c9345c3e24a"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/mirror-recipes/agx-reference-65.bin.gz",
+      "sha256": "359cd9d271cfe2b1b3bd3b25af1139c1a0f72448b38095c84b5028ba260d499d"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/assets/hardware.json",
+      "sha256": "de1c4f4213bfd6a4a9b23c37c9374418c205fc30467b209e3f9fabdd212313da"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/catalogue.css",
+      "sha256": "3163df290df4b1b1ec41667333cd7c100c1d9e929b365c0edffa71e805405f31"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/catalogue.json",
+      "sha256": "53ed823db63640988989e5c8e3040c8a0922285fa8cd01b5bc7a85a84b93b902"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/catalogue.mjs",
+      "sha256": "40a866a8d90da8da5384f1b00a8362207a884672836dd78b68ee90d719421afb"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/live.css",
+      "sha256": "ced5b234961d301029b95e5b5d7492fc391f30a44481ba53f38ce2bb6bbe6a27"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/outdoor-white-final.js",
+      "sha256": "dcedad61ea22ddec6397b637fdfc7c1a086b445fae52e55f3061a95a249c1098"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/reflector-control-surfaces.js",
+      "sha256": "4cb29373b1ba60b360e3816b6a2191f219f1ddf823c46223d5210ce0b4cba871"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/reflector-organic-surfaces.js",
+      "sha256": "872b7f9f5cb0b512fdc6b253a0f1147eaae2bc2711f9c9aadb5b24e1e40a7bb6"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/solid-cached.mjs",
+      "sha256": "8ff6787c719379589160c7a8fb44d675d452b4cac036f72fd9280810d6a2a175"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/style.css",
+      "sha256": "943511903d07e7b4fc6dcdaa0a46c1ba2a57fb54e4b36f606b52080ce560ee6b"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/test.css",
+      "sha256": "5215643ed03d825158ebfa99237b845cf06f3be046ae6df82255a27acefe1d37"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/HDRLoader.js",
+      "sha256": "d7053cfc4019f520335ae07e0fe82b4ef5a66b6766e8b253d066616184995e89"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/RGBELoader.js",
+      "sha256": "6c08f9c441040a61a188ad7711078da4df48f8c5ac3b3725dd6f10ac9ff81162"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/RectAreaLightTexturesLib.js",
+      "sha256": "8acc50043aebc3ff0f63e21607ef2394cda41d634f92093bcb7ad6f1d1e2eb11"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/RectAreaLightUniformsLib.js",
+      "sha256": "494fef2d731ff1689050cc6040ad78d927c22b9125a12f532beb0374c2811c6e"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/Reflector.js",
+      "sha256": "0908d87a7251268dd6d12310b9633f08fd3be9c6faf2e2a4076fce0e87bdd26d"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/three.core.min.js",
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/site/viewer/vendor/three.module.min.js",
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/engine/source-audit/b1-translation-recipe.json",
+      "sha256": "8f2a1ab81557843cc9d4651105ab9b56f66c0960b3b4610f5185d1387b7689b8"
+    },
+    {
+      "path": "approved-gold-review-v1/warm-gold-v1/hdri/white_studio_06_2k.hdr",
+      "sha256": "bc09cfa14109c988379eda025c99d2fe83552511d8a4dd7a78289ecc0f2a6f30"
+    },
+    {
+      "path": "fixed/canonical.bin.gz",
+      "sha256": "1065958909e083ff32210307f3c48911df8fb56e024e9eb7fc30fc427d3ed9da"
+    },
+    {
+      "path": "fixed/manifest.json",
+      "sha256": "65358b92243b13b5aa27908dc362bde4c96183daaee143c80246979b91bae9ab"
+    },
+    {
+      "path": "fixed/model.bin.gz",
+      "sha256": "56318cf3a86b590a459300a19278293caed2c401e9072bb2998d5c1cbf93d3bb"
+    },
+    {
+      "path": "fixed/pmrem-diffuse.bin.gz.part-000.bin",
+      "sha256": "4d2a4712d68bd890351e011f407848c6e803fbaa556d96c41b586d0b21b3684b"
+    },
+    {
+      "path": "fixed/pmrem-diffuse.bin.gz.part-001.bin",
+      "sha256": "b4ebfeea7ad4f7e9cbd4b587c811d7cb0234b22b1dce917c8ff4b97747b28de7"
+    },
+    {
+      "path": "fixed/pmrem-diffuse.bin.gz.part-002.bin",
+      "sha256": "46d7a37955fbee9098c44612968c7b53b35481d8be13b548f0e694c235c0a2a4"
+    },
+    {
+      "path": "fixed/pmrem-diffuse.bin.gz.part-003.bin",
+      "sha256": "7290e7c14accd365f37cbdb3d3cf53770084ba1c707cd1d0ee2d42f48d12e08a"
+    },
+    {
+      "path": "fixed/pmrem-glossy.bin.gz.part-000.bin",
+      "sha256": "6aa4c655fb62166ac4f29fa327c671a439c4e4b56b89d4614854d42c1207facd"
+    },
+    {
+      "path": "fixed/pmrem-glossy.bin.gz.part-001.bin",
+      "sha256": "390d6f5cb30c06db2d0e527b5810432c1aad1736fa0c7f27a67a1d75d16a88df"
+    },
+    {
+      "path": "fixed/pmrem-glossy.bin.gz.part-002.bin",
+      "sha256": "d7727a5b371cbacb296a00bbf63defe3ce54e089ea7f9c94eeb63bd3caa11324"
+    },
+    {
+      "path": "fixed/pmrem-glossy.bin.gz.part-003.bin",
+      "sha256": "3b27c93dc3de977bc02d403b5e2028d93f4250a3f135ee67500ceffa3bf619cc"
+    },
+    {
+      "path": "fixed/resources.mjs",
+      "sha256": "da209c4af6c9ab797c214636763acfc83922bc0b3035cf0abcb3e954db125a89"
+    },
+    {
+      "path": "fixed/shadow.bin.gz.part-000.bin",
+      "sha256": "fb9cad4cf52d255258543d714aa668403b6e08d73ff6353138de674ef185721d"
+    },
+    {
+      "path": "fixed/shadow.bin.gz.part-001.bin",
+      "sha256": "d8745c895e65f61cbb44eac086bd4b12aebf8e86e185052e3a1c0b65dd321f25"
+    },
+    {
+      "path": "startup-6.3.0/assets.mjs",
+      "sha256": "845f1ff8c70bbf4942899b40c2c37a675b214ebd8d154d3d77a0ec6eb4ad2adc"
+    },
+    {
+      "path": "startup-6.3.0/catalogue.mjs",
+      "sha256": "4f4fcc1cc9e29b07d5e2d68caf95f25806d0ab78651b229172c0e434c5b0e653"
+    },
+    {
+      "path": "startup-6.3.0/driver.js",
+      "sha256": "ac45f759a40f9565fe46eaeca79b6f77810f179c667be22969ba7b11d82bf039"
+    },
+    {
+      "path": "startup-6.3.0/environment-client.mjs",
+      "sha256": "83c2eb68af16fffbae15317ce266c64ce3b01d4f7253cd3ffecd3d6515679c25"
+    },
+    {
+      "path": "startup-6.3.0/environment-worker.mjs",
+      "sha256": "e49742aa9901b866cdabff73012af86907608582a131392f910cbaaa5f74c5a1"
+    },
+    {
+      "path": "startup-6.3.0/float-shadow-sampling.js",
+      "sha256": "10936854cd8f56c4a5c4f67b2f9442687b18643e8ec61f461dad519bdc172d57"
+    },
+    {
+      "path": "startup-6.3.0/live-adapter.js",
+      "sha256": "510ac7384ce352bdb17e5d56fc647830fcdca37f863df327f163f6fdf6aec26a"
+    },
+    {
+      "path": "startup-6.3.0/owner-scene.html",
+      "sha256": "7c3ca69821af566f3905cddcc0a37e02a582f60390365ac63334de0b7be875bf"
+    },
+    {
+      "path": "startup-6.3.0/resources.mjs",
+      "sha256": "86d13301f0d42e3f0ee6305d93f2d7a26ed528edc17cd0b2ff30e20b55d3df3a"
+    },
+    {
+      "path": "startup-6.3.0/sandstone-context.js",
+      "sha256": "80287559899b58194144dc0a6696842c41ee8fd7376facac6da8076d81d9fa08"
+    },
+    {
+      "path": "startup-6.3.0/still-app.js",
+      "sha256": "f257551741d7f10ca767b0cdac5505e1d0c2cbe7db4ff1b3e33ebf94fea75cfc"
+    }
+  ],
+  "relocationOnly": "/turbo-customer-6.3.0",
+  "experimentsIncluded": false,
+  "limitation": "Prepared geometry supports only Botanical Bee298, 57 CEDAR LANE, adhesive. Other configurations retain the existing viewer. iPhone performance remains limited."
+}

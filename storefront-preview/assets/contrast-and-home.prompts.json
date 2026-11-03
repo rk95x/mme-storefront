@@ -1,0 +1,168 @@
+{
+  "mode": "built-in image_gen",
+  "cutouts": [
+    {
+      "id": "tree-of-life",
+      "name": "Tree of Life",
+      "source": "/weekend/standalone/assets/4ba1899ce76b99fb8dc2a66d4bc9554db95082dafddab183e9bb5469d26ff117.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Tree of Life sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-89b951eb-6139-4ffd-9ad9-293a2625931d.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/tree-of-life-anthracite-silver-v1.png",
+      "url": "/weekend/listing/tree-of-life-anthracite-silver-v1.png"
+    },
+    {
+      "id": "motif-dog",
+      "name": "Heritage Hound",
+      "source": "/weekend/standalone/assets/78ecc4443ad485d1db93f4a41ce7623ce7ad43b18398f480cb81a84acac6029c.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Heritage Hound sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-bbc894c2-b97a-46fa-9f1b-2a9cf7c14b85.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-dog-anthracite-silver-v1.png",
+      "url": "/weekend/listing/motif-dog-anthracite-silver-v1.png"
+    },
+    {
+      "id": "motif-horse",
+      "name": "Horse",
+      "source": "/weekend/standalone/assets/a775a98b7587e543f32d3599cf395269ed3adf25c1d95e18afa7e1235d7593bc.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Horse sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-ab22fae9-135a-4c6a-a9ea-48df0f4b53f2.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-horse-anthracite-silver-v1.png",
+      "url": "/weekend/listing/motif-horse-anthracite-silver-v1.png"
+    },
+    {
+      "id": "coastal-compass",
+      "name": "Coastal Compass",
+      "source": "/weekend/standalone/assets/374b5d52edf8983ca92fd0558687188c5303f8b2643d5db5467757f6c58b289e.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Coastal Compass sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-b46a1000-1ca0-4a5a-85b7-8b4106ca1d77.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-compass-anthracite-silver-v1.png",
+      "url": "/weekend/listing/coastal-compass-anthracite-silver-v1.png"
+    },
+    {
+      "id": "coastal-boat",
+      "name": "Sailing Boat",
+      "source": "/weekend/standalone/assets/224b5fda132ac098bffb7219f7c5c449668c56bd74d9e04de9109a53dd5867c0.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Sailing Boat sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-93505187-cff3-4500-bef6-e4eeaabe1e51.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-boat-anthracite-silver-v1.png",
+      "url": "/weekend/listing/coastal-boat-anthracite-silver-v1.png"
+    },
+    {
+      "id": "regency-vertical",
+      "name": "Regency Vertical",
+      "source": "/weekend/standalone/assets/934e955bf6393152c4695f9722a7b96896843348945c076c2129de485566d71b.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Regency Vertical sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-b6b198c7-20dd-41b6-9e44-409ca79f8d1a.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/regency-vertical-anthracite-silver-v1.png",
+      "url": "/weekend/listing/regency-vertical-anthracite-silver-v1.png"
+    },
+    {
+      "id": "highland-hawk-number-street",
+      "name": "Highland Hawk — Number + Street",
+      "source": "/weekend/standalone/assets/65fe2e9347674ebff3eae5e113d867afac0e21589cf9271b51d4eb207fed2a10.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Highland Hawk — Number + Street sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-5af27d1c-0c09-4712-a3e2-109472b544b4.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/highland-hawk-number-street-anthracite-silver-v1.png",
+      "url": "/weekend/listing/highland-hawk-number-street-anthracite-silver-v1.png"
+    },
+    {
+      "id": "english-oak-number-street",
+      "name": "English Oak — Number + Street",
+      "source": "/weekend/standalone/assets/1096da4a79fdf066be43c03ac46b4cd3868d17af057b61ff30674686f870579e.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing English Oak — Number + Street sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-80320f7d-6c85-4dc0-a579-9b66203b789c.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/english-oak-number-street-anthracite-silver-v1.png",
+      "url": "/weekend/listing/english-oak-number-street-anthracite-silver-v1.png"
+    },
+    {
+      "id": "OFFSET_SQUARE_V1",
+      "name": "Offset Square",
+      "source": "/weekend/standalone/assets/25083793ee1090dd81a3ffdb5a0043d34cb829b7dcde576882e7e92f5a3c1fd5.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Offset Square sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-b072e0e9-e476-463f-b269-8042c948979e.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/offset_square_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/offset_square_v1-anthracite-silver-v1.png"
+    },
+    {
+      "id": "CONTOUR_ARCH_V1",
+      "name": "Contour Arch",
+      "source": "/weekend/standalone/assets/05c8e6d2fc5b09d7de614d8eab800eee7ed9db7241328684958a47cfa769c0ee.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Contour Arch sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-8a936016-0d7a-446c-8a6c-c279038bfce7.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/contour_arch_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/contour_arch_v1-anthracite-silver-v1.png"
+    },
+    {
+      "id": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "name": "Monolith Vertical Address",
+      "source": "/weekend/standalone/assets/33f794de1ec77029feef675c728a75cf306507cd9d3c21801f7ce6181f3cc6a7.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Monolith Vertical Address sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-8a16b17f-a12f-4b87-b910-d982e42ccc9d.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_vertical_address_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/monolith_vertical_address_v1-anthracite-silver-v1.png"
+    },
+    {
+      "id": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "name": "Monolith Square House Name",
+      "source": "/weekend/standalone/assets/bc1a675df444a6f1fc6913d580e0533c434130411c58550489a7c53db98151dc.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Monolith Square House Name sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-36e026a8-527c-47b2-b410-7db7bac03b74.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_square_house_name_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/monolith_square_house_name_v1-anthracite-silver-v1.png"
+    },
+    {
+      "id": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "name": "Monolith Horizontal House Name",
+      "source": "/weekend/standalone/assets/a8bd6dd11dbbf92c83fac76621b391e23c4651e8cc6b76e6322cf84294cce4e1.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Monolith Horizontal House Name sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-66a4cd9a-e556-40db-87e0-a4c5aba20c81.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_horizontal_house_name_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/monolith_horizontal_house_name_v1-anthracite-silver-v1.png"
+    },
+    {
+      "id": "DATUM_LANDSCAPE_V1",
+      "name": "Datum Landscape",
+      "source": "/weekend/standalone/assets/cdc10448ab589d01189ca99f9f45480bea491a57e4001fc318d44920a9e9d606.webp",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: background-extraction. Image 1 is the edit target: the existing Datum Landscape sign in Anthracite and Mirror Silver. Remove ONLY the external grey studio wall and cast shadow outside the product. Preserve the EXACT sign design, shape, thickness, perspective, anthracite face, silver mirrored artwork and backing, metal fixings, every letter and number exactly as shown in the reference. Do not recolour, redesign or retype anything. The mirrored silver visible within letters/artwork must stay opaque, not holes. One centred whole uncropped sign on a genuinely transparent alpha background, square canvas, longest product dimension 82% of canvas with clear margin on all sides. Preserve all fine details, reflections and photographic materials. No props, wall, floor, shadow outside product, text additions or watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-b634450d-4fe6-42a4-b2f7-c4cab6529c8b.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/datum_landscape_v1-anthracite-silver-v1.png",
+      "url": "/weekend/listing/datum_landscape_v1-anthracite-silver-v1.png"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "cottage-wide",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: compositing. Asset type: warm lifestyle house-sign storefront hero photograph, landscape 3:2. Image 1 is the edit target and exact house-sign/doorway reference. Widen the camera view substantially to show the complete sage green front door from lintel to doorstep, its brass handle and letterbox, red brick cottage wall, a terracotta pot with seasonal foliage and a welcoming front path. Keep the existing Botanical Bee rectangular Sage and Mirror Gold sign mounted to the RIGHT of the door at natural plausible house-sign scale, approximately 30cm wide against a 90cm door. Preserve the bee design, diamond-ended divider, rounded outline and exact sign text '195' and 'WILLOW MEWS'. Door takes left half, the sign on the brick wall occupies around 20-24% of total image width in the right half near vertical centre. The entire sign must be visible, crisp and unobstructed. Eye-level editorial architectural photography, warm late-afternoon light, tactile brick, soft natural shadows, lived-in British cottage character, calm and believable. Keep wall and doorway sharp, with gentle foreground depth. No people, no overlay text, no added logos, no watermark. Do not create a giant sign or a close-up product crop.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-fb75544d-7e97-4c58-8ca9-f26d5f204ba3.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/lifestyle-cottage-wide-v2.png"
+    },
+    {
+      "id": "stone-wide",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: compositing. Asset type: lifestyle e-commerce hero photograph, landscape 3:2. Image 1 is the exact Tree of Life Anthracite and Mirror Silver sign reference. Image 2 is supporting architectural style reference only. Create a wider eye-level view of a welcoming British limestone house entrance showing a complete deep navy timber front door from lintel to doorstep, brass door knocker and letterbox, limestone masonry, a potted hydrangea and a small stone step. Mount the exact sign from image 1 on the wall to the RIGHT of the door at natural house-sign scale about 30cm wide against a 90cm-wide door. Preserve the rectangular sign outline, tree motif, divider, exact wording '195' and 'WILLOW MEWS', anthracite face and mirrored SILVER finish; do NOT use the sage/gold sign or the wording from image 2. Door in left half, whole sign clearly visible and readable on right near vertical centre, sign 20-24% of image width. Warm natural afternoon sunlight, quiet lived-in charm, tactile stone, realistic photographic materials and gentle shadows. No people, no overlay graphics or extra text, no watermark. Show the home entrance with breathing room, not a close-up or giant product.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-24c7d857-7b8a-4970-9981-12129e6e88e1.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/lifestyle-stone-wide-v2.png"
+    },
+    {
+      "id": "modern-wide",
+      "mode": "built-in image_gen edits",
+      "prompt": "Use case: compositing. Asset type: lifestyle house-sign storefront hero photograph, landscape 3:2. Image 1 is edit target and exact sign/doorway reference. Widen the view substantially to show the whole terracotta front door from lintel to doorstep, its brass handle, warm ivory rendered wall, a large pot of ornamental grass and the natural paving by the entrance. Keep the exact square Sage and Mirror Gold number-only sign reading '57' to the RIGHT of the door, in natural house-sign scale about 25cm wide against a 90cm-wide door, approximately 18-22% of total frame width. Preserve its outline, number typeface and mirrored gold finish. Door takes left half, whole sign visible on right near vertical centre and unobstructed. Warm modern British home, editorial architectural photograph, afternoon light, soft shadows and tactile materials, calm welcoming mood. No people, no text overlays, no logos or watermark. No giant sign and no close-up crop.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-4afa5c72-0e3e-4d21-a0c9-8fc9f6a910d3.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/lifestyle-modern-wide-v2.png"
+    }
+  ]
+}

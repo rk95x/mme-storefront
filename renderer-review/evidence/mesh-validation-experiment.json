@@ -1,0 +1,42 @@
+{
+  "at": "2026-10-27T14:21:30.236Z",
+  "status": "INTEGRATED_ISOLATED_PREVIEW48_FULL_JOURNEY_PASSED",
+  "source": "mesh-validation-fast-experiment.mjs",
+  "evidence": "remote-prepare-validation-compare-1/result.json",
+  "rows": [
+    {
+      "productId": "tree-of-life",
+      "geometryHash": "5A70B2F466856A66D9D4711454807A342BE60AA4F2F0E748BECCBD04C3BB1AB7",
+      "sameResult": true,
+      "originalMs": 536.5,
+      "fastMs": 175.09999999999127
+    },
+    {
+      "productId": "motif-cat",
+      "geometryHash": "3AB693DE8D513DA944E9DBBBA804AE3F14A954CE698D67C90448893438BC5AFB",
+      "sameResult": true,
+      "originalMs": 383,
+      "fastMs": 143.10000000000582
+    }
+  ],
+  "canonicalGeometryChanged": false,
+  "calibrationPreviewChanged": false,
+  "fullCustomerJourneyVerificationPending": false,
+  "cleanup": {
+    "deletion": {
+      "status": "closed"
+    },
+    "closedVerified": true
+  },
+  "finalInventory": [],
+  "normalJourneyEvidence": "remote-first-opening-43/result.json",
+  "normalValidationMs": 138.60000000003492,
+  "normalColdMs": 9715,
+  "appearanceComparison": {
+    "meanAbsoluteChannelDifference": 0.000058746337890625,
+    "maximumChannelDifference": 1,
+    "changedPixelsOver2Levels": 0,
+    "reviewRequired": true
+  },
+  "causalLimit": "Remote host variability affects total startup. Paired original/fast validation isolates CPU saving; geometry is unchanged."
+}

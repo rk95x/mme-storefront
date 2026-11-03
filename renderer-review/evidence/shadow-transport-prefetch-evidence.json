@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-27T15:09:27.349Z",
+  "preview": 49,
+  "run": 44,
+  "passed": true,
+  "inducedDelayMs": 4200,
+  "spans": [
+    {
+      "name": "shadow.transport.prefetchDownload",
+      "startMs": 3664.699804687494,
+      "durationMs": 4774.599999999977
+    },
+    {
+      "name": "shadow.begin",
+      "startMs": 8923.699804687494,
+      "durationMs": 627.1999999999534
+    }
+  ],
+  "originalShadowFallback": false,
+  "photoHeld": true,
+  "photoReturn": true,
+  "iframeDisposed": true,
+  "comparison": {
+    "meanAbsoluteChannelDifference": 0.000058746337890625,
+    "maximumChannelDifference": 1,
+    "changedPixelsOver2Levels": 0,
+    "reviewRequired": true
+  },
+  "physicalPhoneVerified": false,
+  "canonicalUnchanged": true
+}

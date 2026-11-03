@@ -1,0 +1,774 @@
+{
+  "buildId": "mme-lovely-wall-three-locked-metals-adhesive-20261021-v2",
+  "configuration": {
+    "family": "MR",
+    "productId": "botanical-bee",
+    "sizeId": "298",
+    "number": "57",
+    "address": "CEDAR LANE",
+    "face": "SG",
+    "back": "MG",
+    "fixing": "ADHESIVE",
+    "scene": "buff-ashlar",
+    "profile": "portal",
+    "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+  },
+  "dimensionsMm": [
+    298,
+    212.857142857
+  ],
+  "openingCamera": {
+    "width": 1024,
+    "height": 1280,
+    "aspect": 0.8,
+    "position": [
+      0.31066271434685017,
+      0.06126774247487387,
+      0.9874671455447079
+    ],
+    "quaternion": [
+      -0.022175355264882166,
+      0.15639503341028413,
+      0.0035122313379033435,
+      0.987439372272083
+    ],
+    "fov": 26.649062523781566,
+    "near": 0.10000000149011612,
+    "far": 1000,
+    "matrixWorld": [
+      0.9510564884124914,
+      0,
+      -0.3090169963467494,
+      0,
+      -0.013872462030294463,
+      0.998991847038269,
+      -0.04269504639085787,
+      0,
+      0.30870545812174016,
+      0.04489222913980484,
+      0.9500977202015806,
+      0,
+      0.31066271434685017,
+      0.06126774247487387,
+      0.9874671455447079,
+      1
+    ],
+    "projection": [
+      5.277777671813965,
+      0,
+      0,
+      0,
+      0,
+      4.222222328186035,
+      0,
+      0,
+      -0.00020172446966171265,
+      -0.24596814066171646,
+      -1.0001999139785767,
+      -1,
+      0,
+      0,
+      -0.20002000033855438,
+      0
+    ]
+  },
+  "registration": {
+    "id": "hero-wall-300-v2",
+    "width": 1122,
+    "height": 1402,
+    "source": "/turbo-customer-6.3.0/approved-gold-review-v1/loved-wall-extension-v1/extension-attempt.png",
+    "sha256": "4d0eb5a3bb89032cfef4f691d6229a5b05f878b702f113208db0c1cc39b34f32",
+    "pixelToWall": [
+      0.0015803827130723691,
+      -2.2787747362673594e-20,
+      -0.8226327036947729,
+      -0.0002635960670283723,
+      -0.0015312149738924592,
+      0.7728419384791113,
+      0.0007272727272727264,
+      5.248327025500757e-20,
+      1
+    ],
+    "wallToPixel": [
+      458.9975128064098,
+      6.111126153968377e-15,
+      377.5863649491131,
+      -247.50099651587166,
+      -653.0761630797847,
+      301.12223391807896,
+      -0.33381637295011585,
+      2.9831117379315466e-17,
+      0.7253917345824634
+    ],
+    "authority": "Local wall rectification from two observed mortar lines. Approximate 75 mm cylinder width is an owner-supplied visual scale assumption, applied to its projected wall-plane footprint. Lamp protrusion/actual dimensions are unknown. No independent building survey is claimed.",
+    "doorJambPixels": [
+      [
+        350,
+        175
+      ],
+      [
+        350,
+        1150
+      ]
+    ],
+    "wallGroundCorner": [
+      380,
+      1160
+    ],
+    "mountSourcePixel": [
+      520.5275259532043,
+      415.11671495871866
+    ],
+    "limits": "Photographic wall plane, with baked doorway/lamp/plant appearance. Bounded motion does not provide independent architectural parallax.",
+    "mortarSourcePoints": [
+      [
+        380,
+        510
+      ],
+      [
+        835,
+        450
+      ],
+      [
+        835,
+        620
+      ],
+      [
+        380,
+        645
+      ]
+    ],
+    "lampSourceWidthEndpoints": [
+      [
+        381,
+        250
+      ],
+      [
+        439,
+        250
+      ]
+    ],
+    "lampAssumedWidthMm": 75
+  },
+  "goldRGB": [
+    0.9,
+    0.66,
+    0.27
+  ],
+  "variant": "baseline",
+  "limits": {
+    "yaw": [
+      -40,
+      25
+    ],
+    "pitch": [
+      -22,
+      22
+    ],
+    "zoom": [
+      0.72,
+      1.25
+    ]
+  },
+  "proof": {
+    "hero": {
+      "left": 164.616031571694,
+      "right": 918.7769232254054,
+      "top": 373.4387695500702,
+      "bottom": 960.3929470599729,
+      "width": 0.7364852457555775
+    },
+    "smallerSameCamera": {
+      "left": 267.99271691856086,
+      "right": 798.1662342570664,
+      "top": 454.3196888370154,
+      "bottom": 867.6073873178045,
+      "width": 0.5177475755258844
+    },
+    "independentAxisLimits": {
+      "yaw": [
+        -40,
+        25
+      ],
+      "pitch": [
+        -22,
+        22
+      ],
+      "zoom": [
+        0.72,
+        1.25
+      ]
+    },
+    "rendered": false,
+    "cameraAdjustment": {
+      "restoredFrom": "hero-wall-300-v2",
+      "yawDegrees": 18,
+      "pitchDegrees": 2.5729999896992837,
+      "matrixWorldUnchanged": true,
+      "positionUnchanged": true,
+      "fovUnchanged": true,
+      "zoomUnchanged": true,
+      "onlyProjectionIndexChanged": 9,
+      "verticalFramingShiftPixels": -150,
+      "outputSize": [
+        1024,
+        1280
+      ],
+      "orbitBehaviourUnchanged": true
+    },
+    "orientation": {
+      "signRotated": false,
+      "signTranslated": false,
+      "wallZ": 0,
+      "faceFrontZ": 0.01,
+      "backZ": [
+        0.004,
+        0.007
+      ],
+      "description": "Both sheets remain parallel to physical wall; photo mortar is rectified into that plane."
+    },
+    "measurements": {
+      "scope": "Analytic projection at 1024 x 1280, not a local render. Actual product silhouette is measured on Samsung after Generate. Lamp endpoints refer to visible cylinder body, excluding mounting plate.",
+      "lampSourceEndpoints": [
+        [
+          381,
+          250
+        ],
+        [
+          439,
+          250
+        ]
+      ],
+      "lampImageEndpoints": [
+        [
+          125.45721090902737,
+          -53.38231612167945
+        ],
+        [
+          299.5421843436952,
+          -13.94387357675086
+        ]
+      ],
+      "lampWidthPixels": 174.08497343466786,
+      "signWidthPixels": 754.1608916537114,
+      "ratio": 4.332142382965291,
+      "smallerWidthPixels": 530.1735173385056,
+      "smallerRatio": 3.0454869646602427,
+      "physical298Ratio": 3.973333333333333,
+      "physical210Ratio": 2.8,
+      "previousLampWidthPixels": 228.5292668152403,
+      "previousSignWidthPixels": 811.8885137587703
+    },
+    "mortarWorld": [
+      [
+        -0.17400000000000004,
+        -0.08480671228241222
+      ],
+      [
+        0.3092112827447517,
+        -0.08480671228241231
+      ],
+      [
+        0.3092112827447517,
+        -0.2467621422133455
+      ],
+      [
+        -0.174,
+        -0.24676214221334544
+      ]
+    ],
+    "mortarImage": [
+      [
+        127.40607643253315,
+        872.2021084936722
+      ],
+      [
+        1380.533951068002,
+        929.1831529141848
+      ],
+      [
+        1373.9048879873787,
+        1385.936139270723
+      ],
+      [
+        129.94498680492416,
+        1267.4833230785553
+      ]
+    ],
+    "signCorners": [
+      [
+        167.70580289292866,
+        909.0959163805098
+      ],
+      [
+        914.8223578153668,
+        960.3929470599729
+      ],
+      [
+        918.7769232254054,
+        374.6005788747543
+      ],
+      [
+        164.616031571694,
+        373.4387695500702
+      ]
+    ],
+    "lampBottom": [
+      213.89216982975552,
+      296.22663363002295
+    ],
+    "jamb": [
+      125.61822729599692,
+      593.8531026092845
+    ],
+    "placement": {
+      "translationMetres": [
+        0,
+        -0.05,
+        0
+      ],
+      "parts": "Both canonical holeless acrylic sheets; no mechanical fixings",
+      "rotationUnchanged": true,
+      "wallGapUnchanged": true,
+      "sourceWallMappingUnchanged": true,
+      "sourceMountPixelBefore": [
+        520.5275259532043,
+        415.11671495871866
+      ],
+      "sourceMountPixelAfter": [
+        520.5275259532043,
+        460.1321274555054
+      ],
+      "shadowRebuiltFromTranslatedMeshes": true,
+      "localReflectionsPreparedAfterTranslation": true
+    },
+    "crop": {
+      "selectedUpperCylinderBoundarySource": [
+        [
+          381,
+          250
+        ],
+        [
+          439,
+          250
+        ]
+      ],
+      "projectedBoundaryPixels": [
+        [
+          125.45721090902737,
+          -53.38231612167945
+        ],
+        [
+          299.5421843436952,
+          -13.94387357675086
+        ]
+      ],
+      "lowerLampRimPixels": [
+        213.89216982975552,
+        146.22663363002295
+      ],
+      "description": "Only vertical lens shift. The source cylinder body at y=250 and everything above it is cropped from the opening; lower body, illuminated rim and wall remain. No supplied new screenshot was available for a tighter warp mask.",
+      "fullSignVisible": true
+    }
+  },
+  "originalsPreserved": true,
+  "noLocalRendering": true,
+  "visualApprovalPending": true,
+  "assemblyTranslationMetres": [
+    0,
+    -0.05,
+    0
+  ],
+  "startupRepair": {
+    "cause": "Old guard conflated face local axes with absolute position: face.position.y===0 rejected authorised world translation y=-0.05.",
+    "correction": "Retain axis/depth/scale validation in canonical mount coordinates and validate all eight assembly parts against the exact recorded [0,-0.05,0] translation.",
+    "renderingVerifiedOnWorkshop": false
+  },
+  "finishTransfer": {
+    "gold": "D1 stage B AgX bypass x4",
+    "silver": "S-2 Neutral Silver AgX bypass x4",
+    "ownerApproved": true,
+    "sceneApprovalPending": true,
+    "rose": "R-depth-2 +16% inner-wall diffuse lift; x4.2"
+  },
+  "constructionTransfer": {
+    "authority": "Existing catalogue ADHESIVE offer and unchanged canonical compiler",
+    "padsSuppliedLoose": true,
+    "renderPads": false,
+    "faceOriginZ": 0.007,
+    "backingOriginZ": 0.004,
+    "expectedParts": 2,
+    "fixingHoles": 0,
+    "referenceMountingRetainedInPreviousVersion": "STANDOFF"
+  },
+  "retainedStandoffBaseline": {
+    "materials": [
+      {
+        "color": [
+          0.25739631056785583,
+          0.29832902550697327,
+          0.12208651751279831
+        ],
+        "roughness": 0.5,
+        "metalness": 0,
+        "programKey": "b1-source-sage-surfaces-v1-proof-agx-0-cycles-b1-split-world-v1"
+      },
+      {
+        "color": [
+          0.9,
+          0.66,
+          0.27
+        ],
+        "roughness": 0.009,
+        "metalness": 1,
+        "programKey": "b1-source-gold-v1-proof-agx-0-cycles-b1-split-world-v1-decorative-cutout-local-reflection-half-v1"
+      },
+      {
+        "color": [
+          0.58701634407,
+          0.47699978948,
+          0.24286681414
+        ],
+        "roughness": 0.25,
+        "metalness": 1,
+        "programKey": "b1-source-brass-v1-proof-agx-0-cycles-b1-split-world-v1"
+      }
+    ],
+    "output": [
+      5,
+      0.8122523896446279,
+      "srgb"
+    ],
+    "environment": {
+      "id": "cycles-b1-active-world",
+      "sourceGlossySHA256": "ae02062a40511d07df8a8c3d4bf116f067302beaf0f9ad13f20c76ea60c23aae",
+      "sourceDiffuseSHA256": "e841ebb8c74d546cce7e274e28b7260a6f83737ffb46fafa74b4cf3aaab31412",
+      "glossySourceResolution": [
+        8192,
+        4096
+      ],
+      "glossyRawResolution": [
+        4096,
+        2048
+      ],
+      "diffuseSourceResolution": [
+        8192,
+        4096
+      ],
+      "diffuseRawResolution": [
+        2048,
+        1024
+      ],
+      "pmrem": [
+        1536,
+        2048
+      ],
+      "radianceIntensity": 1,
+      "diffuseStrength": 0.550000011920929,
+      "glossyMappingAlreadyBaked": true,
+      "glossyHSVAlreadyBaked": true,
+      "resample": "Integer linear-radiance box average; half-float storage; no display transform",
+      "worldAxes": "Existing canonical Blender sign axes, not rotated glTF interchange axes"
+    },
+    "sourceLights": [
+      {
+        "name": "VD02 subtle door-edge downlight",
+        "type": "RectAreaLight",
+        "matrix": [
+          0.7926239371299744,
+          0,
+          0.6097108721733093,
+          0,
+          0.5735839605331421,
+          0.3391079008579254,
+          -0.7456589341163635,
+          0,
+          -0.20675776898860931,
+          0.9407474994659424,
+          0.2687850296497345,
+          0,
+          -0.10000000149011612,
+          0.23100000619888306,
+          0.020999999716877937,
+          1
+        ],
+        "intensity": 38.81828094421718
+      },
+      {
+        "name": "VD02 large neutral entrance daylight",
+        "type": "RectAreaLight",
+        "matrix": [
+          0.7553744912147522,
+          0,
+          0.655293345451355,
+          0,
+          0.2876225411891937,
+          0.8985252380371094,
+          -0.33155035972595215,
+          0,
+          -0.5887976288795471,
+          0.43892183899879456,
+          0.6787230968475342,
+          0,
+          -0.550000011920929,
+          0.44999998807907104,
+          0.6499999761581421,
+          1
+        ],
+        "intensity": 10.773565773700337
+      },
+      {
+        "name": "VD02 gentle sky bounce",
+        "type": "RectAreaLight",
+        "matrix": [
+          0.7486460208892822,
+          0,
+          -0.6629699468612671,
+          0,
+          -0.10026316344738007,
+          0.9884980916976929,
+          -0.11322025209665298,
+          0,
+          0.6553444862365723,
+          0.15123336017131805,
+          0.7400351762771606,
+          0,
+          0.6499999761581421,
+          0.15000000596046448,
+          0.75,
+          1
+        ],
+        "intensity": 0.6366197723675814
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.738213975428561,
+          0.2553195269785344,
+          0.612620327221947,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.675895760456721,
+          0.44999998807907104,
+          0.5407844185829163,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.613577545484881,
+          0.6446804491796077,
+          0.4689485099438855,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.612318226892769,
+          0.2553195269785344,
+          0.7218358847971729,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.550000011920929,
+          0.44999998807907104,
+          0.6499999761581421,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.4876817969490889,
+          0.6446804491796077,
+          0.5781640675191113,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.486422478356977,
+          0.2553195269785344,
+          0.8310514423723987,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.42410426338513696,
+          0.44999998807907104,
+          0.7592155337333679,
+          1
+        ],
+        "intensity": 0
+      },
+      {
+        "name": "B1 key rectangle visibility sample",
+        "type": "SpotLight",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.36178604841329687,
+          0.6446804491796077,
+          0.6873796250943371,
+          1
+        ],
+        "intensity": 0
+      }
+    ],
+    "hardware": {
+      "anisotropy": 0.3369177,
+      "roughness": 0.25,
+      "leftBaseColorLinear": [
+        0.58701634407,
+        0.47699978948,
+        0.24286681414
+      ],
+      "rightBaseColorLinear": [
+        0.32977064880622803,
+        0.23838842082377928,
+        0.10727478937070069
+      ],
+      "rightOnlyGuard": "configuration.back === MG; MS is a no-op",
+      "sameShaders": true
+    },
+    "localCutoutReflectionStrength": 0.9
+  },
+  "mountAlignment": {
+    "radians": 0.020652241852847076,
+    "degrees": 1.1832862956515768,
+    "authority": "Owner correction 22 October 2026; exact phase6 0.6.3 mounting"
+  }
+}

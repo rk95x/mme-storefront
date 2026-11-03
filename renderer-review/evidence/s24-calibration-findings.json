@@ -1,0 +1,116 @@
+{
+  "at": "2026-10-27T15:02:40.758Z",
+  "status": "PHONE_RECORDS_RETRIEVED_AND_REVIEWED_TARGET_NOT_MET",
+  "deploymentId": "b44a3c4f-d1c3-4817-af7e-4a8dc2a3f37d",
+  "ownerDeclaredDevice": "Samsung S24 Ultra",
+  "browserReported": "Chrome/156.0.0.0",
+  "geometryHash": "14E9315FCF9CB022750D5D9ED58834300B839B973BF72A2E96FFBAB0F626C801",
+  "firstCompletedStartupMs": 43463,
+  "firstAttemptCancelledMs": 20453.19999998808,
+  "cleanColdStartEstablished": false,
+  "coldLimitation": "A cancelled 20.45-second initial attempt precedes the first completed startup and may have warmed assets or geometry. Do not describe 43.463 seconds as a clean cold sample.",
+  "retainedReopeningsMs": [
+    130.5,
+    128.8
+  ],
+  "comparison": [
+    {
+      "stage": "tapToInteractiveMs",
+      "phoneMs": 43463,
+      "swiftShaderMs": 13750
+    },
+    {
+      "stage": "geometry.awaitInitial",
+      "phoneMs": 20.899999976158142,
+      "swiftShaderMs": 2427.5
+    },
+    {
+      "stage": "fixed.pmrem-glossy.loadVerifyDecode",
+      "phoneMs": 19579,
+      "swiftShaderMs": 1832.7999999999884
+    },
+    {
+      "stage": "fixed.pmrem-diffuse.loadVerifyDecode",
+      "phoneMs": 19470.5,
+      "swiftShaderMs": 1654.4000000000233
+    },
+    {
+      "stage": "startup.plate.decode",
+      "phoneMs": 11650.699999988079,
+      "swiftShaderMs": 495.8999999999651
+    },
+    {
+      "stage": "startup.wall.loadVerifyDecode",
+      "phoneMs": 15077.5,
+      "swiftShaderMs": 1178.5999999999767
+    },
+    {
+      "stage": "environment.whiteStudio.loadAndParse",
+      "phoneMs": 5278.5,
+      "swiftShaderMs": 396.20000000001164
+    },
+    {
+      "stage": "shadow.begin",
+      "phoneMs": 13911.899999976158,
+      "swiftShaderMs": 960.2000000000116
+    },
+    {
+      "stage": "shadow.complete",
+      "phoneMs": 708,
+      "swiftShaderMs": 0.20000000001164153
+    },
+    {
+      "stage": "shadow.source.loadOnMiss",
+      "phoneMs": 10629.899999976158,
+      "swiftShaderMs": null
+    },
+    {
+      "stage": "reflections.prepare",
+      "phoneMs": 101.80000001192093,
+      "swiftShaderMs": 133.5
+    },
+    {
+      "stage": "finishes.prepare",
+      "phoneMs": 50.5,
+      "swiftShaderMs": 48.90000000002328
+    },
+    {
+      "stage": "first-live-render",
+      "phoneMs": 885.1000000238419,
+      "swiftShaderMs": 6063.5
+    }
+  ],
+  "observedErrors": [],
+  "shadowFallbackObserved": true,
+  "pipelineFallbacks": 0,
+  "shadowFallbackReason": "Strongly indicated 3000ms prepared-resource timeout: envelope loadValidate measured 3003.9ms and source read has a 3000ms timeout. Exact rejection warning was not uploaded; other rejection reasons cannot be conclusively excluded.",
+  "missingMeasurements": [
+    "GPU renderer/hardware attestation",
+    "Per-resource network timing and throughput",
+    "Exact prepared-shadow rejection warning",
+    "Clean cold completed startup"
+  ],
+  "interpretation": "Phone first-frame time is about 6.85 times faster than reference SwiftShader, yet total startup is about 3.16 times slower. Resource download/decode and fallback waits dominate this phone attempt. SwiftShader is useful for functional regression checks and staged comparisons, not a universal phone timing predictor.",
+  "overlapCaution": "Asset/decode spans overlap each other and contain subspans; do not add them.",
+  "nextCorrection": "Early download-only prepared-shadow transport after photographic admission; retain exact validation and original fallback. Verify with deliberately delayed transport over three seconds before asking for any phone retest.",
+  "nonoverlappingPhases": [
+    {
+      "environment": "Owner S24 completed retry",
+      "preShadowMs": 27573.499902367592,
+      "shadowPhaseMs": 14765.300048828125,
+      "reflectionsAndFinishMs": 152.39990234375,
+      "firstFrameMs": 885.1000000238419,
+      "finalHandoffMs": 86.70014643669128,
+      "totalMs": 43463
+    },
+    {
+      "environment": "SwiftShader",
+      "preShadowMs": 6385.700097656285,
+      "shadowPhaseMs": 1084.800048828125,
+      "reflectionsAndFinishMs": 182.60009765625,
+      "firstFrameMs": 6063.5,
+      "finalHandoffMs": 33.399755859340075,
+      "totalMs": 13750
+    }
+  ]
+}

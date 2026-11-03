@@ -1,0 +1,578 @@
+{
+  "schema": "mme-supplied-entrance-physical-camera-inference.v1",
+  "status": "INFERRED_FROM_SINGLE_IMAGE_NOT_SURVEYED_NOT_EXIF_NOT_RENDER_VALIDATED",
+  "source": {
+    "path": "source.png",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "bytes": 3245484,
+    "sha256": "bf0574be5a9cd098661400aed2a229f8bc40b5a67e39ad0f0fb97d1d5e466b7f"
+  },
+  "hypotheses": {
+    "principalPoint": [
+      768,
+      512
+    ],
+    "squarePixels": true,
+    "zeroSkew": true,
+    "worldWallHeightMetres": 2.3,
+    "wallControlPoints": [
+      [
+        589,
+        122
+      ],
+      [
+        1489,
+        253
+      ],
+      [
+        1491,
+        811
+      ],
+      [
+        576,
+        899
+      ]
+    ],
+    "wallCornersAreRectangular": true,
+    "lensDistortionAssumedZero": true
+  },
+  "intrinsics": {
+    "focalPixels": 1319.8388783386463,
+    "focalSquared": 1741974.664774216,
+    "principalPoint": [
+      768,
+      512
+    ],
+    "KRowMajor": [
+      1319.8388783386463,
+      0,
+      768,
+      0,
+      1319.8388783386463,
+      512,
+      0,
+      0,
+      1
+    ],
+    "fovVerticalDegrees": 42.405149671933216,
+    "fovHorizontalDegrees": 60.38932639156255
+  },
+  "wall": {
+    "widthMetres": 3.8452480191116356,
+    "heightMetres": 2.3,
+    "initialWidthHypothesisMetres": 3,
+    "whyWidthChanged": "Equal-norm orthogonal homography columns under a centred square-pixel pinhole camera require this width when height is2.3m.",
+    "mountAbsoluteMetres": [
+      0.6348572887884923,
+      1.5201422491685739,
+      0
+    ],
+    "mountPixel": [
+      780,
+      395
+    ],
+    "mountWorld": [
+      3.552713678800501E-15,
+      -3.885780586188048E-16,
+      0
+    ],
+    "boundsRebased": {
+      "min": [
+        -0.6348572887884923,
+        -1.5201422491685739,
+        0
+      ],
+      "max": [
+        3.210390730323143,
+        0.7798577508314259,
+        0
+      ]
+    },
+    "sourcePixelDensityAtMount": {
+      "x": 289.60865360062365,
+      "y": 315.608908155122
+    },
+    "sign210x150SourceQuad": [
+      [
+        749.0338798045248,
+        416.94952845807325
+      ],
+      [
+        809.7705932086842,
+        420.378866522845
+      ],
+      [
+        810.3173831324054,
+        373.510311926766
+      ],
+      [
+        749.6569264446454,
+        369.13310483079056
+      ]
+    ]
+  },
+  "decomposition": {
+    "lambda": 3.870752982587909,
+    "rotationWorldToOpenCVColumns": [
+      [
+        0.9165569832573021,
+        0.02332412728742793,
+        0.3992233479251352
+      ],
+      [
+        0.012571168393793406,
+        -0.9994847766238825,
+        0.029532135417585828
+      ],
+      [
+        0.39970647000954157,
+        -0.022049181013987743,
+        -0.9163779632057527
+      ]
+    ],
+    "translationBeforeRebase": [
+      -0.56308734714071,
+      1.1349729340804935,
+      3.870752982587909
+    ],
+    "translationAfterRebase": [
+      0.037905498466998436,
+      -0.3695786100532308,
+      4.169095881629165
+    ],
+    "orthogonality": {
+      "dot12": -3.469446951953614E-18,
+      "dot13": 0,
+      "dot23": 0,
+      "norms": [
+        1,
+        1,
+        1
+      ],
+      "determinant": 1
+    }
+  },
+  "threeCamera": {
+    "position": [
+      -1.6905228664650727,
+      -0.49298701506346965,
+      3.7971676137586687
+    ],
+    "quaternion": [
+      0.013174249766750516,
+      -0.2040525852328437,
+      0.009167924036663534,
+      0.9788283459175743
+    ],
+    "matrixWorld": [
+      0.9165569832573023,
+      0.012571168393793415,
+      0.3997064700095417,
+      0,
+      -0.023324127287427932,
+      0.9994847766238827,
+      0.022049181013987746,
+      0,
+      -0.3992233479251353,
+      -0.029532135417585835,
+      0.9163779632057529,
+      0,
+      -1.6905228664650727,
+      -0.49298701506346965,
+      3.7971676137586687,
+      1.0000000000000002
+    ],
+    "matrixWorldInverse": [
+      0.9165569832573021,
+      -0.02332412728742793,
+      -0.3992233479251352,
+      0,
+      0.012571168393793406,
+      0.9994847766238825,
+      -0.029532135417585828,
+      0,
+      0.39970647000954157,
+      0.022049181013987743,
+      0.9163779632057527,
+      0,
+      0.037905498466998436,
+      0.3695786100532308,
+      -4.169095881629165,
+      1
+    ],
+    "projection": [
+      1.718540206170112,
+      0,
+      0,
+      0,
+      0,
+      2.577810309255168,
+      0,
+      0,
+      0,
+      0,
+      -1.0002000200020003,
+      -1,
+      0,
+      0,
+      -0.20002000200020004,
+      0
+    ],
+    "projectionInverse": [
+      0.5818892082999736,
+      0,
+      0,
+      0,
+      0,
+      0.38792613886664906,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -4.999499999999999,
+      0,
+      0,
+      -0.9999999999999999,
+      5.000499999999999
+    ],
+    "fov": 42.405149671933216,
+    "aspect": 1.5,
+    "near": 0.1,
+    "far": 1000,
+    "zoom": 1,
+    "width": 1536,
+    "height": 1024,
+    "azimuthFromMountDegrees": -23.99892861734226,
+    "elevationFromMountDegrees": -6.764067647482103,
+    "distanceFromMountMetres": 4.1856165192287,
+    "opticalAxisWallIntersection": [
+      -0.03627317009031583,
+      -0.3706155999101639,
+      -4.440892098500626E-16
+    ]
+  },
+  "verification": {
+    "corners": [
+      {
+        "world": [
+          -0.6348572887884923,
+          0.7798577508314259,
+          0
+        ],
+        "expectedPixel": [
+          589,
+          122
+        ],
+        "actualPixel": [
+          588.9999999999999,
+          122
+        ],
+        "errorPixels": 1.1368683772161603E-13
+      },
+      {
+        "world": [
+          3.210390730323143,
+          0.7798577508314259,
+          0
+        ],
+        "expectedPixel": [
+          1489,
+          253
+        ],
+        "actualPixel": [
+          1488.9999999999998,
+          252.99999999999994
+        ],
+        "errorPixels": 2.3437142008433856E-13
+      },
+      {
+        "world": [
+          3.210390730323143,
+          -1.5201422491685739,
+          0
+        ],
+        "expectedPixel": [
+          1491,
+          811
+        ],
+        "actualPixel": [
+          1490.9999999999998,
+          811
+        ],
+        "errorPixels": 2.2737367544323206E-13
+      },
+      {
+        "world": [
+          -0.6348572887884923,
+          -1.5201422491685739,
+          0
+        ],
+        "expectedPixel": [
+          576,
+          899
+        ],
+        "actualPixel": [
+          576,
+          899
+        ],
+        "errorPixels": 0
+      }
+    ],
+    "maxCornerErrorPixels": 2.3437142008433856E-13,
+    "mountPixelRoundTrip": [
+      780.0000000000011,
+      395.0000000000003
+    ],
+    "orthonormalTolerance": 1E-12
+  },
+  "features": [
+    {
+      "name": "door set outer back frame",
+      "assumedZMetres": 0,
+      "world": [
+        [
+          -2.10662381895448,
+          0.577645300974766,
+          4.440892098500626E-16
+        ],
+        [
+          -0.8183207985683054,
+          0.585450482634482,
+          0
+        ],
+        [
+          -0.8196306690520568,
+          -1.4258582537877604,
+          4.440892098500626E-16
+        ],
+        [
+          -2.0540503883582275,
+          -1.3906746837320374,
+          4.440892098500626E-16
+        ]
+      ],
+      "bounds": {
+        "min": [
+          -2.10662381895448,
+          -1.4258582537877604,
+          0
+        ],
+        "max": [
+          -0.8183207985683054,
+          0.585450482634482,
+          4.440892098500626E-16
+        ]
+      },
+      "edgeLengthsMetres": [
+        1.2883266640091253,
+        2.0113091629506195,
+        1.2349210205571006,
+        1.9690219724017426
+      ],
+      "reprojectionMaxPixels": 3.1496845549463694E-12,
+      "authority": "Image-selected corners; depth is an explicit inference, not recovered survey."
+    },
+    {
+      "name": "door set outer back frame",
+      "assumedZMetres": -0.18,
+      "world": [
+        [
+          -2.1263485662046957,
+          0.6283972920611227,
+          -0.18000000000000016
+        ],
+        [
+          -0.776975146179257,
+          0.6365724686332723,
+          -0.18000000000000016
+        ],
+        [
+          -0.7783471094413784,
+          -1.4700798526347385,
+          -0.18000000000000016
+        ],
+        [
+          -2.071282957630037,
+          -1.4332284492742429,
+          -0.17999999999999972
+        ]
+      ],
+      "bounds": {
+        "min": [
+          -2.1263485662046957,
+          -1.4700798526347385,
+          -0.18000000000000016
+        ],
+        "max": [
+          -0.776975146179257,
+          0.6365724686332723,
+          -0.17999999999999972
+        ]
+      },
+      "edgeLengthsMetres": [
+        1.3493981844448788,
+        2.1066527680154343,
+        1.2934609130008392,
+        2.062361005882407
+      ],
+      "reprojectionMaxPixels": 3.2335862336658224E-12,
+      "authority": "Image-selected corners; depth is an explicit inference, not recovered survey."
+    },
+    {
+      "name": "door leaf",
+      "assumedZMetres": -0.18,
+      "world": [
+        [
+          -1.857141944129567,
+          0.5952506153687835,
+          -0.17999999999999972
+        ],
+        [
+          -1.0119465203892342,
+          0.5921155914477931,
+          -0.18000000000000016
+        ],
+        [
+          -0.9783917003032349,
+          -1.4325549294988924,
+          -0.18000000000000016
+        ],
+        [
+          -1.8013873782036716,
+          -1.4127523477458808,
+          -0.18000000000000016
+        ]
+      ],
+      "bounds": {
+        "min": [
+          -1.857141944129567,
+          -1.4325549294988924,
+          -0.18000000000000016
+        ],
+        "max": [
+          -0.9783917003032349,
+          0.5952506153687835,
+          -0.17999999999999972
+        ]
+      },
+      "edgeLengthsMetres": [
+        0.8452012379821658,
+        2.024948553504885,
+        0.8232338841950592,
+        2.0087768595587856
+      ],
+      "reprojectionMaxPixels": 3.120310218937205E-12,
+      "authority": "Image-selected corners; depth is an explicit inference, not recovered survey."
+    },
+    {
+      "name": "window wall aperture",
+      "assumedZMetres": 0,
+      "world": [
+        [
+          1.0931820558022007,
+          0.5914418176958098,
+          0
+        ],
+        [
+          2.6626862963678883,
+          0.5557418876100833,
+          0
+        ],
+        [
+          2.6438734356932327,
+          -0.7615736207555118,
+          0
+        ],
+        [
+          1.1110851207521426,
+          -0.7405713462724165,
+          -4.440892098500626E-16
+        ]
+      ],
+      "bounds": {
+        "min": [
+          1.0931820558022007,
+          -0.7615736207555118,
+          -4.440892098500626E-16
+        ],
+        "max": [
+          2.6626862963678883,
+          0.5914418176958098,
+          0
+        ]
+      },
+      "edgeLengthsMetres": [
+        1.5699102032160317,
+        1.3174498367327958,
+        1.532932194832312,
+        1.3321334725616825
+      ],
+      "reprojectionMaxPixels": 1.2862197421537486E-12,
+      "authority": "Image-selected corners; depth is an explicit inference, not recovered survey."
+    },
+    {
+      "name": "window black outer frame",
+      "assumedZMetres": -0.08,
+      "world": [
+        [
+          1.1738531761181559,
+          0.566119657192711,
+          -0.08000000000000007
+        ],
+        [
+          2.67114231878626,
+          0.5379410161301306,
+          -0.08000000000000007
+        ],
+        [
+          2.663805374667448,
+          -0.7304561888658334,
+          -0.08000000000000007
+        ],
+        [
+          1.1828089268296438,
+          -0.7139887455193286,
+          -0.08000000000000007
+        ]
+      ],
+      "bounds": {
+        "min": [
+          1.1738531761181559,
+          -0.7304561888658334,
+          -0.08000000000000007
+        ],
+        "max": [
+          2.67114231878626,
+          0.566119657192711,
+          -0.08000000000000007
+        ]
+      },
+      "edgeLengthsMetres": [
+        1.4975542770009778,
+        1.2684184248072778,
+        1.4810879971151494,
+        1.280139729937625
+      ],
+      "reprojectionMaxPixels": 1.5294999738073002E-12,
+      "authority": "Image-selected corners; depth is an explicit inference, not recovered survey."
+    }
+  ],
+  "coordinateContract": {
+    "world": "world([sourcePixelX,sourcePixelY],ZplaneMetres) intersects a source camera ray with a wall-parallel depth plane; Xright,Yup,Ztowards viewer; mount is world0.",
+    "project": "project([X,Y,Z]) returns source pixel coordinates, top-left origin; null behind camera.",
+    "matrices": "Three.js column-major arrays; source pixel camera aspect1.5. Do not reuse this projection unmodified in4:5 without intentional letterbox/crop/viewport treatment.",
+    "sourceUV": "u=pixelX/1536,v=1-pixelY/1024 for conventional bottom-left textureUV; loaded texture.flipY/upload convention must be checked once.",
+    "architecture": "Rebase architecture, never translate/rotate/scale approved product meshes.",
+    "nonWallObjects": "Door/window given depth planes are hypotheses. Ground requires ray intersection with Y=constant, not world(pixel,Z)."
+  },
+  "limitations": [
+    "A physical camera can exactly reproject the selected rectangle under the stated hypotheses; this does not prove the AI/source image has one consistent 3D camera everywhere.",
+    "Scale is anchored only by assumed2.3m wall height; all camera distances and architectural dimensions scale with it.",
+    "Corner picking and source perspective may make observed doors/windows slightly nonrectangular under a single depth plane. Do not conceal those residuals.",
+    "No hidden texture, lighting/HDR, glass reflection parallax, physical material or EXIF calibration is recovered."
+  ]
+}

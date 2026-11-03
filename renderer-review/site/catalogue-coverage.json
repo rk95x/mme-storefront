@@ -1,0 +1,1310 @@
+{
+  "designs": 35,
+  "variants": 70,
+  "approvedPhotographicExamples": 70,
+  "qualifiedAssetScopes": 70,
+  "compositorPersonalisationScopes": 69,
+  "archCanonicalBackend": "UNAVAILABLE",
+  "variantsWithoutPackages": 2,
+  "otherExactCombinations": "FALLBACK",
+  "physicalPhoneTimings": false,
+  "packages": [
+    {
+      "product": "botanical-bee",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "number-only",
+      "size": "128",
+      "face": "AN",
+      "back": "MS",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "BACKING_AUTHORITY_UNRESOLVED",
+          "message": "Uses the existing unchanged canonical preview backing. Exact hidden-backing manufacturing source identity remains unresolved; this image is not manufacturing release."
+        }
+      ]
+    },
+    {
+      "product": "arch-house",
+      "size": "180",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "BACKEND_UNAVAILABLE",
+      "warnings": []
+    },
+    {
+      "product": "coastal-lighthouse",
+      "size": "300",
+      "face": "AN",
+      "back": "MS",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "OWNER_ACCEPTED_REFLECTION_FIXING_WARNING",
+          "message": "Pink/white reflection areas and warm fixing highlights retained; owner accepted combined appearance, technical warning remains recorded."
+        }
+      ]
+    },
+    {
+      "product": "tree-of-life",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "coastal-compass",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "fixingEdges": 0,
+          "matchedFixingEdges": 0,
+          "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "909BC6512E3F10C0104D3FD3AEB5C8EA909663FA6E645ADC7C04B4531B1135CF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "909BC6512E3F10C0104D3FD3AEB5C8EA909663FA6E645ADC7C04B4531B1135CF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "fixingEdges": 0,
+          "matchedFixingEdges": 0,
+          "geometryHash": "909BC6512E3F10C0104D3FD3AEB5C8EA909663FA6E645ADC7C04B4531B1135CF",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "botanical-bee",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "tree-of-life",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-cat",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-cat",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-dog",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-dog",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-horse",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "OFFSET_HORIZONTAL_V1",
+      "size": "500x200",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-horse",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-rose",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "motif-rose",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "garden-bloom",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "garden-bloom",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "top-bottom-flower-border",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "top-bottom-flower-border",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "coastal-hut",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "coastal-boat",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "8DEA1B54304AB8D928209E72B1FACF0462C3579A38556568D8770E4FA5842C96",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "8DEA1B54304AB8D928209E72B1FACF0462C3579A38556568D8770E4FA5842C96",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 194,
+          "exteriorTriangles": 388,
+          "expectedExteriorTriangles": 616,
+          "fixingEdges": 0,
+          "matchedFixingEdges": 0,
+          "geometryHash": "8DEA1B54304AB8D928209E72B1FACF0462C3579A38556568D8770E4FA5842C96",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "vertical-bee",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 192,
+          "exteriorTriangles": 384,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "3A0090325233891600C88FB477D9B78F04B556D9F3C300ED8536451A408D95BC",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 192,
+          "exteriorTriangles": 384,
+          "expectedExteriorTriangles": 616,
+          "geometryHash": "3A0090325233891600C88FB477D9B78F04B556D9F3C300ED8536451A408D95BC",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 308,
+          "matchedOuterEdges": 192,
+          "exteriorTriangles": 384,
+          "expectedExteriorTriangles": 616,
+          "fixingEdges": 512,
+          "matchedFixingEdges": 512,
+          "geometryHash": "3A0090325233891600C88FB477D9B78F04B556D9F3C300ED8536451A408D95BC",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "vertical-bee",
+      "size": "400",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 340,
+          "matchedOuterEdges": 260,
+          "exteriorTriangles": 520,
+          "expectedExteriorTriangles": 680,
+          "geometryHash": "1375A00DD4BDA48309081A4B7D25FB7E860987ED793C148B0FA2FCE37D82A374",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 340,
+          "matchedOuterEdges": 260,
+          "exteriorTriangles": 520,
+          "expectedExteriorTriangles": 680,
+          "geometryHash": "1375A00DD4BDA48309081A4B7D25FB7E860987ED793C148B0FA2FCE37D82A374",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 340,
+          "matchedOuterEdges": 260,
+          "exteriorTriangles": 520,
+          "expectedExteriorTriangles": 680,
+          "fixingEdges": 512,
+          "matchedFixingEdges": 512,
+          "geometryHash": "1375A00DD4BDA48309081A4B7D25FB7E860987ED793C148B0FA2FCE37D82A374",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "regency-vertical",
+      "size": "200",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "regency-vertical",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "number-only",
+      "size": "128",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "ADHESIVE",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "BACKING_AUTHORITY_UNRESOLVED",
+          "message": "Uses the existing unchanged canonical preview backing. Exact hidden-backing manufacturing source identity remains unresolved; this image is not manufacturing release."
+        }
+      ]
+    },
+    {
+      "product": "highland-hawk-number-street",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "highland-hawk-number-street",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "loyal-companion-number-street",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "loyal-companion-number-street",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "coastal-lighthouse",
+      "size": "300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "english-oak-number-street",
+      "size": "210",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "english-oak-number-street",
+      "size": "298",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "OFFSET_HORIZONTAL_V1",
+      "size": "300x120",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "OFFSET_HORIZONTAL_V1",
+      "size": "400x160",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "OFFSET_SQUARE_V1",
+      "size": "250x250",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "OFFSET_SQUARE_V1",
+      "size": "300x300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "OFFSET_SQUARE_V1",
+      "size": "350x350",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "OFFSET_VERTICAL_V1",
+      "size": "140x300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "OFFSET_VERTICAL_V1",
+      "size": "160x350",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "OFFSET_VERTICAL_V1",
+      "size": "180x398",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "CONTOUR_ROUND_V1",
+      "size": "250x250",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "CONTOUR_ROUND_V1",
+      "size": "300x300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "CONTOUR_ROUND_V1",
+      "size": "350x350",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "CONTOUR_ARCH_V1",
+      "size": "220x300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 1089,
+          "matchedOuterEdges": 763,
+          "exteriorTriangles": 1526,
+          "expectedExteriorTriangles": 2178,
+          "geometryHash": "61BC98A06A960659C437F158657B6A1209583295536910EADE12B7E61DA0C345",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 1089,
+          "matchedOuterEdges": 763,
+          "exteriorTriangles": 1526,
+          "expectedExteriorTriangles": 2178,
+          "geometryHash": "61BC98A06A960659C437F158657B6A1209583295536910EADE12B7E61DA0C345",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 1089,
+          "matchedOuterEdges": 763,
+          "exteriorTriangles": 1526,
+          "expectedExteriorTriangles": 2178,
+          "fixingEdges": 420,
+          "matchedFixingEdges": 420,
+          "geometryHash": "61BC98A06A960659C437F158657B6A1209583295536910EADE12B7E61DA0C345",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "CONTOUR_ARCH_V1",
+      "size": "260x360",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 1186,
+          "matchedOuterEdges": 780,
+          "exteriorTriangles": 1560,
+          "expectedExteriorTriangles": 2372,
+          "geometryHash": "7059B5787F2AD6E1D248D49761637BDDF3B68236D6DC6E7751D2A24A79D4A585",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 1186,
+          "matchedOuterEdges": 780,
+          "exteriorTriangles": 1560,
+          "expectedExteriorTriangles": 2372,
+          "geometryHash": "7059B5787F2AD6E1D248D49761637BDDF3B68236D6DC6E7751D2A24A79D4A585",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 1186,
+          "matchedOuterEdges": 780,
+          "exteriorTriangles": 1560,
+          "expectedExteriorTriangles": 2372,
+          "fixingEdges": 420,
+          "matchedFixingEdges": 420,
+          "geometryHash": "7059B5787F2AD6E1D248D49761637BDDF3B68236D6DC6E7751D2A24A79D4A585",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "CONTOUR_CAPSULE_V1",
+      "size": "300x120",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 1592,
+          "matchedOuterEdges": 1158,
+          "exteriorTriangles": 2316,
+          "expectedExteriorTriangles": 3184,
+          "geometryHash": "7AD215333972A26D9EF386314B5730D94AE6ECF9B0033EDEA098578183FCD0AF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 1592,
+          "matchedOuterEdges": 1158,
+          "exteriorTriangles": 2316,
+          "expectedExteriorTriangles": 3184,
+          "geometryHash": "7AD215333972A26D9EF386314B5730D94AE6ECF9B0033EDEA098578183FCD0AF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 1592,
+          "matchedOuterEdges": 1158,
+          "exteriorTriangles": 2316,
+          "expectedExteriorTriangles": 3184,
+          "fixingEdges": 420,
+          "matchedFixingEdges": 420,
+          "geometryHash": "7AD215333972A26D9EF386314B5730D94AE6ECF9B0033EDEA098578183FCD0AF",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "CONTOUR_CAPSULE_V1",
+      "size": "400x160",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 1840,
+          "matchedOuterEdges": 1290,
+          "exteriorTriangles": 2580,
+          "expectedExteriorTriangles": 3680,
+          "geometryHash": "44DA40EC017B5566BE6B91DB136CD0DDEED56416C939E4F965F1452B2BDC04D4",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 1840,
+          "matchedOuterEdges": 1290,
+          "exteriorTriangles": 2580,
+          "expectedExteriorTriangles": 3680,
+          "geometryHash": "44DA40EC017B5566BE6B91DB136CD0DDEED56416C939E4F965F1452B2BDC04D4",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 1840,
+          "matchedOuterEdges": 1290,
+          "exteriorTriangles": 2580,
+          "expectedExteriorTriangles": 3680,
+          "fixingEdges": 420,
+          "matchedFixingEdges": 420,
+          "geometryHash": "44DA40EC017B5566BE6B91DB136CD0DDEED56416C939E4F965F1452B2BDC04D4",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "CONTOUR_CAPSULE_V1",
+      "size": "500x200",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Face",
+          "expectedOuterEdges": 2066,
+          "matchedOuterEdges": 1472,
+          "exteriorTriangles": 2944,
+          "expectedExteriorTriangles": 4132,
+          "geometryHash": "51CB7131AB9245B7E12EA75951EF3A19F7ED5386C8FD39FCB7655307F36CC2FF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 2066,
+          "matchedOuterEdges": 1472,
+          "exteriorTriangles": 2944,
+          "expectedExteriorTriangles": 4132,
+          "geometryHash": "51CB7131AB9245B7E12EA75951EF3A19F7ED5386C8FD39FCB7655307F36CC2FF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+          "message": "Exact perimeter/fixing classification failed",
+          "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+          "expectedOuterEdges": 2066,
+          "matchedOuterEdges": 1472,
+          "exteriorTriangles": 2944,
+          "expectedExteriorTriangles": 4132,
+          "fixingEdges": 420,
+          "matchedFixingEdges": 420,
+          "geometryHash": "51CB7131AB9245B7E12EA75951EF3A19F7ED5386C8FD39FCB7655307F36CC2FF",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "size": "160x398-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 106,
+          "matchedOuterEdges": 102,
+          "exteriorTriangles": 204,
+          "expectedExteriorTriangles": 212,
+          "geometryHash": "6E439A3C770B84C54AB3A21D0D7C566D00C4B47AEB9DE106E7FA579101DCDF3B",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_NUMBER_ONLY_V1",
+      "size": "120x300-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_NUMBER_ONLY_V1",
+      "size": "160x398-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 106,
+          "matchedOuterEdges": 102,
+          "exteriorTriangles": 204,
+          "expectedExteriorTriangles": 212,
+          "geometryHash": "E5BB72402120C47E9AB371F491B2F45ABF755F7EC3C3A66FD88AEB070B20D5DD",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+      "size": "160x398-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 106,
+          "matchedOuterEdges": 102,
+          "exteriorTriangles": 204,
+          "expectedExteriorTriangles": 212,
+          "geometryHash": "EF520B383139CEB08135D947B44B57D0898315547D678757DFAD2CEEBE26684D",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        },
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "size": "200-square-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "size": "250-square-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 106,
+          "matchedOuterEdges": 102,
+          "exteriorTriangles": 204,
+          "expectedExteriorTriangles": 212,
+          "geometryHash": "98BA3110BA2079A6D61ADC47E70365A9BA597971C33E6750627B436B4F3DBE3D",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "size": "300-square-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "size": "200-round-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "size": "300-round-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "size": "300x120-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 41,
+          "matchedOuterEdges": 39,
+          "exteriorTriangles": 78,
+          "expectedExteriorTriangles": 82,
+          "geometryHash": "694B6D1AD017943370ED6FC819DBA0FE9D68962E16FA0E2768397A6A6AF5392B",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "size": "400x160-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 41,
+          "matchedOuterEdges": 39,
+          "exteriorTriangles": 78,
+          "expectedExteriorTriangles": 82,
+          "geometryHash": "D264CD52782F71CC288DFF245DF9282D6B3782562E2D19D7B4A84683A179697C",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "size": "300x120-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 41,
+          "matchedOuterEdges": 39,
+          "exteriorTriangles": 78,
+          "expectedExteriorTriangles": 82,
+          "geometryHash": "C6A4993E799A67C6676BF60B2C89A1DEC49FD20883302B4CE7C03D176B42DC73",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "size": "400x160-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 41,
+          "matchedOuterEdges": 39,
+          "exteriorTriangles": 78,
+          "expectedExteriorTriangles": 82,
+          "geometryHash": "6CB356866E5EBFFB9C0815EB419C92756F8BF5C64FFCC2E60189C6749E0FC14B",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_ARCH_V1",
+      "size": "250x150-arch-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 203,
+          "matchedOuterEdges": 201,
+          "exteriorTriangles": 402,
+          "expectedExteriorTriangles": 406,
+          "geometryHash": "CC157D92B86B8EF39599192A7018DCC99EC8E3CE46D0E3B4AFC60B426B69031B",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "MONOLITH_ARCH_V1",
+      "size": "300x180-arch-face",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+          "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+          "component": "Backing",
+          "expectedOuterEdges": 202,
+          "matchedOuterEdges": 200,
+          "exteriorTriangles": 400,
+          "expectedExteriorTriangles": 404,
+          "geometryHash": "5688918D12B9B7323BCC5FF03237669BC5E11C997C891976609268F298A767AF",
+          "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+          "geometryModified": false,
+          "materialRecipeModified": false
+        }
+      ]
+    },
+    {
+      "product": "DATUM_VERTICAL_ADDRESS_V1",
+      "size": "180x300",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        }
+      ]
+    },
+    {
+      "product": "DATUM_VERTICAL_ADDRESS_V1",
+      "size": "240x398",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": [
+        {
+          "code": "VERTICAL_FIXING_PRESENTATION_REVIEW",
+          "message": "Canonical top/bottom fixings retain the existing locked wall hardware shaders. Capture grouping now follows their vertical axis; hardware appearance needs owner review, independently of the unchanged five acrylic recipes."
+        },
+        {
+          "code": "VISIBLE_RECTANGULAR_WALL_SHADOW_BOUNDARY",
+          "severity": "VISUAL_REVIEW_DIAGNOSTIC",
+          "description": "Hard rectangular wall-shadow boundary visible to the right of the tall sign in full approved reference and composite. Full silhouette fits; canonical layout, scene and locked material recipes retained. No automatic aesthetic rejection.",
+          "evidence": "phase14/programme-012/evidence/DATUM_VERTICAL_ADDRESS_V1-240x398-holdout/reference.png",
+          "sha256": "199efd9d097734b020d07f757b8ec10140cabe83aba82d07f393bed9a4a0c203"
+        }
+      ]
+    },
+    {
+      "product": "DATUM_LANDSCAPE_V1",
+      "size": "300x180",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    },
+    {
+      "product": "DATUM_LANDSCAPE_V1",
+      "size": "398x240",
+      "face": "SG",
+      "back": "MG",
+      "mounting": "STANDOFF",
+      "personalisation": "COMPOSITOR_WITH_CANONICAL_CHECKS",
+      "warnings": []
+    }
+  ],
+  "sageGoldPhotographicScopes": 68,
+  "sageGoldPersonalisationScopes": 67,
+  "variantsWithoutSageGoldPackages": 2,
+  "variantsWithPackages": 68
+}

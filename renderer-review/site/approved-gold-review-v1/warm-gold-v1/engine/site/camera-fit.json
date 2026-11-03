@@ -1,0 +1,189 @@
+{
+  "description": "Camera-only least-squares fit of canonical 298 × 212.857 mm front plane to approved image virtual unrounded corners. Geometry is unchanged.",
+  "image": {
+    "width": 1448,
+    "height": 1086,
+    "path": "[preserved-local-source]/Elegant Sage Green House Number Plaque.png",
+    "sha256": "590017e53a0333ff2d67fd8ffd4c2002f0839fa890293362071adabc7aaca429",
+    "metadata": {
+      "format": "png",
+      "mediaType": "image/png",
+      "size": 2582569,
+      "width": 1448,
+      "height": 1086,
+      "space": "srgb",
+      "channels": 3,
+      "depth": "uchar",
+      "density": 72,
+      "isProgressive": false,
+      "isPalette": false,
+      "bitsPerSample": 8,
+      "hasProfile": false,
+      "hasAlpha": false,
+      "autoOrient": {
+        "width": 1448,
+        "height": 1086
+      }
+    }
+  },
+  "plane": {
+    "widthMetres": 0.298,
+    "heightMetres": 0.212857,
+    "frontZMetres": 0.016
+  },
+  "parameters": {
+    "yawDegrees": 24.795327748789596,
+    "pitchDegrees": -3.2596830580082194,
+    "distanceMetres": 0.8380857884550068,
+    "targetXMetres": -0.09230231470444059,
+    "targetYMetres": -0.010507082817109985,
+    "targetZMetres": 0.016,
+    "rollDegrees": 0.23378860266482412,
+    "verticalFovDegrees": 30.620783281176024
+  },
+  "camera": {
+    "position": [
+      0.25860381361913864,
+      -0.05816191144359796,
+      0.7755931116221279
+    ],
+    "quaternion": [
+      0.028216804939624626,
+      0.21455152608653286,
+      -0.004114605912440727,
+      0.97629633031735
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "fov": 30.620783281176024,
+    "aspect": 1.3333333333333333,
+    "near": 0.001,
+    "far": 10
+  },
+  "target": [
+    -0.09230231470444059,
+    -0.010507082817109985,
+    0.016
+  ],
+  "corners": [
+    {
+      "name": "TL",
+      "target": [
+        605.8,
+        280.7
+      ],
+      "projected": [
+        607.5249684755156,
+        278.97976525957637
+      ],
+      "errorPixels": 2.4361288561328434
+    },
+    {
+      "name": "TR",
+      "target": [
+        1313.5,
+        217.9
+      ],
+      "projected": [
+        1309.5556701775993,
+        218.6762249728928
+      ],
+      "errorPixels": 4.019982954742747
+    },
+    {
+      "name": "BR",
+      "target": [
+        1313.5,
+        788.3
+      ],
+      "projected": [
+        1316.892045154303,
+        789.4557792936731
+      ],
+      "errorPixels": 3.583545186615457
+    },
+    {
+      "name": "BL",
+      "target": [
+        605,
+        768
+      ],
+      "projected": [
+        603.8704086587536,
+        767.4495424558332
+      ],
+      "errorPixels": 1.2565747515165717
+    }
+  ],
+  "sumSquaredPixelError": 36.51576297076908,
+  "rmsPixelCoordinateError": 2.1364621155887917,
+  "confidence": {
+    "assessment": "Moderate confidence as a practical camera-only silhouette alignment; not an exact pixel match or recovered physical photographic calibration.",
+    "cornerObservationUncertaintyPixels": 2,
+    "maximumFittedCornerErrorPixels": 4.019982954742747,
+    "limitations": [
+      "Input corners extrapolate visible front-face straight edges through rounded corners.",
+      "Canonical dimensions are an engineering input, not a physical size inferred from the photograph.",
+      "Fit assumes square pixels, centered principal point and a pinhole camera with no lens distortion.",
+      "Several-pixel remaining corner residual is retained rather than altering canonical geometry.",
+      "Camera distance, pose and FOV are model calibration parameters, not verified original capture metadata."
+    ],
+    "edgeInspection": {
+      "topGradientExamples": [
+        {
+          "x": 650,
+          "y": 276
+        },
+        {
+          "x": 800,
+          "y": 264
+        },
+        {
+          "x": 1000,
+          "y": 245
+        },
+        {
+          "x": 1200,
+          "y": 228
+        },
+        {
+          "x": 1280,
+          "y": 220
+        }
+      ],
+      "leftFrontEdgeXRange": [
+        604,
+        607
+      ],
+      "rightFrontEdgeXRange": [
+        1312,
+        1314
+      ],
+      "bottomGradientExamples": [
+        {
+          "x": 650,
+          "y": 768
+        },
+        {
+          "x": 800,
+          "y": 773
+        },
+        {
+          "x": 1000,
+          "y": 778
+        },
+        {
+          "x": 1200,
+          "y": 786
+        },
+        {
+          "x": 1280,
+          "y": 788
+        }
+      ]
+    }
+  }
+}

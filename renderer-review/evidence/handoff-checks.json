@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27T15:33:59.683736+00:00",
+  "runtimeFilesVerifiedAgainstRetainedSource": 5122,
+  "runtimeFilesCommitted": 1451,
+  "binaryAssetsExternal": 3671,
+  "allCommittedRuntimeBlobsMatchSource": true,
+  "sourceOnlyContractChecksPassed": 10,
+  "secretPatternScanFindings": 0,
+  "privateRecordsIncluded": false,
+  "remoteRestorationSample": {
+    "file": "mobile-adaptive-v032/prepared-shadows/fc0192c3c2280e56807681194ae460c224da178dc69129a31aceee22cd4180b7.f32.gz",
+    "bytes": 3724682,
+    "lengthAndSHA256Verified": true
+  },
+  "graphicsRunForHandoff": false,
+  "deploymentPerformed": false,
+  "protectedRepositoryPathsChanged": [],
+  "limitations": [
+    "Full binary asset restoration depends on retained immutable preview or matching local source bytes.",
+    "Static review server does not emulate private APIs or collector acknowledgements.",
+    "Remote timing evidence predates handoff; no new graphics run was necessary."
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "schema": "mme-square-entrance-inferred-registration.v2",
+  "id": "source-square-f4367eb0-2032mm-v1",
+  "calibrationPixels": [
+    1254,
+    1254
+  ],
+  "authority": "Inferred single-image pinhole registration, not recovered EXIF or surveyed geometry. Focal1500px, yaw−14°, pitch0°, roll0° and centred principal point are explicit assumptions. Observed right door-leaf jamb is assumed2032mm. Product geometry and viewing camera are unchanged.",
+  "source": {
+    "preferredOriginal": "ChatGPT Image Oct 20, 2026, 09_59_56 AM.png",
+    "originalSHA256": "f4367eb0d1c21feddfad13fe339f9217b80a1bec4e52e85f4807c93a27ac28e3",
+    "upscaledMaster": "sunlit_sandstone_entrance_detail_8192px_upscaled.jpg",
+    "masterSHA256": "4e93d06d751d38df04c0d612a569f79f686198b21314820685335ed4550d92d9",
+    "masterDimensions": [
+      8192,
+      8192
+    ],
+    "normalisedUVSharedWithOriginal": true
+  },
+  "runtime": {
+    "2048": {
+      "file": "runtime-2048.jpg",
+      "sha256": "9043de6527e8d0f43446e48436607d82095b47ae7a977c13e7e0c9d95e486840",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1151968
+    },
+    "4096": {
+      "file": "runtime-4096.jpg",
+      "sha256": "2fc23146bbd2bd736550463738fb1c3be8a651f83e91b9da3717e053d9bc488f",
+      "width": 4096,
+      "height": 4096,
+      "bytes": 3192828
+    }
+  },
+  "camera": {
+    "focalPixels": 1500,
+    "principalPoint": [
+      627,
+      627
+    ],
+    "yawDegrees": -14,
+    "pitchDegrees": 0,
+    "rollDegrees": 0,
+    "position": [
+      -0.4288433093916142,
+      -0.5234454824978418,
+      2.7066088839000213
+    ],
+    "quaternion": [
+      0,
+      -0.12186934340514748,
+      0,
+      0.992546151641322
+    ],
+    "matrixWorld": [
+      0.9702957262759965,
+      0,
+      0.2419218955996677,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.2419218955996677,
+      0,
+      0.9702957262759965,
+      0,
+      -0.4288433093916142,
+      -0.5234454824978418,
+      2.7066088839000213,
+      1
+    ],
+    "matrixWorldInverse": [
+      0.9702957262759965,
+      0,
+      -0.2419218955996677,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0.2419218955996677,
+      0,
+      0.9702957262759965,
+      0,
+      -0.2386831214952559,
+      0.5234454824978418,
+      -2.7299576190720893,
+      1
+    ],
+    "projection": [
+      2.3923444976076556,
+      0,
+      0,
+      0,
+      0,
+      2.3923444976076556,
+      0,
+      0,
+      0,
+      0,
+      -1.0002000200020003,
+      -1,
+      0,
+      0,
+      -0.20002000200020004,
+      0
+    ],
+    "fov": 45.36985510235063,
+    "aspect": 1,
+    "near": 0.1,
+    "far": 1000
+  },
+  "anchors": {
+    "productOrigin": [
+      0,
+      0,
+      0
+    ],
+    "groundY": -1.4859953094776712,
+    "mountHeightAboveGroundM": 1.4859953094776712,
+    "rightRevealX": -0.2527689163587775,
+    "signCentreToRevealMm": 252.76891635877752,
+    "doorReferenceHeightMm": 2032,
+    "doorLeafJambImagePixels": [
+      [
+        280,
+        48
+      ],
+      [
+        280,
+        1124
+      ]
+    ],
+    "wallGroundCornerImagePixels": [
+      355,
+      1168
+    ],
+    "mountSourcePixel": [
+      495.8533918103182,
+      339.3881271044636
+    ],
+    "sourceAssumptions": "Approximate manual landmark picks. Both old physical mounting datum anchors preserved; no lamp exists in the new source, and no lamp is inferred.",
+    "oldSourceRuntimeMountPixel": [
+      665,
+      400
+    ],
+    "clearance298mm": 103.76891635877752
+  },
+  "depths": {
+    "doorLeaf": -0.2004928539848721,
+    "windowFrame": -0.07,
+    "windowGlass": -0.095,
+    "sill": 0.045
+  },
+  "features": {
+    "facade": [
+      [
+        355,
+        0
+      ],
+      [
+        1254,
+        0
+      ],
+      [
+        1254,
+        1120
+      ],
+      [
+        880,
+        1124
+      ],
+      [
+        355,
+        1168
+      ]
+    ],
+    "doorFront": [
+      [
+        0,
+        0
+      ],
+      [
+        355,
+        0
+      ],
+      [
+        355,
+        1168
+      ],
+      [
+        0,
+        1168
+      ]
+    ],
+    "doorFrame": [
+      [
+        0,
+        0
+      ],
+      [
+        328,
+        0
+      ],
+      [
+        328,
+        1142
+      ],
+      [
+        0,
+        1165
+      ]
+    ],
+    "doorLeaf": [
+      [
+        0,
+        37
+      ],
+      [
+        282,
+        48
+      ],
+      [
+        279,
+        1124
+      ],
+      [
+        0,
+        1142
+      ]
+    ],
+    "doorGlass": [
+      [
+        [
+          12,
+          97
+        ],
+        [
+          136,
+          104
+        ],
+        [
+          136,
+          257
+        ],
+        [
+          11,
+          250
+        ]
+      ],
+      [
+        [
+          11,
+          276
+        ],
+        [
+          136,
+          282
+        ],
+        [
+          136,
+          471
+        ],
+        [
+          11,
+          464
+        ]
+      ],
+      [
+        [
+          11,
+          489
+        ],
+        [
+          136,
+          494
+        ],
+        [
+          136,
+          696
+        ],
+        [
+          11,
+          690
+        ]
+      ],
+      [
+        [
+          11,
+          715
+        ],
+        [
+          136,
+          720
+        ],
+        [
+          136,
+          1017
+        ],
+        [
+          11,
+          1024
+        ]
+      ]
+    ],
+    "windowFront": [
+      [
+        1018,
+        47
+      ],
+      [
+        1254,
+        87
+      ],
+      [
+        1254,
+        665
+      ],
+      [
+        1018,
+        654
+      ]
+    ],
+    "windowFrame": [
+      [
+        1038,
+        76
+      ],
+      [
+        1254,
+        111
+      ],
+      [
+        1254,
+        644
+      ],
+      [
+        1038,
+        632
+      ]
+    ],
+    "windowGlass": [
+      [
+        [
+          1043,
+          96
+        ],
+        [
+          1207,
+          122
+        ],
+        [
+          1205,
+          613
+        ],
+        [
+          1043,
+          613
+        ]
+      ],
+      [
+        [
+          1240,
+          125
+        ],
+        [
+          1254,
+          127
+        ],
+        [
+          1254,
+          615
+        ],
+        [
+          1240,
+          615
+        ]
+      ]
+    ],
+    "sill": [
+      [
+        982,
+        664
+      ],
+      [
+        1254,
+        674
+      ],
+      [
+        1254,
+        736
+      ],
+      [
+        985,
+        732
+      ]
+    ],
+    "ground": [
+      [
+        0,
+        1168
+      ],
+      [
+        355,
+        1168
+      ],
+      [
+        880,
+        1124
+      ],
+      [
+        1254,
+        1190
+      ],
+      [
+        1254,
+        1254
+      ],
+      [
+        0,
+        1254
+      ]
+    ],
+    "planting": [
+      [
+        871,
+        1128
+      ],
+      [
+        924,
+        1048
+      ],
+      [
+        1036,
+        993
+      ],
+      [
+        1090,
+        900
+      ],
+      [
+        1179,
+        824
+      ],
+      [
+        1254,
+        813
+      ],
+      [
+        1254,
+        1254
+      ],
+      [
+        1095,
+        1254
+      ]
+    ]
+  },
+  "limitations": [
+    "This is one close square source, with cropped left doorway, right window, upper wall and foreground. It cannot provide source pixels outside its bounds.",
+    "The2032mm door height is the owner-specified reference applied to an inferred jamb boundary. Intrinsics, depths and hidden surfaces are not recovered scene authority.",
+    "The full retained camera limits and zoom are unchanged. Maximum zoomed-out upward and combined-angle views may exceed source coverage; this is reported, never filled by stretched borders.",
+    "No wall lamp exists in this source. Old lamp, freestanding planter and sidelight polygons are not transplanted.",
+    "Glazing includes fixed photographed reflections; planting is a shallow observed surface, not full recovered foliage.",
+    "Source8192 is an upscale. The2048/4096 derivatives offer delivery/sampling alternatives, not newly recovered native8K detail."
+  ],
+  "coverageGeometryAudit": {
+    "method": "Node Three.js geometry and ray intersection calculations only; no WebGL renderer or screenshots. Visible source-supported surfaces checked at81×101 viewport sample centres.",
+    "results": {
+      "opening": {
+        "pose": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "moderate": {
+        "pose": {
+          "yaw": 12,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "rightNormal": {
+        "pose": {
+          "yaw": 23,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "leftNormal": {
+        "pose": {
+          "yaw": -73,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "upNormal": {
+        "pose": {
+          "yaw": 23,
+          "pitch": 20,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "downNormal": {
+        "pose": {
+          "yaw": 23,
+          "pitch": -35,
+          "zoom": 1
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "door": {
+        "pose": {
+          "yaw": 23,
+          "pitch": 0,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 1015,
+        "uncoveredFraction": 0.12406796235179074,
+        "geometryMissingSamples": 1015,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": false
+      },
+      "window": {
+        "pose": {
+          "yaw": -73,
+          "pitch": 0,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 0,
+        "uncoveredFraction": 0,
+        "geometryMissingSamples": 0,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": true
+      },
+      "up": {
+        "pose": {
+          "yaw": 23,
+          "pitch": 20,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 1391,
+        "uncoveredFraction": 0.17002811392250336,
+        "geometryMissingSamples": 1391,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": false
+      },
+      "down": {
+        "pose": {
+          "yaw": 23,
+          "pitch": -35,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 1156,
+        "uncoveredFraction": 0.14130301919080798,
+        "geometryMissingSamples": 1156,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": false
+      },
+      "diagonalDownWindow": {
+        "pose": {
+          "yaw": -73,
+          "pitch": -35,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 149,
+        "uncoveredFraction": 0.018212932404351546,
+        "geometryMissingSamples": 149,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": false
+      },
+      "diagonalUpWindow": {
+        "pose": {
+          "yaw": -73,
+          "pitch": 20,
+          "zoom": 2.5
+        },
+        "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+        "sampleWidth": 81,
+        "sampleHeight": 101,
+        "samples": 8181,
+        "uncoveredSamples": 386,
+        "uncoveredFraction": 0.04718249602738052,
+        "geometryMissingSamples": 386,
+        "sourceMissingSamples": 0,
+        "allSamplesSupported": false
+      }
+    },
+    "normalZoomGrid": {
+      "method": "25 yaw/pitch poses per zoom at51×65 rays each; discrete samples are not a mathematical guarantee between samples.",
+      "results": [
+        {
+          "zoom": 1,
+          "gridPoses": 25,
+          "worst": {
+            "uncoveredFraction": 0,
+            "pose": null
+          }
+        },
+        {
+          "zoom": 1.5,
+          "gridPoses": 25,
+          "worst": {
+            "method": "Read-only first-supported-surface ray intersections on a uniform viewport grid; not an exact raster-pixel count.",
+            "sampleWidth": 51,
+            "sampleHeight": 65,
+            "samples": 3315,
+            "uncoveredSamples": 89,
+            "uncoveredFraction": 0.026847662141779787,
+            "geometryMissingSamples": 89,
+            "sourceMissingSamples": 0,
+            "allSamplesSupported": false,
+            "pose": {
+              "yaw": 23,
+              "pitch": -35,
+              "zoom": 1.5
+            }
+          }
+        }
+      ]
+    }
+  },
+  "anchorVerification": {
+    "doorHeightMm": 2032,
+    "doorTopM": [
+      -0.3793836997190495,
+      0.5699820267958391,
+      -0.20049285398487227
+    ],
+    "doorBottomM": [
+      -0.3793836997190495,
+      -1.4620179732041612,
+      -0.20049285398487227
+    ],
+    "wallGroundCornerM": [
+      -0.25276891635877563,
+      -1.485995309477671,
+      0
+    ],
+    "mountPixel": [
+      495.8533918103182,
+      339.3881271044636
+    ]
+  },
+  "geometryValidation": {
+    "invalidDescriptors": [],
+    "finiteGeometry": true,
+    "checks": "No WebGL rendering; descriptor finiteness and nonempty triangles."
+  }
+}

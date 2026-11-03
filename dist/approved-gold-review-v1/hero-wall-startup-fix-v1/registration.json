@@ -1,0 +1,78 @@
+{
+  "id": "hero-wall-300-v2",
+  "width": 1122,
+  "height": 1402,
+  "source": "/approved-gold-review-v1/loved-wall-extension-v1/extension-attempt.png",
+  "sha256": "4d0eb5a3bb89032cfef4f691d6229a5b05f878b702f113208db0c1cc39b34f32",
+  "pixelToWall": [
+    0.0015803827130723691,
+    -2.2787747362673594e-20,
+    -0.8226327036947729,
+    -0.0002635960670283723,
+    -0.0015312149738924592,
+    0.7728419384791113,
+    0.0007272727272727264,
+    5.248327025500757e-20,
+    1
+  ],
+  "wallToPixel": [
+    458.9975128064098,
+    6.111126153968377e-15,
+    377.5863649491131,
+    -247.50099651587166,
+    -653.0761630797847,
+    301.12223391807896,
+    -0.33381637295011585,
+    2.9831117379315466e-17,
+    0.7253917345824634
+  ],
+  "authority": "Local wall rectification from two observed mortar lines. Approximate 75 mm cylinder width is an owner-supplied visual scale assumption, applied to its projected wall-plane footprint. Lamp protrusion/actual dimensions are unknown. No independent building survey is claimed.",
+  "doorJambPixels": [
+    [
+      350,
+      175
+    ],
+    [
+      350,
+      1150
+    ]
+  ],
+  "wallGroundCorner": [
+    380,
+    1160
+  ],
+  "mountSourcePixel": [
+    520.5275259532043,
+    415.11671495871866
+  ],
+  "limits": "Photographic wall plane, with baked doorway/lamp/plant appearance. Bounded motion does not provide independent architectural parallax.",
+  "mortarSourcePoints": [
+    [
+      380,
+      510
+    ],
+    [
+      835,
+      450
+    ],
+    [
+      835,
+      620
+    ],
+    [
+      380,
+      645
+    ]
+  ],
+  "lampSourceWidthEndpoints": [
+    [
+      381,
+      250
+    ],
+    [
+      439,
+      250
+    ]
+  ],
+  "lampAssumedWidthMm": 75
+}

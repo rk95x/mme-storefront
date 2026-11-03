@@ -1,0 +1,84 @@
+[
+  {
+    "id": "bee",
+    "title": "Botanical Bee · 5 GOSHAWK COURT",
+    "configuration": {
+      "family": "MR",
+      "productId": "botanical-bee",
+      "sizeId": "210",
+      "number": "5",
+      "address": "GOSHAWK COURT",
+      "face": "SG",
+      "back": "MG",
+      "fixing": "ADHESIVE",
+      "scene": "buff-ashlar",
+      "profile": "portal",
+      "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+    },
+    "pose": null
+  },
+  {
+    "id": "bee-angle",
+    "title": "Botanical Bee · 5 GOSHAWK COURT · angled view",
+    "configuration": {
+      "family": "MR",
+      "productId": "botanical-bee",
+      "sizeId": "210",
+      "number": "5",
+      "address": "GOSHAWK COURT",
+      "face": "SG",
+      "back": "MG",
+      "fixing": "ADHESIVE",
+      "scene": "buff-ashlar",
+      "profile": "portal",
+      "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+    },
+    "pose": {
+      "yaw": -2.60838,
+      "pitch": -5,
+      "zoom": 1
+    }
+  },
+  {
+    "id": "regency",
+    "title": "Regency Vertical · 12 Dunces Houses",
+    "note": "Approved two central standoffs · 3 mm sage face + 3 mm Mirror Gold backing",
+    "configuration": {
+      "family": "TALL",
+      "productId": "regency-vertical",
+      "sizeId": "200",
+      "number": "12",
+      "address": "Dunces Houses",
+      "face": "SG",
+      "back": "MG",
+      "fixing": "STANDOFF",
+      "scene": "buff-ashlar",
+      "profile": "portal",
+      "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+    },
+    "pose": null
+  },
+  {
+    "id": "regency-angle",
+    "title": "Regency Vertical · 12 Dunces Houses · angled view",
+    "note": "Approved two central standoffs · 3 mm sage face + 3 mm Mirror Gold backing",
+    "configuration": {
+      "family": "TALL",
+      "productId": "regency-vertical",
+      "sizeId": "200",
+      "number": "12",
+      "address": "Dunces Houses",
+      "face": "SG",
+      "back": "MG",
+      "fixing": "STANDOFF",
+      "scene": "buff-ashlar",
+      "profile": "portal",
+      "version": "BRADLEYS-PHOTO-CUSTOMER-20261006-DATUM-CANONICAL-02"
+    },
+    "pose": {
+      "yaw": -2.60838,
+      "pitch": -5,
+      "zoom": 1
+    }
+  }
+]

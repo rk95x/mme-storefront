@@ -1,0 +1,5897 @@
+{
+  "schema": "mme-compositor-asset-inventory-v1",
+  "version": "PROGRAMME-012",
+  "authorityCheckpoint": "60e8640",
+  "products": [
+    {
+      "id": "botanical-bee",
+      "productVersion": "botanical-bee.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "botanical-bee",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "tree-of-life",
+      "productVersion": "tree-of-life.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "tree-of-life",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "motif-cat",
+      "productVersion": "motif-cat.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "motif-cat",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "motif-dog",
+      "productVersion": "motif-dog.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "motif-dog",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "motif-horse",
+      "productVersion": "motif-horse.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "motif-horse",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "motif-rose",
+      "productVersion": "motif-rose.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "motif-rose",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "garden-bloom",
+      "productVersion": "garden-bloom.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "garden-bloom",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "coastal-compass",
+      "productVersion": "coastal-compass.weekend-mounting.v2",
+      "family": "CAR",
+      "sizes": [
+        {
+          "id": "300",
+          "label": "120 Ã— 300 mm",
+          "widthUm": 120000,
+          "heightUm": 300000,
+          "widthMm": 120,
+          "heightMm": 300,
+          "priceGbp": 39.95,
+          "nominalSize": {
+            "widthMm": 120,
+            "heightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "face": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          }
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "coastal-compass",
+        "familyCode": "CAR",
+        "familyDisplayName": "CAR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "top-bottom-flower-border",
+      "productVersion": "top-bottom-flower-border.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_ONLY"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": false,
+            "required": false,
+            "maximumCharacters": 0
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_ONLY"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": false,
+            "required": false,
+            "maximumCharacters": 0
+          }
+        }
+      ],
+      "publication": {
+        "productId": "top-bottom-flower-border",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "coastal-hut",
+      "productVersion": "coastal-hut.weekend-mounting.v2",
+      "family": "CAR",
+      "sizes": [
+        {
+          "id": "300",
+          "label": "120 Ã— 300 mm",
+          "widthUm": 120000,
+          "heightUm": 300000,
+          "widthMm": 120,
+          "heightMm": 300,
+          "priceGbp": 39.95
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "coastal-hut",
+        "familyCode": "CAR",
+        "familyDisplayName": "CAR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "coastal-boat",
+      "productVersion": "coastal-boat.weekend-mounting.v2",
+      "family": "CAR",
+      "sizes": [
+        {
+          "id": "300",
+          "label": "120 Ã— 300 mm",
+          "widthUm": 120000,
+          "heightUm": 300000,
+          "widthMm": 120,
+          "heightMm": 300,
+          "priceGbp": 39.95,
+          "nominalSize": {
+            "widthMm": 120,
+            "heightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "face": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          }
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "coastal-boat",
+        "familyCode": "CAR",
+        "familyDisplayName": "CAR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "vertical-bee",
+      "productVersion": "vertical-bee.v1",
+      "family": "VHS",
+      "sizes": [
+        {
+          "id": "300",
+          "label": "120 Ã— 300 mm",
+          "widthUm": 120000,
+          "heightUm": 300000,
+          "widthMm": 120,
+          "heightMm": 300,
+          "priceGbp": 39.95,
+          "nominalSize": {
+            "widthMm": 120,
+            "heightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "face": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          }
+        },
+        {
+          "id": "400",
+          "label": "160 Ã— 400 mm",
+          "widthUm": 160000,
+          "heightUm": 400000,
+          "widthMm": 160,
+          "heightMm": 400,
+          "priceGbp": 37.97,
+          "nominalSize": {
+            "widthMm": 160,
+            "heightMm": 400
+          },
+          "manufacturingEnvelope": {
+            "face": {
+              "widthMm": 160,
+              "heightMm": 398
+            },
+            "rear": {
+              "widthMm": 160,
+              "heightMm": 398
+            },
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          }
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "300",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "400",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "vertical-bee",
+        "familyCode": "VHS",
+        "familyDisplayName": "VHS",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "regency-vertical",
+      "productVersion": "regency-vertical.v1",
+      "family": "SV",
+      "sizes": [
+        {
+          "id": "200",
+          "label": "118 Ã— 198 mm",
+          "widthUm": 118000,
+          "heightUm": 198000,
+          "widthMm": 118,
+          "heightMm": 198,
+          "priceGbp": 22.97
+        },
+        {
+          "id": "300",
+          "label": "177.596 Ã— 298 mm",
+          "widthUm": 177596,
+          "heightUm": 298000,
+          "widthMm": 177.596,
+          "heightMm": 298,
+          "priceGbp": 34.97
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "200",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "300",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "regency-vertical",
+        "familyCode": "SV",
+        "familyDisplayName": "SV",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "APPROVED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "number-only",
+      "productVersion": "number-only.v1",
+      "family": "NO",
+      "sizes": [
+        {
+          "id": "128",
+          "label": "128 Ã— 128 mm",
+          "widthUm": 128000,
+          "heightUm": 128000,
+          "widthMm": 128,
+          "heightMm": 128,
+          "priceGbp": 23.95
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "number-only",
+        "familyCode": "NO",
+        "familyDisplayName": "NO",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "arch-house",
+      "productVersion": "arch-house.v1",
+      "family": "ARCH",
+      "sizes": [
+        {
+          "id": "180",
+          "label": "180 Ã— 108 mm",
+          "widthUm": 180000,
+          "heightUm": 108000,
+          "widthMm": 180,
+          "heightMm": 108,
+          "priceGbp": 36.95
+        },
+        {
+          "id": "250",
+          "label": "250 Ã— 150 mm",
+          "widthUm": 250000,
+          "heightUm": 150000,
+          "widthMm": 250,
+          "heightMm": 150
+        },
+        {
+          "id": "300",
+          "label": "300 Ã— 180 mm",
+          "widthUm": 300000,
+          "heightUm": 180000,
+          "widthMm": 300,
+          "heightMm": 180
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "arch-house",
+        "familyCode": "ARCH",
+        "familyDisplayName": "ARCH",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "highland-hawk-number-street",
+      "productVersion": "highland-hawk-number-street.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "highland-hawk-number-street",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "loyal-companion-number-street",
+      "productVersion": "loyal-companion-number-street.v1",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "loyal-companion-number-street",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "coastal-lighthouse",
+      "productVersion": "coastal-lighthouse.v1",
+      "family": "CAR",
+      "sizes": [
+        {
+          "id": "300",
+          "label": "120 Ã— 300 mm",
+          "widthUm": 120000,
+          "heightUm": 300000,
+          "widthMm": 120,
+          "heightMm": 300,
+          "priceGbp": 39.95
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [],
+      "publication": {
+        "productId": "coastal-lighthouse",
+        "familyCode": "CAR",
+        "familyDisplayName": "CAR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "APPROVED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "english-oak-number-street",
+      "productVersion": "english-oak-number-street.v2",
+      "family": "MR",
+      "sizes": [
+        {
+          "id": "210",
+          "label": "210 Ã— 150 mm",
+          "widthUm": 210000,
+          "heightUm": 150000,
+          "widthMm": 210,
+          "heightMm": 150,
+          "priceGbp": 34.95
+        },
+        {
+          "id": "298",
+          "label": "300 mm",
+          "widthUm": 298000,
+          "heightUm": 212857,
+          "widthMm": 298,
+          "heightMm": 212.857
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "210",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "298",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[\\p{L}\\p{N}]+$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "english-oak-number-street",
+        "familyCode": "MR",
+        "familyDisplayName": "MR",
+        "authorityId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "indexId": "BRADLEYS-WEEKEND-TEST-CATALOGUE-0012",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": []
+      }
+    },
+    {
+      "id": "OFFSET_HORIZONTAL_V1",
+      "productVersion": "OFFSET_HORIZONTAL_V1",
+      "family": "OFFSET",
+      "sizes": [
+        {
+          "id": "300x120",
+          "widthMm": 300,
+          "heightMm": 120,
+          "label": "300 Ã— 120 mm",
+          "widthUm": 300000,
+          "heightUm": 120000
+        },
+        {
+          "id": "400x160",
+          "widthMm": 400,
+          "heightMm": 160,
+          "label": "400 Ã— 160 mm",
+          "widthUm": 400000,
+          "heightUm": 160000
+        },
+        {
+          "id": "500x200",
+          "widthMm": 500,
+          "heightMm": 200,
+          "label": "500 Ã— 200 mm",
+          "widthUm": 500000,
+          "heightUm": 200000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "300x120",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "400x160",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "500x200",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "OFFSET_HORIZONTAL_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "OFFSET",
+        "familyDisplayName": "Offset",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "OFFSET_SQUARE_V1",
+      "productVersion": "OFFSET_SQUARE_V1",
+      "family": "OFFSET",
+      "sizes": [
+        {
+          "id": "250x250",
+          "widthMm": 250,
+          "heightMm": 250,
+          "label": "250 Ã— 250 mm",
+          "widthUm": 250000,
+          "heightUm": 250000
+        },
+        {
+          "id": "300x300",
+          "widthMm": 300,
+          "heightMm": 300,
+          "label": "300 Ã— 300 mm",
+          "widthUm": 300000,
+          "heightUm": 300000
+        },
+        {
+          "id": "350x350",
+          "widthMm": 350,
+          "heightMm": 350,
+          "label": "350 Ã— 350 mm",
+          "widthUm": 350000,
+          "heightUm": 350000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "250x250",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "300x300",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "350x350",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "OFFSET_SQUARE_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "OFFSET",
+        "familyDisplayName": "Offset",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "OFFSET_VERTICAL_V1",
+      "productVersion": "OFFSET_VERTICAL_V1",
+      "family": "OFFSET",
+      "sizes": [
+        {
+          "id": "140x300",
+          "widthMm": 140,
+          "heightMm": 300,
+          "label": "140 Ã— 300 mm",
+          "widthUm": 140000,
+          "heightUm": 300000
+        },
+        {
+          "id": "160x350",
+          "widthMm": 160,
+          "heightMm": 350,
+          "label": "160 Ã— 350 mm",
+          "widthUm": 160000,
+          "heightUm": 350000
+        },
+        {
+          "id": "180x398",
+          "widthMm": 180,
+          "heightMm": 398,
+          "label": "180 Ã— 398 mm",
+          "widthUm": 180000,
+          "heightUm": 398000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "140x300",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "160x350",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "180x398",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "OFFSET_VERTICAL_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "OFFSET",
+        "familyDisplayName": "Offset",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "CONTOUR_ROUND_V1",
+      "productVersion": "CONTOUR_ROUND_V1",
+      "family": "CONTOUR",
+      "sizes": [
+        {
+          "id": "250x250",
+          "widthMm": 250,
+          "heightMm": 250,
+          "label": "Ã˜250 mm",
+          "widthUm": 250000,
+          "heightUm": 250000
+        },
+        {
+          "id": "300x300",
+          "widthMm": 300,
+          "heightMm": 300,
+          "label": "Ã˜300 mm",
+          "widthUm": 300000,
+          "heightUm": 300000
+        },
+        {
+          "id": "350x350",
+          "widthMm": 350,
+          "heightMm": 350,
+          "label": "Ã˜350 mm",
+          "widthUm": 350000,
+          "heightUm": 350000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "250x250",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "300x300",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "350x350",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "CONTOUR_ROUND_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "CONTOUR",
+        "familyDisplayName": "Contour",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "CONTOUR_ARCH_V1",
+      "productVersion": "CONTOUR_ARCH_V1",
+      "family": "CONTOUR",
+      "sizes": [
+        {
+          "id": "220x300",
+          "widthMm": 220,
+          "heightMm": 300,
+          "label": "220 Ã— 300 mm",
+          "widthUm": 220000,
+          "heightUm": 300000
+        },
+        {
+          "id": "260x360",
+          "widthMm": 260,
+          "heightMm": 360,
+          "label": "260 Ã— 360 mm",
+          "widthUm": 260000,
+          "heightUm": 360000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "220x300",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "260x360",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "CONTOUR_ARCH_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "CONTOUR",
+        "familyDisplayName": "Contour",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "CONTOUR_CAPSULE_V1",
+      "productVersion": "CONTOUR_CAPSULE_V1",
+      "family": "CONTOUR",
+      "sizes": [
+        {
+          "id": "300x120",
+          "widthMm": 300,
+          "heightMm": 120,
+          "label": "300 Ã— 120 mm",
+          "widthUm": 300000,
+          "heightUm": 120000
+        },
+        {
+          "id": "400x160",
+          "widthMm": 400,
+          "heightMm": 160,
+          "label": "400 Ã— 160 mm",
+          "widthUm": 400000,
+          "heightUm": 160000
+        },
+        {
+          "id": "500x200",
+          "widthMm": 500,
+          "heightMm": 200,
+          "label": "500 Ã— 200 mm",
+          "widthUm": 500000,
+          "heightUm": 200000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY",
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "300x120",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "400x160",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        },
+        {
+          "sizeId": "500x200",
+          "modes": [
+            "NUMBER_ONLY",
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 6,
+            "characterPattern": "^[0-9A-Za-z -]{0,6}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 40
+          }
+        }
+      ],
+      "publication": {
+        "productId": "CONTOUR_CAPSULE_V1",
+        "allowedLifecycles": [
+          "TEST_DRAFT"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": false,
+        "managerOnly": false,
+        "commerceBlockers": [
+          "OWNER_PRICING_AUTHORITY_MISSING",
+          "PHYSICAL_MANUFACTURING_PROOF_PENDING",
+          "CUSTOMER_COMMERCE_LAUNCH_APPROVAL_MISSING"
+        ],
+        "familyCode": "CONTOUR",
+        "familyDisplayName": "Contour",
+        "authorityId": "bradleys-offset-contour-20261002-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "productVersion": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "160x398-face",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398,
+          "widthMm": 168,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "yieldPerBlank": 3,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 160,
+            "heightMm": 398,
+            "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+            "faceWidthMm": 160,
+            "faceHeightMm": 398
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 168,
+            "heightMm": 398,
+            "face": {
+              "widthMm": 160,
+              "heightMm": 398
+            },
+            "rear": {
+              "widthMm": 168,
+              "heightMm": 398
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 168000,
+          "heightUm": 398000
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "160x398-face",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_VERTICAL_ADDRESS_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_NUMBER_ONLY_V1",
+      "productVersion": "MONOLITH_NUMBER_ONLY_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "120x300-face",
+          "faceWidthMm": 120,
+          "faceHeightMm": 300,
+          "widthMm": 128,
+          "heightMm": 300,
+          "label": "300 H Ã— 120 W mm face Â· 300 H Ã— 128 W mm overall",
+          "yieldPerBlank": 6,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 120,
+            "heightMm": 300,
+            "label": "300 H Ã— 120 W mm face Â· 300 H Ã— 128 W mm overall",
+            "faceWidthMm": 120,
+            "faceHeightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 128,
+            "heightMm": 298,
+            "face": {
+              "widthMm": 120,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 128,
+              "heightMm": 298
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_NUMBER_ONLY_V1:120x300-face",
+          "nestingYield": {
+            "face": 6,
+            "rear": 6,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 128000,
+          "heightUm": 300000
+        },
+        {
+          "id": "160x398-face",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398,
+          "widthMm": 168,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "yieldPerBlank": 3,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 160,
+            "heightMm": 398,
+            "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+            "faceWidthMm": 160,
+            "faceHeightMm": 398
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 168,
+            "heightMm": 398,
+            "face": {
+              "widthMm": 160,
+              "heightMm": 398
+            },
+            "rear": {
+              "widthMm": 168,
+              "heightMm": 398
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 168000,
+          "heightUm": 398000
+        }
+      ],
+      "modes": [
+        "NUMBER_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "120x300-face",
+          "modes": [
+            "NUMBER_ONLY"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": false,
+            "required": false,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "160x398-face",
+          "modes": [
+            "NUMBER_ONLY"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": false,
+            "required": false,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_NUMBER_ONLY_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+      "productVersion": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "160x398-face",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398,
+          "widthMm": 168,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "yieldPerBlank": 3,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 160,
+            "heightMm": 398,
+            "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+            "faceWidthMm": 160,
+            "faceHeightMm": 398
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 168,
+            "heightMm": 398,
+            "face": {
+              "widthMm": 160,
+              "heightMm": 398
+            },
+            "rear": {
+              "widthMm": 168,
+              "heightMm": 398
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 168000,
+          "heightUm": 398000
+        }
+      ],
+      "modes": [
+        "HOUSE_NAME_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "160x398-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "productVersion": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "200-square-face",
+          "faceWidthMm": 200,
+          "faceHeightMm": 200,
+          "widthMm": 208,
+          "heightMm": 200,
+          "label": "200 Ã— 200 mm face Â· 208 Ã— 200 mm overall",
+          "yieldPerBlank": 4,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 200,
+            "heightMm": 200,
+            "label": "200 Ã— 200 mm face Â· 208 Ã— 200 mm overall",
+            "faceWidthMm": 200,
+            "faceHeightMm": 200
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 206,
+            "heightMm": 198,
+            "face": {
+              "widthMm": 198,
+              "heightMm": 198
+            },
+            "rear": {
+              "widthMm": 206,
+              "heightMm": 198
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_SQUARE_HOUSE_NAME_V1:200-square-face",
+          "nestingYield": {
+            "face": 6,
+            "rear": 4,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 208000,
+          "heightUm": 200000
+        },
+        {
+          "id": "250-square-face",
+          "faceWidthMm": 250,
+          "faceHeightMm": 250,
+          "widthMm": 258,
+          "heightMm": 250,
+          "label": "250 Ã— 250 mm face Â· 258 Ã— 250 mm overall",
+          "yieldPerBlank": 2,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 250,
+            "heightMm": 250,
+            "label": "250 Ã— 250 mm face Â· 258 Ã— 250 mm overall",
+            "faceWidthMm": 250,
+            "faceHeightMm": 250
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 258,
+            "heightMm": 250,
+            "face": {
+              "widthMm": 250,
+              "heightMm": 250
+            },
+            "rear": {
+              "widthMm": 258,
+              "heightMm": 250
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 258000,
+          "heightUm": 250000
+        },
+        {
+          "id": "300-square-face",
+          "faceWidthMm": 300,
+          "faceHeightMm": 300,
+          "widthMm": 308,
+          "heightMm": 300,
+          "label": "300 Ã— 300 mm face Â· 308 Ã— 300 mm overall",
+          "yieldPerBlank": 2,
+          "priceGbp": 34.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 300,
+            "label": "300 Ã— 300 mm face Â· 308 Ã— 300 mm overall",
+            "faceWidthMm": 300,
+            "faceHeightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 306,
+            "heightMm": 298,
+            "face": {
+              "widthMm": 298,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 306,
+              "heightMm": 298
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_SQUARE_HOUSE_NAME_V1:300-square-face",
+          "nestingYield": {
+            "face": 2,
+            "rear": 2,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 308000,
+          "heightUm": 300000
+        }
+      ],
+      "modes": [
+        "HOUSE_NAME_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "200-square-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "250-square-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "300-square-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "productVersion": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "200-round-face",
+          "faceWidthMm": 200,
+          "faceHeightMm": 200,
+          "widthMm": 208,
+          "heightMm": 200,
+          "label": "200 mm face diameter Â· 208 Ã— 200 mm overall",
+          "yieldPerBlank": 2,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 200,
+            "heightMm": 200,
+            "label": "200 mm face diameter Â· 208 Ã— 200 mm overall",
+            "faceWidthMm": 200,
+            "faceHeightMm": 200
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 208,
+            "heightMm": 200,
+            "face": {
+              "widthMm": 200,
+              "heightMm": 200
+            },
+            "rear": {
+              "widthMm": 208,
+              "heightMm": 200
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 208000,
+          "heightUm": 200000
+        },
+        {
+          "id": "300-round-face",
+          "faceWidthMm": 300,
+          "faceHeightMm": 300,
+          "widthMm": 308,
+          "heightMm": 300,
+          "label": "300 mm face diameter Â· 308 Ã— 300 mm overall",
+          "yieldPerBlank": 1,
+          "priceGbp": 34.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 300,
+            "label": "300 mm face diameter Â· 308 Ã— 300 mm overall",
+            "faceWidthMm": 300,
+            "faceHeightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 308,
+            "heightMm": 300,
+            "face": {
+              "widthMm": 300,
+              "heightMm": 300
+            },
+            "rear": {
+              "widthMm": 308,
+              "heightMm": 300
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 308000,
+          "heightUm": 300000
+        }
+      ],
+      "modes": [
+        "HOUSE_NAME_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "200-round-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "300-round-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_ROUND_HOUSE_NAME_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "productVersion": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "300x120-face",
+          "faceWidthMm": 300,
+          "faceHeightMm": 120,
+          "widthMm": 308,
+          "heightMm": 120,
+          "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+          "yieldPerBlank": 5,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 120,
+            "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+            "faceWidthMm": 300,
+            "faceHeightMm": 120
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 306,
+            "heightMm": 120,
+            "face": {
+              "widthMm": 298,
+              "heightMm": 120
+            },
+            "rear": {
+              "widthMm": 306,
+              "heightMm": 120
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_ADDRESS_V1:300x120-face",
+          "nestingYield": {
+            "face": 6,
+            "rear": 5,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 308000,
+          "heightUm": 120000
+        },
+        {
+          "id": "400x160-face",
+          "faceWidthMm": 400,
+          "faceHeightMm": 160,
+          "widthMm": 408,
+          "heightMm": 160,
+          "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+          "yieldPerBlank": 2,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 400,
+            "heightMm": 160,
+            "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+            "faceWidthMm": 400,
+            "faceHeightMm": 160
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 406,
+            "heightMm": 160,
+            "face": {
+              "widthMm": 398,
+              "heightMm": 160
+            },
+            "rear": {
+              "widthMm": 406,
+              "heightMm": 160
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_ADDRESS_V1:400x160-face",
+          "nestingYield": {
+            "face": 3,
+            "rear": 2,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 408000,
+          "heightUm": 160000
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "300x120-face",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "400x160-face",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "productVersion": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "300x120-face",
+          "faceWidthMm": 300,
+          "faceHeightMm": 120,
+          "widthMm": 308,
+          "heightMm": 120,
+          "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+          "yieldPerBlank": 5,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 120,
+            "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+            "faceWidthMm": 300,
+            "faceHeightMm": 120
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 306,
+            "heightMm": 120,
+            "face": {
+              "widthMm": 298,
+              "heightMm": 120
+            },
+            "rear": {
+              "widthMm": 306,
+              "heightMm": 120
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1:300x120-face",
+          "nestingYield": {
+            "face": 6,
+            "rear": 5,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 308000,
+          "heightUm": 120000
+        },
+        {
+          "id": "400x160-face",
+          "faceWidthMm": 400,
+          "faceHeightMm": 160,
+          "widthMm": 408,
+          "heightMm": 160,
+          "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+          "yieldPerBlank": 2,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 400,
+            "heightMm": 160,
+            "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+            "faceWidthMm": 400,
+            "faceHeightMm": 160
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 406,
+            "heightMm": 160,
+            "face": {
+              "widthMm": 398,
+              "heightMm": 160
+            },
+            "rear": {
+              "widthMm": 406,
+              "heightMm": 160
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1:400x160-face",
+          "nestingYield": {
+            "face": 3,
+            "rear": 2,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 408000,
+          "heightUm": 160000
+        }
+      ],
+      "modes": [
+        "HOUSE_NAME_ONLY"
+      ],
+      "policies": [
+        {
+          "sizeId": "300x120-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "400x160-face",
+          "modes": [
+            "HOUSE_NAME_ONLY"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "MONOLITH_ARCH_V1",
+      "productVersion": "MONOLITH_ARCH_V1",
+      "family": "MONOLITH",
+      "sizes": [
+        {
+          "id": "250x150-arch-face",
+          "faceWidthMm": 250,
+          "faceHeightMm": 150,
+          "widthMm": 258,
+          "heightMm": 150,
+          "label": "250 W Ã— 150 H mm face Â· 258 W Ã— 150 H mm overall",
+          "yieldPerBlank": 4,
+          "priceGbp": 24.97,
+          "nominalSize": {
+            "widthMm": 250,
+            "heightMm": 150,
+            "label": "250 W Ã— 150 H mm face Â· 258 W Ã— 150 H mm overall",
+            "faceWidthMm": 250,
+            "faceHeightMm": 150
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 258,
+            "heightMm": 150,
+            "face": {
+              "widthMm": 250,
+              "heightMm": 150
+            },
+            "rear": {
+              "widthMm": 258,
+              "heightMm": 150
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 258000,
+          "heightUm": 150000
+        },
+        {
+          "id": "300x180-arch-face",
+          "faceWidthMm": 300,
+          "faceHeightMm": 180,
+          "widthMm": 308,
+          "heightMm": 180,
+          "label": "300 W Ã— 180 H mm face Â· 308 W Ã— 180 H mm overall",
+          "yieldPerBlank": 3,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 180,
+            "label": "300 W Ã— 180 H mm face Â· 308 W Ã— 180 H mm overall",
+            "faceWidthMm": 300,
+            "faceHeightMm": 180
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 308,
+            "heightMm": 180,
+            "face": {
+              "widthMm": 300,
+              "heightMm": 180
+            },
+            "rear": {
+              "widthMm": 308,
+              "heightMm": 180
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 308000,
+          "heightUm": 180000
+        }
+      ],
+      "modes": [
+        "HOUSE_NAME_ONLY",
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "250x150-arch-face",
+          "modes": [
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "300x180-arch-face",
+          "modes": [
+            "HOUSE_NAME_ONLY",
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": false,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{0,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": false,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "MONOLITH_ARCH_V1",
+        "allowedLifecycles": [
+          "PUBLISHED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "MONOLITH",
+        "familyDisplayName": "Monolith",
+        "authorityId": "bradleys-monolith-20261005-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "DATUM_VERTICAL_ADDRESS_V1",
+      "productVersion": "DATUM_VERTICAL_ADDRESS_V1",
+      "family": "DATUM_VERTICAL",
+      "sizes": [
+        {
+          "id": "180x300",
+          "widthMm": 180,
+          "heightMm": 300,
+          "label": "180 W Ã— 300 H mm (nominal 300 Ã— 180)",
+          "yieldPerBlank": 4,
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 180,
+            "heightMm": 300,
+            "label": "180 W Ã— 300 H mm (nominal 300 Ã— 180)",
+            "faceWidthMm": 180,
+            "faceHeightMm": 300
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 180,
+            "heightMm": 298,
+            "face": {
+              "widthMm": 180,
+              "heightMm": 298
+            },
+            "rear": {
+              "widthMm": 180,
+              "heightMm": 298
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "DATUM_VERTICAL_ADDRESS_V1:180x300",
+          "nestingYield": {
+            "face": 4,
+            "rear": 4,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "widthUm": 180000,
+          "heightUm": 300000
+        },
+        {
+          "id": "240x398",
+          "widthMm": 240,
+          "heightMm": 398,
+          "label": "240 W Ã— 398 H mm (nominal 400 Ã— 240)",
+          "yieldPerBlank": 2,
+          "priceGbp": 39.97,
+          "nominalSize": {
+            "widthMm": 240,
+            "heightMm": 400,
+            "label": "240 W Ã— 398 H mm (nominal 400 Ã— 240)",
+            "faceWidthMm": 240,
+            "faceHeightMm": 398
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 240,
+            "heightMm": 398,
+            "face": {
+              "widthMm": 240,
+              "heightMm": 398
+            },
+            "rear": {
+              "widthMm": 240,
+              "heightMm": 398
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 240000,
+          "heightUm": 398000
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "180x300",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{1,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "240x398",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 3,
+            "characterPattern": "^[0-9]{1,3}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "DATUM_VERTICAL_ADDRESS_V1",
+        "allowedLifecycles": [
+          "APPROVED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "DATUM_VERTICAL",
+        "familyDisplayName": "Datum Vertical",
+        "authorityId": "bradleys-datum-vertical-20261006-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    },
+    {
+      "id": "DATUM_LANDSCAPE_V1",
+      "productVersion": "DATUM_LANDSCAPE_V1",
+      "family": "DATUM_LANDSCAPE",
+      "sizes": [
+        {
+          "id": "300x180",
+          "widthMm": 300,
+          "heightMm": 180,
+          "label": "300 W Ã— 180 H mm",
+          "priceGbp": 29.97,
+          "nominalSize": {
+            "widthMm": 300,
+            "heightMm": 180,
+            "label": "300 W Ã— 180 H mm",
+            "faceWidthMm": 300,
+            "faceHeightMm": 180
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 298,
+            "heightMm": 180,
+            "face": {
+              "widthMm": 298,
+              "heightMm": 180
+            },
+            "rear": {
+              "widthMm": 298,
+              "heightMm": 180
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "manufacturingEnvelopeApproval": "DATUM_LANDSCAPE_V1:300x180",
+          "nestingYield": {
+            "face": 4,
+            "rear": 4,
+            "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+            "gapMm": 1.5
+          },
+          "yieldPerBlank": 4,
+          "widthUm": 300000,
+          "heightUm": 180000
+        },
+        {
+          "id": "398x240",
+          "widthMm": 398,
+          "heightMm": 240,
+          "label": "398 W Ã— 240 H mm (nominal 400 Ã— 240)",
+          "priceGbp": 39.97,
+          "nominalSize": {
+            "widthMm": 400,
+            "heightMm": 240,
+            "label": "398 W Ã— 240 H mm (nominal 400 Ã— 240)",
+            "faceWidthMm": 398,
+            "faceHeightMm": 240
+          },
+          "manufacturingEnvelope": {
+            "widthMm": 398,
+            "heightMm": 240,
+            "face": {
+              "widthMm": 398,
+              "heightMm": 240
+            },
+            "rear": {
+              "widthMm": 398,
+              "heightMm": 240
+            },
+            "datum": "UNCHANGED_ASSEMBLY_DATUM",
+            "authorityId": "owner-nesting-20261006-1p5-v1"
+          },
+          "widthUm": 398000,
+          "heightUm": 240000
+        }
+      ],
+      "modes": [
+        "NUMBER_AND_ADDRESS"
+      ],
+      "policies": [
+        {
+          "sizeId": "300x180",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[0-9]{1,4}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        },
+        {
+          "sizeId": "398x240",
+          "modes": [
+            "NUMBER_AND_ADDRESS"
+          ],
+          "number": {
+            "required": true,
+            "maximumCharacters": 4,
+            "characterPattern": "^[0-9]{1,4}$"
+          },
+          "address": {
+            "supported": true,
+            "required": true,
+            "maximumCharacters": 32
+          }
+        }
+      ],
+      "publication": {
+        "productId": "DATUM_LANDSCAPE_V1",
+        "allowedLifecycles": [
+          "APPROVED"
+        ],
+        "discoverable": true,
+        "configurable": true,
+        "renderable": true,
+        "purchasable": true,
+        "managerOnly": false,
+        "commerceBlockers": [],
+        "familyCode": "DATUM_LANDSCAPE",
+        "familyDisplayName": "Datum Landscape",
+        "authorityId": "bradleys-datum-landscape-20261006-live-v1",
+        "indexId": "BRADLEYS-CUSTOMER-PUBLICATION-20261006-02"
+      }
+    }
+  ],
+  "retainedOutsideManifest": [
+    {
+      "id": "vertical-tree",
+      "version": "vertical-tree.v1",
+      "approvalId": "APPROVED-CATALOGUE-vertical-tree.v1-R0001",
+      "recordHash": "5AC2BD8B7493E11CF8A9598E4EC9A6A2BCAA53F95ACA9158657EE943FC196F63",
+      "sizes": [
+        {
+          "sizeId": "300",
+          "displayName": "120 × 300 mm"
+        }
+      ],
+      "family": "VHS",
+      "status": "APPROVAL_RETAINED_NOT_IN_CUSTOMER_MANIFEST"
+    }
+  ],
+  "materials": {
+    "SG": {
+      "id": "SG",
+      "name": "Sage Green",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#98A079",
+      "description": "Sage Green matt acrylic."
+    },
+    "AN": {
+      "id": "AN",
+      "name": "Anthracite",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#4A4D50",
+      "description": "Anthracite matt acrylic."
+    },
+    "DB": {
+      "id": "DB",
+      "name": "Denim Blue",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#3D4F61",
+      "description": "Denim Blue matt acrylic."
+    },
+    "BK": {
+      "id": "BK",
+      "name": "Matt Black",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#262626",
+      "description": "Matt Black acrylic; historical commercial alias Midnight Black."
+    },
+    "ST": {
+      "id": "ST",
+      "name": "Stone",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#F9F6ED",
+      "description": "Stone matt acrylic."
+    },
+    "DP": {
+      "id": "DP",
+      "name": "Dusky Pink",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#BCA99B",
+      "description": "Dusky Pink matt acrylic."
+    },
+    "PG": {
+      "id": "PG",
+      "name": "Pine Green",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#677166",
+      "description": "Pine Green matt acrylic."
+    },
+    "LV": {
+      "id": "LV",
+      "name": "Lavender",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#898085",
+      "description": "Lavender matt acrylic."
+    },
+    "CB": {
+      "id": "CB",
+      "name": "Cornflower Blue",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#AAD9E1",
+      "description": "Cornflower Blue matt acrylic; historical commercial aliases include Candy Floss Blue."
+    },
+    "RP": {
+      "id": "RP",
+      "name": "Rose Petal Pink",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#D7B1A2",
+      "description": "Rose Petal Pink matt acrylic."
+    },
+    "MGY": {
+      "id": "MGY",
+      "name": "Mineral Grey",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#4D5255",
+      "description": "Mineral Grey matt acrylic."
+    },
+    "DE": {
+      "id": "DE",
+      "name": "Duck Egg Blue",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#87A09D",
+      "description": "Duck Egg Blue matt acrylic."
+    },
+    "SGR": {
+      "id": "SGR",
+      "name": "Sour Grape",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#E992C5",
+      "description": "Sour Grape matt acrylic."
+    },
+    "WH": {
+      "id": "WH",
+      "name": "Matt White",
+      "physicalType": "coloured-acrylic",
+      "kind": "MATT",
+      "baseColour": "#FFFFFF",
+      "description": "Opaque Matt White acrylic, never reflective; historical commercial alias Moonlight White."
+    },
+    "GB": {
+      "id": "GB",
+      "name": "Gloss Black",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#111111",
+      "description": "Gloss Black acrylic."
+    },
+    "GW": {
+      "id": "GW",
+      "name": "Gloss White",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#FFFFFF",
+      "description": "Gloss White acrylic, physically distinct from WH Matt White. Deterministic white preview; supplier gloss remains manufacturing authority."
+    },
+    "GR": {
+      "id": "GR",
+      "name": "Gloss Red",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#FF0000",
+      "description": "Owner-confirmed controlled Red acrylic. Deterministic red preview; supplier gloss shade remains manufacturing authority."
+    },
+    "GLBL": {
+      "id": "GLBL",
+      "name": "Gloss Blue",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#01188D",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "GLYL": {
+      "id": "GLYL",
+      "name": "Gloss Yellow",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#FEE001",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "GLGR": {
+      "id": "GLGR",
+      "name": "Gloss Green",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#018F5A",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "RSH": {
+      "id": "RSH",
+      "name": "Raspberry Sherbet",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#FD9386",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "LEB": {
+      "id": "LEB",
+      "name": "Lemon Bonbon",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#FBE382",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "SMG": {
+      "id": "SMG",
+      "name": "Spearmint Green",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#9FE7DB",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "PVI": {
+      "id": "PVI",
+      "name": "Parma Violet",
+      "physicalType": "coloured-acrylic",
+      "kind": "GLOSS",
+      "baseColour": "#B4AFD9",
+      "description": "Owner-approved deterministic portal swatch derived conservatively from preserved Perspex supplier evidence."
+    },
+    "MS": {
+      "id": "MS",
+      "name": "Mirror Silver",
+      "physicalType": "mirror-acrylic",
+      "kind": "MIRROR",
+      "baseColour": "#DBDEE3",
+      "fieldAngleMilliDegrees": 32000,
+      "description": "One coherent polished Mirror Silver reflection field.",
+      "stops": [
+        {
+          "offsetPermille": 0,
+          "colour": "#8C969C"
+        },
+        {
+          "offsetPermille": 167,
+          "colour": "#FFFFFF"
+        },
+        {
+          "offsetPermille": 333,
+          "colour": "#C7CED2"
+        },
+        {
+          "offsetPermille": 500,
+          "colour": "#FFFFFF"
+        },
+        {
+          "offsetPermille": 667,
+          "colour": "#788289"
+        },
+        {
+          "offsetPermille": 833,
+          "colour": "#F8FAFB"
+        },
+        {
+          "offsetPermille": 1000,
+          "colour": "#899399"
+        }
+      ]
+    },
+    "MG": {
+      "id": "MG",
+      "name": "Mirror Gold",
+      "physicalType": "mirror-acrylic",
+      "kind": "MIRROR",
+      "baseColour": "#FFF0CF",
+      "fieldAngleMilliDegrees": 32000,
+      "description": "One coherent polished Mirror Gold reflection field.",
+      "stops": [
+        {
+          "offsetPermille": 0,
+          "colour": "#68491D"
+        },
+        {
+          "offsetPermille": 167,
+          "colour": "#D5A94B"
+        },
+        {
+          "offsetPermille": 333,
+          "colour": "#FFF0CF"
+        },
+        {
+          "offsetPermille": 500,
+          "colour": "#9A6A20"
+        },
+        {
+          "offsetPermille": 667,
+          "colour": "#F3D47C"
+        },
+        {
+          "offsetPermille": 833,
+          "colour": "#79551E"
+        },
+        {
+          "offsetPermille": 1000,
+          "colour": "#65471B"
+        }
+      ]
+    },
+    "MRG": {
+      "id": "MRG",
+      "name": "Mirror Rose Gold",
+      "physicalType": "mirror-acrylic",
+      "kind": "MIRROR",
+      "baseColour": "#C98F82",
+      "fieldAngleMilliDegrees": 32000,
+      "description": "One coherent polished Mirror Rose Gold reflection field.",
+      "stops": [
+        {
+          "offsetPermille": 0,
+          "colour": "#916F68"
+        },
+        {
+          "offsetPermille": 167,
+          "colour": "#D9ADA3"
+        },
+        {
+          "offsetPermille": 333,
+          "colour": "#FFF1EC"
+        },
+        {
+          "offsetPermille": 500,
+          "colour": "#B98378"
+        },
+        {
+          "offsetPermille": 667,
+          "colour": "#F1CBC2"
+        },
+        {
+          "offsetPermille": 833,
+          "colour": "#A17169"
+        },
+        {
+          "offsetPermille": 1000,
+          "colour": "#8B6760"
+        }
+      ]
+    }
+  },
+  "approvedColourEligibility": "All canonical approved front/back combinations except identical; use existing canonical validator for construction restrictions. Asset availability is independent.",
+  "commercialAuthority": "NONE: preserve existing Portal/Workshop pricing, holds, checkout and manufacturing gates",
+  "variants": [
+    {
+      "productId": "botanical-bee",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "botanical-bee--210--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "botanical-bee",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "botanical-bee--298--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [
+        {
+          "productId": "botanical-bee",
+          "kind": "REFERENCE_ONLY_NOT_REUSABLE_PACKAGE",
+          "configuration": {
+            "productId": "botanical-bee",
+            "sizeId": "298",
+            "number": "7",
+            "address": "WILLOW MEWS",
+            "fixing": "ADHESIVE",
+            "face": "SG",
+            "back": "MG"
+          },
+          "geometryHash": "CE3C819E60ABB45C48519779935C3EEDB9B4291ECB8044A685630CDF665612F6",
+          "scenePresentationHash": "f2949305e066b01b014bb4955fa16110bc1c0309ab4af78fbe866a4018c06e5d",
+          "image": {
+            "url": "https://699efc02.mme-compositor-lab-20261021.pages.dev/multi/review/50db8c88ec2d5381a1f3c858cb30429b5b52d0aee3a7a105b6aa01b62b0d63c3.png",
+            "sha256": "50db8c88ec2d5381a1f3c858cb30429b5b52d0aee3a7a105b6aa01b62b0d63c3",
+            "bytes": 1500181
+          },
+          "warnings": [],
+          "conditions": "Reuse as independent reference only after exact scene/camera/geometry/configuration match; never relabel as an arbitrary-wording composite. Historical per-design visual status is superseded by accepted method; technical warnings remain."
+        }
+      ],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "tree-of-life",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "tree-of-life--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "tree-of-life",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "tree-of-life--298--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-cat",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "motif-cat--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-cat",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "motif-cat--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-dog",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "motif-dog--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-dog",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "motif-dog--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-horse",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "motif-horse--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-horse",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "motif-horse--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-rose",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "motif-rose--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "motif-rose",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "motif-rose--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "garden-bloom",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "garden-bloom--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "garden-bloom",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "garden-bloom--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "coastal-compass",
+      "family": "CAR",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "120 Ã— 300 mm",
+        "widthUm": 120000,
+        "heightUm": 300000,
+        "widthMm": 120,
+        "heightMm": 300,
+        "priceGbp": 39.95,
+        "nominalSize": {
+          "widthMm": 120,
+          "heightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "face": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        }
+      },
+      "assetPackageIds": [
+        "coastal-compass--300--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [
+        {
+          "productId": "coastal-compass",
+          "kind": "REFERENCE_ONLY_NOT_REUSABLE_PACKAGE",
+          "configuration": {
+            "productId": "coastal-compass",
+            "sizeId": "300",
+            "number": "7",
+            "address": "WILLOW MEWS",
+            "fixing": "ADHESIVE",
+            "face": "SG",
+            "back": "MG"
+          },
+          "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+          "scenePresentationHash": "f2949305e066b01b014bb4955fa16110bc1c0309ab4af78fbe866a4018c06e5d",
+          "image": {
+            "url": "https://699efc02.mme-compositor-lab-20261021.pages.dev/multi/review/42eebed194db1f87bcb136e5d29f757ffb2cd5150d3db9f1988b887cb22a3d13.png",
+            "sha256": "42eebed194db1f87bcb136e5d29f757ffb2cd5150d3db9f1988b887cb22a3d13",
+            "bytes": 1793201
+          },
+          "warnings": [
+            {
+              "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+              "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+              "component": "Face",
+              "expectedOuterEdges": 308,
+              "matchedOuterEdges": 194,
+              "exteriorTriangles": 388,
+              "expectedExteriorTriangles": 616,
+              "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+              "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+              "geometryModified": false,
+              "materialRecipeModified": false
+            },
+            {
+              "code": "EXTERIOR_COVERAGE_INCOMPLETE",
+              "message": "Exact canonical exterior edge coverage failed; do not guess an inside/outside threshold",
+              "component": "Backing",
+              "expectedOuterEdges": 308,
+              "matchedOuterEdges": 194,
+              "exteriorTriangles": 388,
+              "expectedExteriorTriangles": 616,
+              "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+              "scope": "Presentation classification only; unmatched walls retain the existing classification. Appearance requires owner inspection.",
+              "geometryModified": false,
+              "materialRecipeModified": false
+            },
+            {
+              "code": "REFLECTION_PERIMETER_COVERAGE_INCOMPLETE",
+              "message": "Exact perimeter/fixing classification failed",
+              "scope": "Exterior reflection-mask classification only; fixing classification passed separately. Unmatched exterior walls retain the existing aperture mask and may reflect incorrectly.",
+              "expectedOuterEdges": 308,
+              "matchedOuterEdges": 194,
+              "exteriorTriangles": 388,
+              "expectedExteriorTriangles": 616,
+              "fixingEdges": 0,
+              "matchedFixingEdges": 0,
+              "geometryHash": "02ECA9117B804B3A362AC7DEF561CF49D0EF8771065987A269FAB32B01BD5E25",
+              "geometryModified": false,
+              "materialRecipeModified": false
+            }
+          ],
+          "conditions": "Reuse as independent reference only after exact scene/camera/geometry/configuration match; never relabel as an arbitrary-wording composite. Historical per-design visual status is superseded by accepted method; technical warnings remain."
+        }
+      ],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "top-bottom-flower-border",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "top-bottom-flower-border--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "top-bottom-flower-border",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "top-bottom-flower-border--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "coastal-hut",
+      "family": "CAR",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "120 Ã— 300 mm",
+        "widthUm": 120000,
+        "heightUm": 300000,
+        "widthMm": 120,
+        "heightMm": 300,
+        "priceGbp": 39.95
+      },
+      "assetPackageIds": [
+        "coastal-hut--300--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "coastal-boat",
+      "family": "CAR",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "120 Ã— 300 mm",
+        "widthUm": 120000,
+        "heightUm": 300000,
+        "widthMm": 120,
+        "heightMm": 300,
+        "priceGbp": 39.95,
+        "nominalSize": {
+          "widthMm": 120,
+          "heightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "face": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        }
+      },
+      "assetPackageIds": [
+        "coastal-boat--300--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "vertical-bee",
+      "family": "VHS",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "120 Ã— 300 mm",
+        "widthUm": 120000,
+        "heightUm": 300000,
+        "widthMm": 120,
+        "heightMm": 300,
+        "priceGbp": 39.95,
+        "nominalSize": {
+          "widthMm": 120,
+          "heightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "face": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        }
+      },
+      "assetPackageIds": [
+        "vertical-bee--300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "vertical-bee",
+      "family": "VHS",
+      "sizeId": "400",
+      "canonicalSize": {
+        "id": "400",
+        "label": "160 Ã— 400 mm",
+        "widthUm": 160000,
+        "heightUm": 400000,
+        "widthMm": 160,
+        "heightMm": 400,
+        "priceGbp": 37.97,
+        "nominalSize": {
+          "widthMm": 160,
+          "heightMm": 400
+        },
+        "manufacturingEnvelope": {
+          "face": {
+            "widthMm": 160,
+            "heightMm": 398
+          },
+          "rear": {
+            "widthMm": 160,
+            "heightMm": 398
+          },
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        }
+      },
+      "assetPackageIds": [
+        "vertical-bee--400--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "regency-vertical",
+      "family": "SV",
+      "sizeId": "200",
+      "canonicalSize": {
+        "id": "200",
+        "label": "118 Ã— 198 mm",
+        "widthUm": 118000,
+        "heightUm": 198000,
+        "widthMm": 118,
+        "heightMm": 198,
+        "priceGbp": 22.97
+      },
+      "assetPackageIds": [
+        "regency-vertical--200--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "regency-vertical",
+      "family": "SV",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "177.596 Ã— 298 mm",
+        "widthUm": 177596,
+        "heightUm": 298000,
+        "widthMm": 177.596,
+        "heightMm": 298,
+        "priceGbp": 34.97
+      },
+      "assetPackageIds": [
+        "regency-vertical--300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "number-only",
+      "family": "NO",
+      "sizeId": "128",
+      "canonicalSize": {
+        "id": "128",
+        "label": "128 Ã— 128 mm",
+        "widthUm": 128000,
+        "heightUm": 128000,
+        "widthMm": 128,
+        "heightMm": 128,
+        "priceGbp": 23.95
+      },
+      "assetPackageIds": [
+        "number-only--128--AN--MS--ADHESIVE--lovely-wall-1024x1280",
+        "number-only--128--SG--MG--ADHESIVE--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [
+        {
+          "productId": "number-only",
+          "kind": "REFERENCE_ONLY_NOT_REUSABLE_PACKAGE",
+          "configuration": {
+            "productId": "number-only",
+            "sizeId": "128",
+            "number": "7",
+            "address": "",
+            "fixing": "ADHESIVE",
+            "face": "AN",
+            "back": "MS"
+          },
+          "geometryHash": "01DF36B2D4DC48C333A8B0BAC9713F95F8E6AABEE3C95DF3DF8A6F1D1AD82607",
+          "scenePresentationHash": "f2949305e066b01b014bb4955fa16110bc1c0309ab4af78fbe866a4018c06e5d",
+          "image": {
+            "url": "https://699efc02.mme-compositor-lab-20261021.pages.dev/multi/review/a7a1c5d2e896017d0106f8cc92cd052511828a64626bfc33d94bee74cf445a7b.png",
+            "sha256": "a7a1c5d2e896017d0106f8cc92cd052511828a64626bfc33d94bee74cf445a7b",
+            "bytes": 1844093
+          },
+          "warnings": [
+            {
+              "code": "BACKING_AUTHORITY_UNRESOLVED",
+              "message": "Uses the existing unchanged canonical preview backing. Exact hidden-backing manufacturing source identity remains unresolved; this image is not manufacturing release."
+            }
+          ],
+          "conditions": "Reuse as independent reference only after exact scene/camera/geometry/configuration match; never relabel as an arbitrary-wording composite. Historical per-design visual status is superseded by accepted method; technical warnings remain."
+        }
+      ],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "arch-house",
+      "family": "ARCH",
+      "sizeId": "180",
+      "canonicalSize": {
+        "id": "180",
+        "label": "180 Ã— 108 mm",
+        "widthUm": 180000,
+        "heightUm": 108000,
+        "widthMm": 180,
+        "heightMm": 108,
+        "priceGbp": 36.95
+      },
+      "assetPackageIds": [
+        "arch-house--180--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "arch-house",
+      "family": "ARCH",
+      "sizeId": "250",
+      "canonicalSize": {
+        "id": "250",
+        "label": "250 Ã— 150 mm",
+        "widthUm": 250000,
+        "heightUm": 150000,
+        "widthMm": 250,
+        "heightMm": 150
+      },
+      "assetPackageIds": [],
+      "existingReferenceCandidates": [],
+      "assetStatus": "MISSING_EXACT_PHOTOGRAPHIC_PACKAGE",
+      "missing": [
+        "Blank-face plate",
+        "Unoccluded backing plate",
+        "Directional/depth LUT",
+        "Camera/mounting registration",
+        "Independent new-wording comparison and canonical technical qualification; reuse listed full reference where matching"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "arch-house",
+      "family": "ARCH",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "300 Ã— 180 mm",
+        "widthUm": 300000,
+        "heightUm": 180000,
+        "widthMm": 300,
+        "heightMm": 180
+      },
+      "assetPackageIds": [],
+      "existingReferenceCandidates": [],
+      "assetStatus": "MISSING_EXACT_PHOTOGRAPHIC_PACKAGE",
+      "missing": [
+        "Blank-face plate",
+        "Unoccluded backing plate",
+        "Directional/depth LUT",
+        "Camera/mounting registration",
+        "Independent new-wording comparison and canonical technical qualification; reuse listed full reference where matching"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "highland-hawk-number-street",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "highland-hawk-number-street--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "highland-hawk-number-street",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "highland-hawk-number-street--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "loyal-companion-number-street",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "loyal-companion-number-street--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "loyal-companion-number-street",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "loyal-companion-number-street--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "coastal-lighthouse",
+      "family": "CAR",
+      "sizeId": "300",
+      "canonicalSize": {
+        "id": "300",
+        "label": "120 Ã— 300 mm",
+        "widthUm": 120000,
+        "heightUm": 300000,
+        "widthMm": 120,
+        "heightMm": 300,
+        "priceGbp": 39.95
+      },
+      "assetPackageIds": [
+        "coastal-lighthouse--300--AN--MS--STANDOFF--lovely-wall-1024x1280",
+        "coastal-lighthouse--300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "english-oak-number-street",
+      "family": "MR",
+      "sizeId": "210",
+      "canonicalSize": {
+        "id": "210",
+        "label": "210 Ã— 150 mm",
+        "widthUm": 210000,
+        "heightUm": 150000,
+        "widthMm": 210,
+        "heightMm": 150,
+        "priceGbp": 34.95
+      },
+      "assetPackageIds": [
+        "english-oak-number-street--210--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "english-oak-number-street",
+      "family": "MR",
+      "sizeId": "298",
+      "canonicalSize": {
+        "id": "298",
+        "label": "300 mm",
+        "widthUm": 298000,
+        "heightUm": 212857,
+        "widthMm": 298,
+        "heightMm": 212.857
+      },
+      "assetPackageIds": [
+        "english-oak-number-street--298--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_HORIZONTAL_V1",
+      "family": "OFFSET",
+      "sizeId": "300x120",
+      "canonicalSize": {
+        "id": "300x120",
+        "widthMm": 300,
+        "heightMm": 120,
+        "label": "300 Ã— 120 mm",
+        "widthUm": 300000,
+        "heightUm": 120000
+      },
+      "assetPackageIds": [
+        "OFFSET_HORIZONTAL_V1--300x120--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_HORIZONTAL_V1",
+      "family": "OFFSET",
+      "sizeId": "400x160",
+      "canonicalSize": {
+        "id": "400x160",
+        "widthMm": 400,
+        "heightMm": 160,
+        "label": "400 Ã— 160 mm",
+        "widthUm": 400000,
+        "heightUm": 160000
+      },
+      "assetPackageIds": [
+        "OFFSET_HORIZONTAL_V1--400x160--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_HORIZONTAL_V1",
+      "family": "OFFSET",
+      "sizeId": "500x200",
+      "canonicalSize": {
+        "id": "500x200",
+        "widthMm": 500,
+        "heightMm": 200,
+        "label": "500 Ã— 200 mm",
+        "widthUm": 500000,
+        "heightUm": 200000
+      },
+      "assetPackageIds": [
+        "OFFSET_HORIZONTAL_V1--500x200--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_SQUARE_V1",
+      "family": "OFFSET",
+      "sizeId": "250x250",
+      "canonicalSize": {
+        "id": "250x250",
+        "widthMm": 250,
+        "heightMm": 250,
+        "label": "250 Ã— 250 mm",
+        "widthUm": 250000,
+        "heightUm": 250000
+      },
+      "assetPackageIds": [
+        "OFFSET_SQUARE_V1--250x250--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_SQUARE_V1",
+      "family": "OFFSET",
+      "sizeId": "300x300",
+      "canonicalSize": {
+        "id": "300x300",
+        "widthMm": 300,
+        "heightMm": 300,
+        "label": "300 Ã— 300 mm",
+        "widthUm": 300000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "OFFSET_SQUARE_V1--300x300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_SQUARE_V1",
+      "family": "OFFSET",
+      "sizeId": "350x350",
+      "canonicalSize": {
+        "id": "350x350",
+        "widthMm": 350,
+        "heightMm": 350,
+        "label": "350 Ã— 350 mm",
+        "widthUm": 350000,
+        "heightUm": 350000
+      },
+      "assetPackageIds": [
+        "OFFSET_SQUARE_V1--350x350--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_VERTICAL_V1",
+      "family": "OFFSET",
+      "sizeId": "140x300",
+      "canonicalSize": {
+        "id": "140x300",
+        "widthMm": 140,
+        "heightMm": 300,
+        "label": "140 Ã— 300 mm",
+        "widthUm": 140000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "OFFSET_VERTICAL_V1--140x300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_VERTICAL_V1",
+      "family": "OFFSET",
+      "sizeId": "160x350",
+      "canonicalSize": {
+        "id": "160x350",
+        "widthMm": 160,
+        "heightMm": 350,
+        "label": "160 Ã— 350 mm",
+        "widthUm": 160000,
+        "heightUm": 350000
+      },
+      "assetPackageIds": [
+        "OFFSET_VERTICAL_V1--160x350--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "OFFSET_VERTICAL_V1",
+      "family": "OFFSET",
+      "sizeId": "180x398",
+      "canonicalSize": {
+        "id": "180x398",
+        "widthMm": 180,
+        "heightMm": 398,
+        "label": "180 Ã— 398 mm",
+        "widthUm": 180000,
+        "heightUm": 398000
+      },
+      "assetPackageIds": [
+        "OFFSET_VERTICAL_V1--180x398--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_ROUND_V1",
+      "family": "CONTOUR",
+      "sizeId": "250x250",
+      "canonicalSize": {
+        "id": "250x250",
+        "widthMm": 250,
+        "heightMm": 250,
+        "label": "Ã˜250 mm",
+        "widthUm": 250000,
+        "heightUm": 250000
+      },
+      "assetPackageIds": [
+        "CONTOUR_ROUND_V1--250x250--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_ROUND_V1",
+      "family": "CONTOUR",
+      "sizeId": "300x300",
+      "canonicalSize": {
+        "id": "300x300",
+        "widthMm": 300,
+        "heightMm": 300,
+        "label": "Ã˜300 mm",
+        "widthUm": 300000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "CONTOUR_ROUND_V1--300x300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_ROUND_V1",
+      "family": "CONTOUR",
+      "sizeId": "350x350",
+      "canonicalSize": {
+        "id": "350x350",
+        "widthMm": 350,
+        "heightMm": 350,
+        "label": "Ã˜350 mm",
+        "widthUm": 350000,
+        "heightUm": 350000
+      },
+      "assetPackageIds": [
+        "CONTOUR_ROUND_V1--350x350--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_ARCH_V1",
+      "family": "CONTOUR",
+      "sizeId": "220x300",
+      "canonicalSize": {
+        "id": "220x300",
+        "widthMm": 220,
+        "heightMm": 300,
+        "label": "220 Ã— 300 mm",
+        "widthUm": 220000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "CONTOUR_ARCH_V1--220x300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_ARCH_V1",
+      "family": "CONTOUR",
+      "sizeId": "260x360",
+      "canonicalSize": {
+        "id": "260x360",
+        "widthMm": 260,
+        "heightMm": 360,
+        "label": "260 Ã— 360 mm",
+        "widthUm": 260000,
+        "heightUm": 360000
+      },
+      "assetPackageIds": [
+        "CONTOUR_ARCH_V1--260x360--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_CAPSULE_V1",
+      "family": "CONTOUR",
+      "sizeId": "300x120",
+      "canonicalSize": {
+        "id": "300x120",
+        "widthMm": 300,
+        "heightMm": 120,
+        "label": "300 Ã— 120 mm",
+        "widthUm": 300000,
+        "heightUm": 120000
+      },
+      "assetPackageIds": [
+        "CONTOUR_CAPSULE_V1--300x120--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_CAPSULE_V1",
+      "family": "CONTOUR",
+      "sizeId": "400x160",
+      "canonicalSize": {
+        "id": "400x160",
+        "widthMm": 400,
+        "heightMm": 160,
+        "label": "400 Ã— 160 mm",
+        "widthUm": 400000,
+        "heightUm": 160000
+      },
+      "assetPackageIds": [
+        "CONTOUR_CAPSULE_V1--400x160--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "CONTOUR_CAPSULE_V1",
+      "family": "CONTOUR",
+      "sizeId": "500x200",
+      "canonicalSize": {
+        "id": "500x200",
+        "widthMm": 500,
+        "heightMm": 200,
+        "label": "500 Ã— 200 mm",
+        "widthUm": 500000,
+        "heightUm": 200000
+      },
+      "assetPackageIds": [
+        "CONTOUR_CAPSULE_V1--500x200--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "family": "MONOLITH",
+      "sizeId": "160x398-face",
+      "canonicalSize": {
+        "id": "160x398-face",
+        "faceWidthMm": 160,
+        "faceHeightMm": 398,
+        "widthMm": 168,
+        "heightMm": 398,
+        "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+        "yieldPerBlank": 3,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 160,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 168,
+          "heightMm": 398,
+          "face": {
+            "widthMm": 160,
+            "heightMm": 398
+          },
+          "rear": {
+            "widthMm": 168,
+            "heightMm": 398
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 168000,
+        "heightUm": 398000
+      },
+      "assetPackageIds": [
+        "MONOLITH_VERTICAL_ADDRESS_V1--160x398-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_NUMBER_ONLY_V1",
+      "family": "MONOLITH",
+      "sizeId": "120x300-face",
+      "canonicalSize": {
+        "id": "120x300-face",
+        "faceWidthMm": 120,
+        "faceHeightMm": 300,
+        "widthMm": 128,
+        "heightMm": 300,
+        "label": "300 H Ã— 120 W mm face Â· 300 H Ã— 128 W mm overall",
+        "yieldPerBlank": 6,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 120,
+          "heightMm": 300,
+          "label": "300 H Ã— 120 W mm face Â· 300 H Ã— 128 W mm overall",
+          "faceWidthMm": 120,
+          "faceHeightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 128,
+          "heightMm": 298,
+          "face": {
+            "widthMm": 120,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 128,
+            "heightMm": 298
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_NUMBER_ONLY_V1:120x300-face",
+        "nestingYield": {
+          "face": 6,
+          "rear": 6,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 128000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "MONOLITH_NUMBER_ONLY_V1--120x300-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_NUMBER_ONLY_V1",
+      "family": "MONOLITH",
+      "sizeId": "160x398-face",
+      "canonicalSize": {
+        "id": "160x398-face",
+        "faceWidthMm": 160,
+        "faceHeightMm": 398,
+        "widthMm": 168,
+        "heightMm": 398,
+        "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+        "yieldPerBlank": 3,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 160,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 168,
+          "heightMm": 398,
+          "face": {
+            "widthMm": 160,
+            "heightMm": 398
+          },
+          "rear": {
+            "widthMm": 168,
+            "heightMm": 398
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 168000,
+        "heightUm": 398000
+      },
+      "assetPackageIds": [
+        "MONOLITH_NUMBER_ONLY_V1--160x398-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "160x398-face",
+      "canonicalSize": {
+        "id": "160x398-face",
+        "faceWidthMm": 160,
+        "faceHeightMm": 398,
+        "widthMm": 168,
+        "heightMm": 398,
+        "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+        "yieldPerBlank": 3,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 160,
+          "heightMm": 398,
+          "label": "398 H Ã— 160 W mm face Â· 398 H Ã— 168 W mm overall",
+          "faceWidthMm": 160,
+          "faceHeightMm": 398
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 168,
+          "heightMm": 398,
+          "face": {
+            "widthMm": 160,
+            "heightMm": 398
+          },
+          "rear": {
+            "widthMm": 168,
+            "heightMm": 398
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 168000,
+        "heightUm": 398000
+      },
+      "assetPackageIds": [
+        "MONOLITH_VERTICAL_HOUSE_NAME_V1--160x398-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "200-square-face",
+      "canonicalSize": {
+        "id": "200-square-face",
+        "faceWidthMm": 200,
+        "faceHeightMm": 200,
+        "widthMm": 208,
+        "heightMm": 200,
+        "label": "200 Ã— 200 mm face Â· 208 Ã— 200 mm overall",
+        "yieldPerBlank": 4,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 200,
+          "heightMm": 200,
+          "label": "200 Ã— 200 mm face Â· 208 Ã— 200 mm overall",
+          "faceWidthMm": 200,
+          "faceHeightMm": 200
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 206,
+          "heightMm": 198,
+          "face": {
+            "widthMm": 198,
+            "heightMm": 198
+          },
+          "rear": {
+            "widthMm": 206,
+            "heightMm": 198
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_SQUARE_HOUSE_NAME_V1:200-square-face",
+        "nestingYield": {
+          "face": 6,
+          "rear": 4,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 208000,
+        "heightUm": 200000
+      },
+      "assetPackageIds": [
+        "MONOLITH_SQUARE_HOUSE_NAME_V1--200-square-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "250-square-face",
+      "canonicalSize": {
+        "id": "250-square-face",
+        "faceWidthMm": 250,
+        "faceHeightMm": 250,
+        "widthMm": 258,
+        "heightMm": 250,
+        "label": "250 Ã— 250 mm face Â· 258 Ã— 250 mm overall",
+        "yieldPerBlank": 2,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 250,
+          "heightMm": 250,
+          "label": "250 Ã— 250 mm face Â· 258 Ã— 250 mm overall",
+          "faceWidthMm": 250,
+          "faceHeightMm": 250
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 258,
+          "heightMm": 250,
+          "face": {
+            "widthMm": 250,
+            "heightMm": 250
+          },
+          "rear": {
+            "widthMm": 258,
+            "heightMm": 250
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 258000,
+        "heightUm": 250000
+      },
+      "assetPackageIds": [
+        "MONOLITH_SQUARE_HOUSE_NAME_V1--250-square-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "300-square-face",
+      "canonicalSize": {
+        "id": "300-square-face",
+        "faceWidthMm": 300,
+        "faceHeightMm": 300,
+        "widthMm": 308,
+        "heightMm": 300,
+        "label": "300 Ã— 300 mm face Â· 308 Ã— 300 mm overall",
+        "yieldPerBlank": 2,
+        "priceGbp": 34.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 300,
+          "label": "300 Ã— 300 mm face Â· 308 Ã— 300 mm overall",
+          "faceWidthMm": 300,
+          "faceHeightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 306,
+          "heightMm": 298,
+          "face": {
+            "widthMm": 298,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 306,
+            "heightMm": 298
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_SQUARE_HOUSE_NAME_V1:300-square-face",
+        "nestingYield": {
+          "face": 2,
+          "rear": 2,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 308000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "MONOLITH_SQUARE_HOUSE_NAME_V1--300-square-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "200-round-face",
+      "canonicalSize": {
+        "id": "200-round-face",
+        "faceWidthMm": 200,
+        "faceHeightMm": 200,
+        "widthMm": 208,
+        "heightMm": 200,
+        "label": "200 mm face diameter Â· 208 Ã— 200 mm overall",
+        "yieldPerBlank": 2,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 200,
+          "heightMm": 200,
+          "label": "200 mm face diameter Â· 208 Ã— 200 mm overall",
+          "faceWidthMm": 200,
+          "faceHeightMm": 200
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 208,
+          "heightMm": 200,
+          "face": {
+            "widthMm": 200,
+            "heightMm": 200
+          },
+          "rear": {
+            "widthMm": 208,
+            "heightMm": 200
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 208000,
+        "heightUm": 200000
+      },
+      "assetPackageIds": [
+        "MONOLITH_ROUND_HOUSE_NAME_V1--200-round-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "300-round-face",
+      "canonicalSize": {
+        "id": "300-round-face",
+        "faceWidthMm": 300,
+        "faceHeightMm": 300,
+        "widthMm": 308,
+        "heightMm": 300,
+        "label": "300 mm face diameter Â· 308 Ã— 300 mm overall",
+        "yieldPerBlank": 1,
+        "priceGbp": 34.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 300,
+          "label": "300 mm face diameter Â· 308 Ã— 300 mm overall",
+          "faceWidthMm": 300,
+          "faceHeightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 308,
+          "heightMm": 300,
+          "face": {
+            "widthMm": 300,
+            "heightMm": 300
+          },
+          "rear": {
+            "widthMm": 308,
+            "heightMm": 300
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 308000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "MONOLITH_ROUND_HOUSE_NAME_V1--300-round-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "family": "MONOLITH",
+      "sizeId": "300x120-face",
+      "canonicalSize": {
+        "id": "300x120-face",
+        "faceWidthMm": 300,
+        "faceHeightMm": 120,
+        "widthMm": 308,
+        "heightMm": 120,
+        "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+        "yieldPerBlank": 5,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 120,
+          "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+          "faceWidthMm": 300,
+          "faceHeightMm": 120
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 306,
+          "heightMm": 120,
+          "face": {
+            "widthMm": 298,
+            "heightMm": 120
+          },
+          "rear": {
+            "widthMm": 306,
+            "heightMm": 120
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_ADDRESS_V1:300x120-face",
+        "nestingYield": {
+          "face": 6,
+          "rear": 5,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 308000,
+        "heightUm": 120000
+      },
+      "assetPackageIds": [
+        "MONOLITH_HORIZONTAL_ADDRESS_V1--300x120-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "family": "MONOLITH",
+      "sizeId": "400x160-face",
+      "canonicalSize": {
+        "id": "400x160-face",
+        "faceWidthMm": 400,
+        "faceHeightMm": 160,
+        "widthMm": 408,
+        "heightMm": 160,
+        "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+        "yieldPerBlank": 2,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 400,
+          "heightMm": 160,
+          "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+          "faceWidthMm": 400,
+          "faceHeightMm": 160
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 406,
+          "heightMm": 160,
+          "face": {
+            "widthMm": 398,
+            "heightMm": 160
+          },
+          "rear": {
+            "widthMm": 406,
+            "heightMm": 160
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_ADDRESS_V1:400x160-face",
+        "nestingYield": {
+          "face": 3,
+          "rear": 2,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 408000,
+        "heightUm": 160000
+      },
+      "assetPackageIds": [
+        "MONOLITH_HORIZONTAL_ADDRESS_V1--400x160-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "300x120-face",
+      "canonicalSize": {
+        "id": "300x120-face",
+        "faceWidthMm": 300,
+        "faceHeightMm": 120,
+        "widthMm": 308,
+        "heightMm": 120,
+        "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+        "yieldPerBlank": 5,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 120,
+          "label": "300 W Ã— 120 H mm face Â· 308 W Ã— 120 H mm overall",
+          "faceWidthMm": 300,
+          "faceHeightMm": 120
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 306,
+          "heightMm": 120,
+          "face": {
+            "widthMm": 298,
+            "heightMm": 120
+          },
+          "rear": {
+            "widthMm": 306,
+            "heightMm": 120
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1:300x120-face",
+        "nestingYield": {
+          "face": 6,
+          "rear": 5,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 308000,
+        "heightUm": 120000
+      },
+      "assetPackageIds": [
+        "MONOLITH_HORIZONTAL_HOUSE_NAME_V1--300x120-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "family": "MONOLITH",
+      "sizeId": "400x160-face",
+      "canonicalSize": {
+        "id": "400x160-face",
+        "faceWidthMm": 400,
+        "faceHeightMm": 160,
+        "widthMm": 408,
+        "heightMm": 160,
+        "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+        "yieldPerBlank": 2,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 400,
+          "heightMm": 160,
+          "label": "400 W Ã— 160 H mm face Â· 408 W Ã— 160 H mm overall",
+          "faceWidthMm": 400,
+          "faceHeightMm": 160
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 406,
+          "heightMm": 160,
+          "face": {
+            "widthMm": 398,
+            "heightMm": 160
+          },
+          "rear": {
+            "widthMm": 406,
+            "heightMm": 160
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1:400x160-face",
+        "nestingYield": {
+          "face": 3,
+          "rear": 2,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 408000,
+        "heightUm": 160000
+      },
+      "assetPackageIds": [
+        "MONOLITH_HORIZONTAL_HOUSE_NAME_V1--400x160-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_ARCH_V1",
+      "family": "MONOLITH",
+      "sizeId": "250x150-arch-face",
+      "canonicalSize": {
+        "id": "250x150-arch-face",
+        "faceWidthMm": 250,
+        "faceHeightMm": 150,
+        "widthMm": 258,
+        "heightMm": 150,
+        "label": "250 W Ã— 150 H mm face Â· 258 W Ã— 150 H mm overall",
+        "yieldPerBlank": 4,
+        "priceGbp": 24.97,
+        "nominalSize": {
+          "widthMm": 250,
+          "heightMm": 150,
+          "label": "250 W Ã— 150 H mm face Â· 258 W Ã— 150 H mm overall",
+          "faceWidthMm": 250,
+          "faceHeightMm": 150
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 258,
+          "heightMm": 150,
+          "face": {
+            "widthMm": 250,
+            "heightMm": 150
+          },
+          "rear": {
+            "widthMm": 258,
+            "heightMm": 150
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 258000,
+        "heightUm": 150000
+      },
+      "assetPackageIds": [
+        "MONOLITH_ARCH_V1--250x150-arch-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "MONOLITH_ARCH_V1",
+      "family": "MONOLITH",
+      "sizeId": "300x180-arch-face",
+      "canonicalSize": {
+        "id": "300x180-arch-face",
+        "faceWidthMm": 300,
+        "faceHeightMm": 180,
+        "widthMm": 308,
+        "heightMm": 180,
+        "label": "300 W Ã— 180 H mm face Â· 308 W Ã— 180 H mm overall",
+        "yieldPerBlank": 3,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 180,
+          "label": "300 W Ã— 180 H mm face Â· 308 W Ã— 180 H mm overall",
+          "faceWidthMm": 300,
+          "faceHeightMm": 180
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 308,
+          "heightMm": 180,
+          "face": {
+            "widthMm": 300,
+            "heightMm": 180
+          },
+          "rear": {
+            "widthMm": 308,
+            "heightMm": 180
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 308000,
+        "heightUm": 180000
+      },
+      "assetPackageIds": [
+        "MONOLITH_ARCH_V1--300x180-arch-face--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "DATUM_VERTICAL_ADDRESS_V1",
+      "family": "DATUM_VERTICAL",
+      "sizeId": "180x300",
+      "canonicalSize": {
+        "id": "180x300",
+        "widthMm": 180,
+        "heightMm": 300,
+        "label": "180 W Ã— 300 H mm (nominal 300 Ã— 180)",
+        "yieldPerBlank": 4,
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 180,
+          "heightMm": 300,
+          "label": "180 W Ã— 300 H mm (nominal 300 Ã— 180)",
+          "faceWidthMm": 180,
+          "faceHeightMm": 300
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 180,
+          "heightMm": 298,
+          "face": {
+            "widthMm": 180,
+            "heightMm": 298
+          },
+          "rear": {
+            "widthMm": 180,
+            "heightMm": 298
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "DATUM_VERTICAL_ADDRESS_V1:180x300",
+        "nestingYield": {
+          "face": 4,
+          "rear": 4,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "widthUm": 180000,
+        "heightUm": 300000
+      },
+      "assetPackageIds": [
+        "DATUM_VERTICAL_ADDRESS_V1--180x300--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "DATUM_VERTICAL_ADDRESS_V1",
+      "family": "DATUM_VERTICAL",
+      "sizeId": "240x398",
+      "canonicalSize": {
+        "id": "240x398",
+        "widthMm": 240,
+        "heightMm": 398,
+        "label": "240 W Ã— 398 H mm (nominal 400 Ã— 240)",
+        "yieldPerBlank": 2,
+        "priceGbp": 39.97,
+        "nominalSize": {
+          "widthMm": 240,
+          "heightMm": 400,
+          "label": "240 W Ã— 398 H mm (nominal 400 Ã— 240)",
+          "faceWidthMm": 240,
+          "faceHeightMm": 398
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 240,
+          "heightMm": 398,
+          "face": {
+            "widthMm": 240,
+            "heightMm": 398
+          },
+          "rear": {
+            "widthMm": 240,
+            "heightMm": 398
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 240000,
+        "heightUm": 398000
+      },
+      "assetPackageIds": [
+        "DATUM_VERTICAL_ADDRESS_V1--240x398--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "DATUM_LANDSCAPE_V1",
+      "family": "DATUM_LANDSCAPE",
+      "sizeId": "300x180",
+      "canonicalSize": {
+        "id": "300x180",
+        "widthMm": 300,
+        "heightMm": 180,
+        "label": "300 W Ã— 180 H mm",
+        "priceGbp": 29.97,
+        "nominalSize": {
+          "widthMm": 300,
+          "heightMm": 180,
+          "label": "300 W Ã— 180 H mm",
+          "faceWidthMm": 300,
+          "faceHeightMm": 180
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 298,
+          "heightMm": 180,
+          "face": {
+            "widthMm": 298,
+            "heightMm": 180
+          },
+          "rear": {
+            "widthMm": 298,
+            "heightMm": 180
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "manufacturingEnvelopeApproval": "DATUM_LANDSCAPE_V1:300x180",
+        "nestingYield": {
+          "face": 4,
+          "rear": 4,
+          "method": "FEASIBLE_RECTANGULAR_ENVELOPE",
+          "gapMm": 1.5
+        },
+        "yieldPerBlank": 4,
+        "widthUm": 300000,
+        "heightUm": 180000
+      },
+      "assetPackageIds": [
+        "DATUM_LANDSCAPE_V1--300x180--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    },
+    {
+      "productId": "DATUM_LANDSCAPE_V1",
+      "family": "DATUM_LANDSCAPE",
+      "sizeId": "398x240",
+      "canonicalSize": {
+        "id": "398x240",
+        "widthMm": 398,
+        "heightMm": 240,
+        "label": "398 W Ã— 240 H mm (nominal 400 Ã— 240)",
+        "priceGbp": 39.97,
+        "nominalSize": {
+          "widthMm": 400,
+          "heightMm": 240,
+          "label": "398 W Ã— 240 H mm (nominal 400 Ã— 240)",
+          "faceWidthMm": 398,
+          "faceHeightMm": 240
+        },
+        "manufacturingEnvelope": {
+          "widthMm": 398,
+          "heightMm": 240,
+          "face": {
+            "widthMm": 398,
+            "heightMm": 240
+          },
+          "rear": {
+            "widthMm": 398,
+            "heightMm": 240
+          },
+          "datum": "UNCHANGED_ASSEMBLY_DATUM",
+          "authorityId": "owner-nesting-20261006-1p5-v1"
+        },
+        "widthUm": 398000,
+        "heightUm": 240000
+      },
+      "assetPackageIds": [
+        "DATUM_LANDSCAPE_V1--398x240--SG--MG--STANDOFF--lovely-wall-1024x1280"
+      ],
+      "existingReferenceCandidates": [],
+      "assetStatus": "EXACT_SCOPES_AVAILABLE_OTHER_COMBINATIONS_FALLBACK",
+      "missing": [
+        "Other approved colour/mount/layout scopes require qualified packages"
+      ],
+      "fallback": "EXISTING_RENDERER_REQUIRED",
+      "autoSubmitPaidRender": false
+    }
+  ],
+  "counts": {
+    "designs": 35,
+    "designSizeVariants": 70,
+    "exactPackages": 70,
+    "variantsWithAtLeastOnePackage": 68,
+    "variantsWithNoPackage": 2,
+    "separateTallTreeVariants": 1,
+    "sageGoldVariants": 68
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "mode": "built-in image_gen edits",
+  "transparent_background": true,
+  "reusedAssets": "Three earlier hero cutouts are reused; see hero-cutouts.prompts.json for their prompts.",
+  "edits": [
+    {
+      "Id": "motif-cat",
+      "Name": "Cat",
+      "Image": "/weekend/standalone/assets/597c949eb9b7dae03fd79f88d11dae1341958edfd13958f16ab1194d32fecef0.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target, the Cat house sign. Remove ONLY the grey studio wall and its cast shadow outside the sign. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, metal fixings, every detail and ALL existing wording unchanged. The text is 57 and CEDAR LANE. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkered pattern, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-6245a9d7-da19-4ba9-ac8c-6c0a407ed794.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-cat-cutout-v1.png"
+    },
+    {
+      "Id": "motif-dog",
+      "Name": "Heritage Hound",
+      "Image": "/weekend/standalone/assets/2f2a5b59392a1eee5bba9fbc1be979498eec7155b9c876ed1f3b1be545a2813e.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target, the Heritage Hound house sign. Remove ONLY the grey studio wall and its cast shadow outside the sign. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, metal fixings, every detail and ALL existing wording unchanged. The text is 57 and CEDAR LANE. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkered pattern, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-c2559c6b-7483-46cf-a12b-ab13eb7496f4.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-dog-cutout-v1.png"
+    },
+    {
+      "Id": "motif-horse",
+      "Name": "Horse",
+      "Image": "/weekend/standalone/assets/639e5ed1e405af35491079e1646dbbe9f844a18c477046753782400430cd1ae9.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target, the Horse house sign. Remove ONLY the grey studio wall and its cast shadow outside the sign. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, metal fixings, every detail and ALL existing wording unchanged. The text is 57 and CEDAR LANE. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkered pattern, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-3a4c0a34-d92e-49cb-93c3-c7425f9a4b26.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-horse-cutout-v1.png"
+    },
+    {
+      "Id": "motif-rose",
+      "Name": "Rose Motif",
+      "Image": "/weekend/standalone/assets/939f342170b028b099294e2595be1622bdafde42550ad4e240235d845a4b3450.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target, the Rose Motif house sign. Remove ONLY the grey studio wall and its cast shadow outside the sign. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, metal fixings, every detail and ALL existing wording unchanged. The text is 57 and CEDAR LANE. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkered pattern, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-23f0d78c-96d5-4ef7-83c0-b5d5e854d41c.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/motif-rose-cutout-v1.png"
+    },
+    {
+      "Id": "garden-bloom",
+      "Name": "Garden Bloom",
+      "Image": "/weekend/standalone/assets/aee1b92549c9225aab360fc83b7e588897642983ffd1902eb2132e66112fb3dd.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Garden Bloom. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-6a2e076b-58fa-455b-8ba9-852b01bba77a.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/garden-bloom-cutout-v1.png"
+    },
+    {
+      "Id": "coastal-compass",
+      "Name": "Coastal Compass",
+      "Image": "/weekend/standalone/assets/6668ef8a39e64cab466202b55f9ca270f9cb096689e80bcdda56cd66d6ea98f0.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Coastal Compass. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-4581bcaf-4ecf-468e-8e14-6e1702589cc3.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-compass-cutout-v1.png"
+    },
+    {
+      "Id": "top-bottom-flower-border",
+      "Name": "Top & Bottom Flower Border",
+      "Image": "/weekend/standalone/assets/f64fcf4a7ee68bd081b9cc59d6e2cc8410fb640d3a42e19483c3e255e5c2a358.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Top & Bottom Flower Border. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-f6a86603-d753-4680-a7cc-9c4c7b802380.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/top-bottom-flower-border-cutout-v1.png"
+    },
+    {
+      "Id": "coastal-hut",
+      "Name": "Beach Hut",
+      "Image": "/weekend/standalone/assets/4aa5de9d0f339a3076aa4f1749473e622feb353ad1bc714eb812b917ee2ac44b.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Beach Hut. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-a8d5f7ea-1907-4590-ab74-34c592950ab2.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-hut-cutout-v1.png"
+    },
+    {
+      "Id": "coastal-boat",
+      "Name": "Sailing Boat",
+      "Image": "/weekend/standalone/assets/ba4bc9c4f8553cbddba74ed19f74b3817a9cb01957ec80f5180d6206498adabc.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Sailing Boat. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-4ad08f53-30a9-4a64-9d10-ed9cb61bf53e.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-boat-cutout-v1.png"
+    },
+    {
+      "Id": "vertical-bee",
+      "Name": "Tall Bee",
+      "Image": "/weekend/standalone/assets/b67fae6ee99711610f19cd3b20dc5bba13eb38ca190a1c662db6847f8bd9c6c8.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Tall Bee. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-44c25c21-bccf-48e4-920e-733eb629b880.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/vertical-bee-cutout-v1.png"
+    },
+    {
+      "Id": "regency-vertical",
+      "Name": "Regency Vertical",
+      "Image": "/weekend/standalone/assets/2f9429548f56eb5c27e34932c3c9a0dbe8d868e8ffbcdb82ebaa4455d7252822.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Regency Vertical. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-cafcefcf-ea46-457c-b71d-700ba4e8d157.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/regency-vertical-cutout-v1.png"
+    },
+    {
+      "Id": "arch-house",
+      "Name": "Classic Arch House Sign",
+      "Image": "/weekend/standalone/assets/4689b15bea8baeb6c407fe0c057d040ff472cc5303d4a4e61c6abd14d5a253c4.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Classic Arch House Sign. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-efccf7d9-5083-4ba5-8e09-3fadb240b0a8.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/arch-house-cutout-v1.png"
+    },
+    {
+      "Id": "highland-hawk-number-street",
+      "Name": "Highland Hawk — Number + Street",
+      "Image": "/weekend/standalone/assets/be08dd7e4075a4caa0c3f8ac34495fe5c818c97a2fba34cbda075ac78b8c7e53.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Highland Hawk — Number + Street. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-7d0f6775-31b4-446f-8495-8602b7465b09.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/highland-hawk-number-street-cutout-v1.png"
+    },
+    {
+      "Id": "loyal-companion-number-street",
+      "Name": "Loyal Companion — Number + Street",
+      "Image": "/weekend/standalone/assets/2934fb5f9bb0884bb5962a6595be113eb9add04c30c80d4be983ad99c211270e.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Loyal Companion — Number + Street. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-f07774cd-c10c-47e2-837e-13b6a778584f.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/loyal-companion-number-street-cutout-v1.png"
+    },
+    {
+      "Id": "coastal-lighthouse",
+      "Name": "Lighthouse",
+      "Image": "/weekend/standalone/assets/505fbc757aa447317d178212544e8c74f8633dd175fa2b4f27a38e8dff982c33.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Lighthouse. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-44c5f7cc-1bf3-4799-b2db-b15e7c3f1776.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/coastal-lighthouse-cutout-v1.png"
+    },
+    {
+      "Id": "english-oak-number-street",
+      "Name": "English Oak — Number + Street",
+      "Image": "/weekend/standalone/assets/5fb5bde67b46572e84e3204490c4d2302e8bcc198cc66d4ca578d58d2ebadbb4.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: English Oak — Number + Street. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-0cb3dc6a-c1af-4d48-b38b-4b0fd8af5bf6.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/english-oak-number-street-cutout-v1.png"
+    },
+    {
+      "Id": "OFFSET_HORIZONTAL_V1",
+      "Name": "Offset Horizontal",
+      "Image": "/weekend/standalone/assets/cdf63af8b90c49f5461a38f71cfa8e08e5951bde8513bdf161ffe0af41bc1834.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Offset Horizontal. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-bcbd1ded-44c2-4a18-b9e7-3f652bfb37d8.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/offset_horizontal_v1-cutout-v1.png"
+    },
+    {
+      "Id": "OFFSET_SQUARE_V1",
+      "Name": "Offset Square",
+      "Image": "/weekend/standalone/assets/e1b396093a26d8cbf91e937d4f1a8ae023a5e99efd5dc939b4f2e6229cc5075c.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Offset Square. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-3789e424-dce7-4dbf-8a6b-660b6fc73966.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/offset_square_v1-cutout-v1.png"
+    },
+    {
+      "Id": "OFFSET_VERTICAL_V1",
+      "Name": "Offset Vertical",
+      "Image": "/weekend/standalone/assets/b7883dcc811d6fd2bae97cad9e733943e0b7fa5a3a96b383f95536d4a9892b84.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Offset Vertical. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-42eb5bcf-b3b3-4b1e-953d-d7d437de972f.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/offset_vertical_v1-cutout-v1.png"
+    },
+    {
+      "Id": "CONTOUR_ROUND_V1",
+      "Name": "Contour Round",
+      "Image": "/weekend/standalone/assets/118497b0583c6aad19f0cee8bd853f05f441b83bd2cb7f86e8c41b3663c2a2e1.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Contour Round. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-9f79f0e5-41f2-43e4-a2ba-2909371e1ed9.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/contour_round_v1-cutout-v1.png"
+    },
+    {
+      "Id": "CONTOUR_ARCH_V1",
+      "Name": "Contour Arch",
+      "Image": "/weekend/standalone/assets/2df48fb9a05ee4d505de0a06f9edabfafcdb51989c96222e2f2328fc50fdcd07.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Contour Arch. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-03e2ed2f-c268-4adf-a0fd-f5f928e1a437.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/contour_arch_v1-cutout-v1.png"
+    },
+    {
+      "Id": "CONTOUR_CAPSULE_V1",
+      "Name": "Contour Capsule",
+      "Image": "/weekend/standalone/assets/ff8e4f7f6f203088ee8ce72abfbe59f7b9589553ad5b097b0d32cc522a1e7ced.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Contour Capsule. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-c1b05781-58c0-4d19-98f7-068dbb7f998d.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/contour_capsule_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_VERTICAL_ADDRESS_V1",
+      "Name": "Monolith Vertical Address",
+      "Image": "/weekend/standalone/assets/da62adbf5b971148b811054dbfc7bd73fa9838f6fc42e7c542551239f07eaa01.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Vertical Address. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-7d7faa25-7cc3-4c3c-8115-9d34dbb993dd.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_vertical_address_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_NUMBER_ONLY_V1",
+      "Name": "Monolith Number Only",
+      "Image": "/weekend/standalone/assets/e36754e62a029db64caf695f421228bab316051f03c26b774662cdb58b124cc0.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Number Only. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-35eb73bb-bb61-453b-bcf7-7f17df10513e.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_number_only_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_VERTICAL_HOUSE_NAME_V1",
+      "Name": "Monolith Vertical House Name",
+      "Image": "/weekend/standalone/assets/ca517c08465aa2c92b91b77ea98c2c51b09e4c46d909e5a2d90654700bea4ad7.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Vertical House Name. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-18ca536c-4e8a-418b-97ef-e02627651cf4.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_vertical_house_name_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_SQUARE_HOUSE_NAME_V1",
+      "Name": "Monolith Square House Name",
+      "Image": "/weekend/standalone/assets/5ecac77d3d8ce4d9fdd85f612a2ab0bd55b400598105de3d9b7cdeaa958bc14b.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Square House Name. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-84b111a4-0968-4dea-abe6-92b9e6d8abed.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_square_house_name_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_ROUND_HOUSE_NAME_V1",
+      "Name": "Monolith Round House Name",
+      "Image": "/weekend/standalone/assets/260da20d7431cb5a0044acf049aaa997f0146617a92da78706e6e9e317ad7899.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Round House Name. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-9b5e8125-ad64-4162-91b3-3045f3d2766a.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_round_house_name_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_HORIZONTAL_ADDRESS_V1",
+      "Name": "Monolith Horizontal Address",
+      "Image": "/weekend/standalone/assets/79acde6de84dd65d001d3c9b1816d7a43c0e94d6c4bf911d1993b83a002bf53d.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Horizontal Address. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-b8ef97fb-32c8-450e-b135-c5f52f5f3006.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_horizontal_address_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_HORIZONTAL_HOUSE_NAME_V1",
+      "Name": "Monolith Horizontal House Name",
+      "Image": "/weekend/standalone/assets/8f8a3d4235ad943591cf4d572920ccf0dc85fe875b5d56b7613bb51bc78bc908.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Horizontal House Name. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-64818e43-dfb9-41e6-bfac-4b1fc7307d3c.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_horizontal_house_name_v1-cutout-v1.png"
+    },
+    {
+      "Id": "MONOLITH_ARCH_V1",
+      "Name": "Monolith Arch House Name / Address",
+      "Image": "/weekend/standalone/assets/944518d357fca6b5618e019a28340cfbe5f5150558e4b4c6b3b0470bfe30e2bc.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Monolith Arch House Name / Address. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-8eb6944f-b74e-4ee5-ab35-724be247915a.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/monolith_arch_v1-cutout-v1.png"
+    },
+    {
+      "Id": "DATUM_VERTICAL_ADDRESS_V1",
+      "Name": "Datum Vertical Address",
+      "Image": "/weekend/standalone/assets/f232dcf4e1200eb7eba846b43c5f046d411db4a7982f08dbcce8c4ccfef57da5.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Datum Vertical Address. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-a473f54c-e338-4be5-a949-90c84d9fa8a1.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/datum_vertical_address_v1-cutout-v1.png"
+    },
+    {
+      "Id": "DATUM_LANDSCAPE_V1",
+      "Name": "Datum Landscape",
+      "Image": "/weekend/standalone/assets/56a1d4aca2b8f7764eb22ea83b8fc88c9632c07792e63dbf1b4d1b6b1d66a1c2.webp",
+      "Finish": "Sage / Mirror Gold",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: background-extraction. Asset type: e-commerce house sign product cutout. Image 1 is the edit target: Datum Landscape. Remove ONLY the grey studio wall and the external cast shadow. Preserve exactly the sign outline, perspective, proportions, sage face colour, mirrored gold artwork and backing plate, fixings, every detail and ALL existing wording unchanged. Do not redesign, redraw, change finishes, add props, add words or invent details. Output one sign isolated on a genuinely transparent alpha background, square canvas, centred, entire sign visible with 10% clear margin. Preserve photographic material rendering. No background, no floor, no checkerboard, no watermark.",
+      "generatedPath": "C:\\Users\\up666\\.codex\\generated_images\\01a1a145-fd27-7de3-8c9b-ce9edd340f70\\exec-bb66ab2b-23ca-4835-83a5-189e36db79a2.png",
+      "savedPath": "C:/Users/up666/Desktop/isolated-phone-site-review-3d-renderer-2026-10-27/storefront-preview/assets/listing/datum_landscape_v1-cutout-v1.png"
+    }
+  ]
+}

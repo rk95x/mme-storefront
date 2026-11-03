@@ -1,0 +1,633 @@
+{
+  "schema": "mme-browser-geometry-reference-fixtures-v1",
+  "productId": "arch-house",
+  "scope": "Six exact CPU-validated fixtures for explicit noncheckout geometry reference; not catalogue offer admission",
+  "integrationRequirements": [
+    "Select only an exact fixture; never substitute its geometry for new wording",
+    "Map materialRole FACE/BACK while preserving original AppliedDetail/Base names",
+    "Keep250 APPLIED_DETAIL/preglued and180 CUT_THROUGH/mechanical recipes separate",
+    "Use explicit hardwareAuthority mapping, never pad metadata or inferred holes",
+    "Block checkout/production release and do not add to qualified offer counts"
+  ],
+  "fixtures": [
+    {
+      "id": "180-17",
+      "recipeId": "classic-arch-180-cut-through-20261015",
+      "request": {
+        "recipeId": "classic-arch-180-cut-through-20261015",
+        "sizeId": "180",
+        "construction": "CUT_THROUGH",
+        "mounting": "MECHANICAL",
+        "number": "17",
+        "address": "The Grange",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "F51172359C5C242D6C71A35E8E50694D19A3E00B01EC03C3F378EF55441E1896",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "2EDBBF59ED7E12DA4789CA45AEEC4168209928D6895423754CEE004AC9556A62",
+      "construction": "CUT_THROUGH",
+      "stockProcess": "UNGLUED_CUT_THROUGH",
+      "ownerReference": true,
+      "manufacturingMounting": "MECHANICAL",
+      "rendererMounting": "STANDOFF",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "Face",
+          "triangles": 29836,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 1.1360385468945144e-08
+        },
+        {
+          "part": "Backing",
+          "triangles": 2512,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 8.068567792905034e-09
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 177119.99999999997,
+        "height": 105119.64864000001
+      },
+      "dimensionProof": [
+        {
+          "name": "Face",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.013
+        },
+        {
+          "name": "Backing",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.01
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "MECHANICAL",
+        "rendererMountingMethodId": "STANDOFF",
+        "status": "RESOLVED",
+        "wallClearanceMm": 10,
+        "assembly": {
+          "hardwareOverallLengthMm": 19,
+          "faceThicknessMm": 3,
+          "backingThicknessMm": 3,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "fixingHeadDiameterMm": 11
+        },
+        "hardware": {
+          "type": "STANDOFF",
+          "quantity": 2,
+          "heightMm": 19,
+          "hardwareOverallLengthMm": 19,
+          "diameterMm": 11,
+          "capDiameterMm": 11,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "finishMaterialId": "MS",
+          "finish": "Silver"
+        },
+        "backingMaterialId": "WH",
+        "finishRule": {
+          "MG": "MG",
+          "otherApprovedBacking": "MS"
+        }
+      },
+      "files": {
+        "models/arch-180-17.json": {
+          "sha256": "14B8E3541E01421FB27F0CCAA0394C8FD9757F64CE5C158A4AD9530C3A4E958C",
+          "bytes": 2561
+        },
+        "models/arch-180-17.bin.gz": {
+          "sha256": "5021E06F596D70DB50D27208CCBD17E34EABCB2C3E39E789303529249CA49C9F",
+          "bytes": 394300
+        }
+      },
+      "preparedCapsuleSha256": "8906AECFC71AB3181872BE1E2EB31C6A080A5A3D5E7FC6EB9131624B51350966",
+      "ownerSourcePacketSha256": "5DB421E9FAEB1FE63B1D79CC9994CF63E8FB94F261ACF853B3441DBFCA35E6E5"
+    },
+    {
+      "id": "180-17A",
+      "recipeId": "classic-arch-180-cut-through-20261015",
+      "request": {
+        "recipeId": "classic-arch-180-cut-through-20261015",
+        "sizeId": "180",
+        "construction": "CUT_THROUGH",
+        "mounting": "MECHANICAL",
+        "number": "17A",
+        "address": "The Grange",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "91E63C9EC7BB4539B16AB09F3F770E3F547453D809B7FCF621AF159E00FDB9C1",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "02FDCC8ED6C43C2C9FB0DB24C8DB97BCA4B03C1359F67E64EB17FF5355A64A5F",
+      "construction": "CUT_THROUGH",
+      "stockProcess": "UNGLUED_CUT_THROUGH",
+      "ownerReference": false,
+      "manufacturingMounting": "MECHANICAL",
+      "rendererMounting": "STANDOFF",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "Face",
+          "triangles": 30740,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 1.140832285770775e-08
+        },
+        {
+          "part": "Backing",
+          "triangles": 2512,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 8.034496348862216e-09
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 177119.99999999997,
+        "height": 105119.64864000001
+      },
+      "dimensionProof": [
+        {
+          "name": "Face",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.013
+        },
+        {
+          "name": "Backing",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.01
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "MECHANICAL",
+        "rendererMountingMethodId": "STANDOFF",
+        "status": "RESOLVED",
+        "wallClearanceMm": 10,
+        "assembly": {
+          "hardwareOverallLengthMm": 19,
+          "faceThicknessMm": 3,
+          "backingThicknessMm": 3,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "fixingHeadDiameterMm": 11
+        },
+        "hardware": {
+          "type": "STANDOFF",
+          "quantity": 2,
+          "heightMm": 19,
+          "hardwareOverallLengthMm": 19,
+          "diameterMm": 11,
+          "capDiameterMm": 11,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "finishMaterialId": "MS",
+          "finish": "Silver"
+        },
+        "backingMaterialId": "WH",
+        "finishRule": {
+          "MG": "MG",
+          "otherApprovedBacking": "MS"
+        }
+      },
+      "files": {
+        "models/arch-180-17A.json": {
+          "sha256": "ED118438FF623A0DD57C7D6E37D68E4F47E9C25A14181FF2167018C06D0D22DB",
+          "bytes": 2561
+        },
+        "models/arch-180-17A.bin.gz": {
+          "sha256": "F8B8814F94990D521AECD1F4FC0F54832A182441C9C6527AE13473ECEA16D24F",
+          "bytes": 407370
+        }
+      },
+      "preparedCapsuleSha256": "96029D163DD805C3A4A91A8DD1DFB5A7E294DAAA01059D03EDFD11ED6A648EDD",
+      "ownerSourcePacketSha256": "5DB421E9FAEB1FE63B1D79CC9994CF63E8FB94F261ACF853B3441DBFCA35E6E5"
+    },
+    {
+      "id": "180-8B",
+      "recipeId": "classic-arch-180-cut-through-20261015",
+      "request": {
+        "recipeId": "classic-arch-180-cut-through-20261015",
+        "sizeId": "180",
+        "construction": "CUT_THROUGH",
+        "mounting": "MECHANICAL",
+        "number": "8B",
+        "address": "Cedar Close",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "40A7F4972E41CAC491FEA73DFC397368D97B74A189B20BC636EE79E1272EB093",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "A2DC3EFDFBA19ECC1F26A773614073C9D52801AB720D6DE263082E34B9C6716A",
+      "construction": "CUT_THROUGH",
+      "stockProcess": "UNGLUED_CUT_THROUGH",
+      "ownerReference": false,
+      "manufacturingMounting": "MECHANICAL",
+      "rendererMounting": "STANDOFF",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "Face",
+          "triangles": 39788,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 8.25918752321953e-09
+        },
+        {
+          "part": "Backing",
+          "triangles": 2512,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 8.034496348862216e-09
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 177119.99999999997,
+        "height": 105119.64864000001
+      },
+      "dimensionProof": [
+        {
+          "name": "Face",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.013
+        },
+        {
+          "name": "Backing",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.01
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "MECHANICAL",
+        "rendererMountingMethodId": "STANDOFF",
+        "status": "RESOLVED",
+        "wallClearanceMm": 10,
+        "assembly": {
+          "hardwareOverallLengthMm": 19,
+          "faceThicknessMm": 3,
+          "backingThicknessMm": 3,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "fixingHeadDiameterMm": 11
+        },
+        "hardware": {
+          "type": "STANDOFF",
+          "quantity": 2,
+          "heightMm": 19,
+          "hardwareOverallLengthMm": 19,
+          "diameterMm": 11,
+          "capDiameterMm": 11,
+          "fixingCapDepthMm": 3,
+          "wallClearanceMm": 10,
+          "finishMaterialId": "MS",
+          "finish": "Silver"
+        },
+        "backingMaterialId": "WH",
+        "finishRule": {
+          "MG": "MG",
+          "otherApprovedBacking": "MS"
+        }
+      },
+      "files": {
+        "models/arch-180-8B.json": {
+          "sha256": "3A68692E773324953A8B0E2C07C121126550391A75CC2E2287A83887D4D11B6C",
+          "bytes": 2560
+        },
+        "models/arch-180-8B.bin.gz": {
+          "sha256": "161E954B44A3CD63F8173D4DADCEA86B26036881718559746AB7575731870D6A",
+          "bytes": 508750
+        }
+      },
+      "preparedCapsuleSha256": "9B0A4F9F891EDD546542BBDC5BB8D61B1C44BD462F2E9B0DADE58D1D6C408C24",
+      "ownerSourcePacketSha256": "5DB421E9FAEB1FE63B1D79CC9994CF63E8FB94F261ACF853B3441DBFCA35E6E5"
+    },
+    {
+      "id": "250-28",
+      "recipeId": "classic-arch-250-applied-20261015",
+      "request": {
+        "recipeId": "classic-arch-250-applied-20261015",
+        "sizeId": "250",
+        "construction": "APPLIED_DETAIL",
+        "mounting": "ADHESIVE",
+        "number": "28",
+        "address": "Riverdale Gardens",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "D595BBA2FDBCFDB2A7BF64BD33E3AA3D4045B74846C756E2E1313D8D4FF4032A",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "A2D25A8646DE69FF478B0F86720E9ADE0F1F4C409C5274492ADAC7B248B06AFB",
+      "construction": "APPLIED_DETAIL",
+      "stockProcess": "PREGLUED_APPLIED_DETAIL",
+      "ownerReference": true,
+      "manufacturingMounting": "ADHESIVE",
+      "rendererMounting": "ADHESIVE",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "AppliedDetail",
+          "triangles": 40884,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 8.413134967231327e-08
+        },
+        {
+          "part": "Base",
+          "triangles": 1172,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 2.7570040187205184e-08
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 250000,
+        "height": 150000
+      },
+      "dimensionProof": [
+        {
+          "name": "AppliedDetail",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.007
+        },
+        {
+          "name": "Base",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.004
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "ADHESIVE",
+        "rendererMountingMethodId": "ADHESIVE",
+        "wallClearanceMm": 4,
+        "hardware": {
+          "type": "NONE",
+          "quantity": 0,
+          "visibleFixings": false
+        },
+        "status": "RESOLVED"
+      },
+      "files": {
+        "models/arch-250-28.json": {
+          "sha256": "67BA1A10C2292B60A4C970EF6BB483025676153C15070D62B4EDCA96EF3D43BB",
+          "bytes": 2079
+        },
+        "models/arch-250-28.bin.gz": {
+          "sha256": "66BEAB834E775635D4A3ADE045A2B629B29C49CCEF3433473D25765657D833AE",
+          "bytes": 451888
+        }
+      },
+      "preparedCapsuleSha256": "C90A8ECF5D83D4DCBD2B0FBC0147B5291F51C15FADECAEA152DE8FE6903745CB",
+      "ownerSourcePacketSha256": "451899C03685430A8AEE472547474F6F1DFE62F9A382DDB77C4F24071609C2BE"
+    },
+    {
+      "id": "250-17A",
+      "recipeId": "classic-arch-250-applied-20261015",
+      "request": {
+        "recipeId": "classic-arch-250-applied-20261015",
+        "sizeId": "250",
+        "construction": "APPLIED_DETAIL",
+        "mounting": "ADHESIVE",
+        "number": "17A",
+        "address": "The Grange",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "DC640CA102F69814927ED5AC61C34E84A15A44EB0782F10877B45598262BE745",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "C68874E9A97C9788B2C4F07C46F9CA29A126F7734BF739B95DE62560F8C543B1",
+      "construction": "APPLIED_DETAIL",
+      "stockProcess": "PREGLUED_APPLIED_DETAIL",
+      "ownerReference": false,
+      "manufacturingMounting": "ADHESIVE",
+      "rendererMounting": "ADHESIVE",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "AppliedDetail",
+          "triangles": 19300,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 7.366746417837582e-08
+        },
+        {
+          "part": "Base",
+          "triangles": 1172,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 2.7570040187205184e-08
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 250000,
+        "height": 150000
+      },
+      "dimensionProof": [
+        {
+          "name": "AppliedDetail",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.007
+        },
+        {
+          "name": "Base",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.004
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "ADHESIVE",
+        "rendererMountingMethodId": "ADHESIVE",
+        "wallClearanceMm": 4,
+        "hardware": {
+          "type": "NONE",
+          "quantity": 0,
+          "visibleFixings": false
+        },
+        "status": "RESOLVED"
+      },
+      "files": {
+        "models/arch-250-17A.json": {
+          "sha256": "A9138C3246DACFF1D0AB022E4653E35A2FA52A25A13C8C4CA4123076DA8F70C8",
+          "bytes": 2071
+        },
+        "models/arch-250-17A.bin.gz": {
+          "sha256": "DD48F1B8DA9B4AD90B3732503B5DCBD5A60CAFBA37E5A45D3BB4CA8A5DB9C84D",
+          "bytes": 218867
+        }
+      },
+      "preparedCapsuleSha256": "C72D10429F70000AD137D30BBE4F0E409BF02C928C8B8F6DAA54684E21F93161",
+      "ownerSourcePacketSha256": "451899C03685430A8AEE472547474F6F1DFE62F9A382DDB77C4F24071609C2BE"
+    },
+    {
+      "id": "250-8B",
+      "recipeId": "classic-arch-250-applied-20261015",
+      "request": {
+        "recipeId": "classic-arch-250-applied-20261015",
+        "sizeId": "250",
+        "construction": "APPLIED_DETAIL",
+        "mounting": "ADHESIVE",
+        "number": "8B",
+        "address": "Cedar Close",
+        "face": "SG",
+        "back": "WH"
+      },
+      "geometryHash": "92CE62D737110FFB60EAE7D879C422B54CFFEABFBE7DD158D010FFBFD77D3A9D",
+      "authorityHash": "AD4D68C82A91A21B558358D1FE67189AF737D8BC69D04153B0609B4DD38CF339",
+      "sourcePreparedMeshKey": "875E5BA28872D1796A9D835786563130C77FEAF6CD486B47F706F8ED7F7FBC9B",
+      "construction": "APPLIED_DETAIL",
+      "stockProcess": "PREGLUED_APPLIED_DETAIL",
+      "ownerReference": false,
+      "manufacturingMounting": "ADHESIVE",
+      "rendererMounting": "ADHESIVE",
+      "materialAuthority": "Unresolved product offer authority; existing fixture SG/WH is a geometry test reference, not a newly approved offer",
+      "checkoutAllowed": false,
+      "commercialOfferAdded": false,
+      "arbitraryPersonalisationAllowed": false,
+      "meshValidation": [
+        {
+          "part": "AppliedDetail",
+          "triangles": 43820,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 6.640644539226364e-08
+        },
+        {
+          "part": "Base",
+          "triangles": 1172,
+          "degenerate": 0,
+          "badNormals": 0,
+          "invalidEdges": 0,
+          "volumeRelativeError": 2.7570040187205184e-08
+        }
+      ],
+      "artboardUm": {
+        "x": 0,
+        "y": 0,
+        "width": 250000,
+        "height": 150000
+      },
+      "dimensionProof": [
+        {
+          "name": "AppliedDetail",
+          "materialRole": "FACE",
+          "physicalMaterialId": "SG",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.007
+        },
+        {
+          "name": "Base",
+          "materialRole": "BACK",
+          "physicalMaterialId": "WH",
+          "thicknessMm": 3.000000026077032,
+          "wallZMetres": 0.004
+        }
+      ],
+      "hardwareAuthority": {
+        "authorityId": "owner-standard-standoff-20261015.1",
+        "holeAuthority": "EXACT_CANONICAL_SVG_ONLY",
+        "geometryModificationAllowed": false,
+        "productionReleaseGranted": false,
+        "mountingMethodId": "ADHESIVE",
+        "rendererMountingMethodId": "ADHESIVE",
+        "wallClearanceMm": 4,
+        "hardware": {
+          "type": "NONE",
+          "quantity": 0,
+          "visibleFixings": false
+        },
+        "status": "RESOLVED"
+      },
+      "files": {
+        "models/arch-250-8B.json": {
+          "sha256": "8E34DAFD20B05BA2C2FA8D6C056B083C2C59AD013FBDED3C06F24248D88C85B3",
+          "bytes": 2073
+        },
+        "models/arch-250-8B.bin.gz": {
+          "sha256": "3226EDAB5599DEA687557D443A7D4D561B97666575F38253C0BCFACF9CC39F52",
+          "bytes": 490790
+        }
+      },
+      "preparedCapsuleSha256": "5EF6E54BD3EB782B04447444FF2763911648A5C9406351C1CF20F44DC8852FDB",
+      "ownerSourcePacketSha256": "451899C03685430A8AEE472547474F6F1DFE62F9A382DDB77C4F24071609C2BE"
+    }
+  ],
+  "deployed": false
+}
