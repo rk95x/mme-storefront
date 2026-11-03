@@ -3,8 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node storefront-preview/build.mjs",
     "dev": "node storefront-preview/server.mjs",
     "start": "node storefront-preview/server.mjs",
-    "check": "node storefront-preview/check.mjs"
+    "check": "node storefront-preview/check.mjs",
+    "check:build": "node storefront-preview/verify-build.mjs"
   }
 }

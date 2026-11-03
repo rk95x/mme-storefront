@@ -3,6 +3,13 @@
 Run `npm run dev` from the repository root, then open http://127.0.0.1:8835/weekend/.
 No additional dependencies or build step are required. Use `npm run check` for integration checks.
 
+For Vercel, `npm run build` creates `storefront-build/` with the same storefront
+transformations applied ahead of time. `routes.mjs` shares the asset mapping with
+the local server. Missing snapshot assets are restored from the pinned origin and
+SHA-256 verified during the build. `node storefront-preview/build.mjs --offline`
+requires every resource to be available locally or in the ignored asset cache.
+See the repository README and `vercel.json` for the hosting settings.
+
 This local presentation overlay serves the captured renderer assets from `renderer-review/site`
 without changing the frozen snapshot, its manifest or hosting settings. It adds browsing, wording filters,
 categories and sorting before the existing personalisation/editor flow. The chosen product is

@@ -23,7 +23,24 @@ features and [renderer reproduction instructions](renderer-review/REPRODUCING.md
 for asset restoration details and renderer checks.
 
 The server runs locally and does not connect checkout, order processing or email.
-This repository does not configure automatic deployment.
+
+## Deploy on Vercel
+
+Import this repository with the repository root as the Root Directory. The included
+`vercel.json` selects the Other framework preset, runs `npm run build` and publishes
+`storefront-build`. The domain root redirects to `/weekend/`.
+
+The build exports the same transformed app and presentation assets as the local
+server. It automatically downloads missing renderer binaries from the immutable
+snapshot origin, verifies their hashes, and includes them in the static output.
+The first build therefore takes longer than later cached builds. If the pinned
+origin is unavailable, the build fails rather than publishing incomplete assets.
+Cloudflare server files and local QA pages are excluded from the output. This
+deployment supports browsing and previews; checkout, email and private APIs are
+not connected.
+
+Run `npm run check:build` after building to verify exported assets and the
+storefront transformations before deployment.
 
 ## Retained renderer review
 

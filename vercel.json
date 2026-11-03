@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "storefront-build",
+  "trailingSlash": true,
+  "redirects": [
+    {"source": "/", "destination": "/weekend/", "permanent": false}
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {"key": "X-Content-Type-Options", "value": "nosniff"},
+        {"key": "X-Robots-Tag", "value": "noindex, nofollow"},
+        {"key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"}
+      ]
+    },
+    {
+      "source": "/(.*)\\.mjs",
+      "headers": [{"key": "Content-Type", "value": "text/javascript; charset=utf-8"}]
+    }
+  ]
+}
