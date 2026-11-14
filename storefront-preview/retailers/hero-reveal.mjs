@@ -42,6 +42,7 @@ let activeEdge = 0;
 let edgeTimer;
 let edgeUsed = false;
 let pausePoint;
+let drag;
 
 function clearEdgeTimer() {
   clearTimeout(edgeTimer);
@@ -74,6 +75,12 @@ buttons.forEach((button, index) => {
 picker.hidden = false;
 
 stage.addEventListener('pointermove', event => {
+  if (drag?.id === event.pointerId) {
+    const x = (event.clientX - drag.x) / stage.clientWidth;
+    const y = (event.clientY - drag.y) / stage.clientHeight;
+    viewer.tilt(Math.max(-1.6, Math.min(1.6, x * 3)), Math.max(-1.2, Math.min(1.2, y * 3)), true);
+    return;
+  }
   if (event.pointerType !== 'mouse') return;
   const bounds = stage.getBoundingClientRect();
   const x = (event.clientX - bounds.left) / bounds.width;
@@ -98,11 +105,25 @@ stage.addEventListener('pointermove', event => {
     showStyle(next, [x, 1 - y]);
   }, edgePause);
 });
-stage.addEventListener('pointerleave', () => {
+stage.addEventListener('pointerleave', event => {
+  if (event.pointerType !== 'mouse') return;
   clearEdgeTimer();
   activeEdge = 0;
   edgeUsed = false;
   viewer?.tilt(0, 0);
+});
+
+stage.addEventListener('pointerdown', event => {
+  if (event.pointerType !== 'touch' || !event.isPrimary || !stage.classList.contains('is-rendered')) return;
+  clearEdgeTimer();
+  drag = {id: event.pointerId, x: event.clientX, y: event.clientY};
+  stage.setPointerCapture(event.pointerId);
+});
+
+stage.addEventListener('lostpointercapture', event => {
+  if (drag?.id !== event.pointerId) return;
+  drag = undefined;
+  viewer.tilt(0, 0);
 });
 
 async function startViewer() {
@@ -293,9 +314,10 @@ async function startViewer() {
       stage.classList.add('is-rendered');
       return true;
     },
-    tilt(x, y) {
-      targetX = motion.matches ? restingX + y * .36 : restingX;
-      targetY = motion.matches ? restingY + x * .72 : restingY;
+    tilt(x, y, dragging = false) {
+      const canTilt = dragging || motion.matches;
+      targetX = canTilt ? restingX + y * .36 : restingX;
+      targetY = canTilt ? restingY + x * .72 : restingY;
       contours.style.setProperty('--stage-x', `${motion.matches ? -x * 17 : 0}px`);
       contours.style.setProperty('--stage-y', `${motion.matches ? -y * 12 : 0}px`);
       scheduleDraw();

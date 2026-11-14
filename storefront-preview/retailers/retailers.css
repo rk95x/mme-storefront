@@ -27,7 +27,7 @@
     --corner-panel: clamp(28px, 4vw, 42px);
   }
 
-  :is(.nav-contact, .button, .display-preview img, .product-image, .range-materials, .journey, .retail-branding, .partnership, .display-option img, .range-arrows button) {
+  :is(.nav-contact, .button, .display-preview img, .product-image, .journey, .retail-branding, .partnership, .display-option img, .range-arrows button) {
     corner-shape: squircle;
   }
 }
@@ -135,6 +135,7 @@ h1 { margin-top: 15px; font-size: clamp(2.8rem, 6.15vw, 6.1rem); font-weight: 90
 .sign-canvas { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; }
 .is-rendered .sign-canvas { visibility: visible; }
 .is-rendered .sign-photo { visibility: hidden; }
+.sign-stage.is-rendered { touch-action: pan-y pinch-zoom; }
 .sign-caption {
   display: flex;
   justify-content: space-between;
@@ -148,9 +149,12 @@ h1 { margin-top: 15px; font-size: clamp(2.8rem, 6.15vw, 6.1rem); font-weight: 90
 }
 .sign-description { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 9px; }
 .sign-name { color: var(--ink); font-size: .94rem; font-weight: 900; }
-.sign-hover-hint { display: none; }
+.sign-hover-hint, .sign-touch-hint { display: none; }
 @media (hover: hover) and (pointer: fine) {
   .sign-hover-hint { display: inline; }
+}
+@media (hover: none), (pointer: coarse) {
+  .sign-showcase:has(.is-rendered) .sign-touch-hint { display: inline; }
 }
 .sign-picker { grid-area: picker; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 9px; }
 .sign-picker[hidden] { display: none; }
@@ -332,20 +336,6 @@ h2 { font-size: clamp(2rem, 3.25vw, 3.35rem); font-weight: 950; letter-spacing: 
 .product p, .steps p { color: var(--muted); font-size: .95rem; }
 .product .product-category { margin-top: 11px; font-size: .74rem; font-weight: 850; }
 .product-category + h3 { margin-top: 1px; }
-.range-materials {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  gap: 12px clamp(20px, 4vw, 48px);
-  margin-top: 24px;
-  padding: clamp(20px, 3.5vw, 44px);
-  border-radius: var(--corner-panel);
-  background: #efe1d3;
-  scroll-margin-top: 24px;
-}
-.range-materials h3 { font-size: clamp(1.15rem, 1.8vw, 1.5rem); font-weight: 900; line-height: 1.2; text-wrap: balance; }
-.range-materials p { max-width: 66ch; color: var(--muted); }
-.range-materials p + p { margin-top: 8px; }
-
 .journey { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--line); border-radius: var(--corner-panel); background: #f3f2e9; }
 .journey-image { position: relative; min-height: 340px; }
 .journey-image img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 63% center; }
@@ -464,6 +454,7 @@ h2 { font-size: clamp(2rem, 3.25vw, 3.35rem); font-weight: 950; letter-spacing: 
 .faq-questions summary:hover { background: #f0f1e8; }
 .faq-questions summary:focus-visible { outline: 2px solid #a1603c; outline-offset: -2px; }
 .faq-questions p { max-width: 65ch; padding: 0 24px 16px 4px; color: var(--muted); }
+#materials { scroll-margin-top: 60px; }
 .faq-enquiry { margin-top: 22px; }
 .footer { margin-top: 42px; padding: 26px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 .footer .brand-mark { font-size: 32px; color: var(--ink); }
@@ -514,19 +505,21 @@ h2 { font-size: clamp(2rem, 3.25vw, 3.35rem); font-weight: 950; letter-spacing: 
     grid-auto-columns: 91px;
     gap: 9px;
     overflow-x: auto;
+    overflow-y: hidden;
     overscroll-behavior-x: contain;
     scroll-snap-type: x proximity;
     scrollbar-width: thin;
   }
   .range-categories button { font-size: .82rem; scroll-snap-align: start; }
   .range-circle { width: 72px; }
-  .range-grid.is-browsable { grid-auto-columns: 84%; gap: 12px; }
-  .product-image { aspect-ratio: 1.5; }
+  .range-grid.is-browsable { grid-auto-columns: 100%; gap: 12px; }
+  .product-image { position: relative; aspect-ratio: 1.35; }
+  .product-image img { position: absolute; inset: 0; width: 86%; height: 86%; margin: auto; }
   .journey { grid-template-columns: 1fr; }
   .journey-image { min-height: 250px; }
   .retail-branding { grid-template-columns: 1fr; }
   .display-options { grid-template-columns: 1fr; gap: 24px; }
-  .range-materials, .retail-faq { grid-template-columns: 1fr; }
+  .retail-faq { grid-template-columns: 1fr; }
   .footer { margin-top: 26px; }
 }
 
