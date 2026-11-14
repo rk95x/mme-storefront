@@ -4,6 +4,17 @@ import {darkListingImages} from './contrast-assets.mjs';
 
 // Shared by the local server and static export so they serve the same storefront.
 export const overlays = new Map([
+  ['retailers/index.html', 'retailers/index.html'],
+  ['retailers/retailers.css', 'retailers/retailers.css'],
+  ['retailers/demo-link.mjs', 'retailers/demo-link.mjs'],
+  ['retailers/hero-reveal.mjs', 'retailers/hero-reveal.mjs'],
+  ['retailers/range-handoff.mjs', 'retailers/range-handoff.mjs'],
+  ['retailers/range-browser.mjs', 'retailers/range-browser.mjs'],
+  ['retailers/journey-reveal.mjs', 'retailers/journey-reveal.mjs'],
+  ['retailers/marketplace-count.mjs', 'retailers/marketplace-count.mjs'],
+  ['retailers/range-products.json', 'retailers/range-products.json'],
+  ['retailers/compact-counter-display.png', 'retailers/compact-counter-display.png'],
+  ['retailers/premium-display.png', 'retailers/premium-display.png'],
   ['weekend/shopfront.mjs', 'shopfront.mjs'],
   ['weekend/shopfront.css', 'shopfront.css'],
   ['weekend/index.html', 'index.html'],
