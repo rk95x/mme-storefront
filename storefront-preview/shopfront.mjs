@@ -1,6 +1,8 @@
+import {readBrowseState,saveBrowseState,rememberFinish} from './browse-state.mjs';
 import {retailHomeMarkup,bindRetailHome} from './retail-home.mjs';
 import {listingCutout,listingFinish} from './contrast-assets.mjs';
-const selectedCardFinishes=new Map();
+import {productPath} from './product-copy.mjs';
+const selectedCardFinishes=new Map(Object.entries(readBrowseState().finishes||{}));
 const pendingCardImages=new WeakMap();
 const cardFinishChoices=[['sage-gold','Sage & Gold'],['anthracite-silver','Anthracite & Silver']];
 const selectedCardFinish=product=>selectedCardFinishes.get(product.id)||listingFinish(product.id);
@@ -53,8 +55,8 @@ export function productCard(product,index){
  const price=product.publication?.purchasable===false?'Design preview':'£39.99';
  const finish=selectedCardFinish(product);
  return `<article class="shop-product" data-design="${escape(product.id)}">
-  <button class="shop-product-image" type="button" data-choose="${escape(product.id)}" aria-label="Make ${escape(displayName(product))} yours"><span class="shop-product-preview">${imageMarkup(product,{eager:index<4,finish})}</span>${index===0?'<span class="shop-image-label">A LITTLE CHARACTER</span>':''}</button>
-  <div class="shop-product-info"><p class="shop-product-type">${typeLabel(product)}</p><div class="shop-product-title"><h3><button type="button" data-choose="${escape(product.id)}">${escape(displayName(product))}</button></h3><span class="shop-product-price">${price}</span></div>
+  <a class="shop-product-image" href="${productPath(product)}?finish=${finish}" data-product-link aria-label="View ${escape(displayName(product))} product details"><span class="shop-product-preview">${imageMarkup(product,{eager:index<4,finish})}</span>${index===0?'<span class="shop-image-label">A LITTLE CHARACTER</span>':''}</a>
+  <div class="shop-product-info"><p class="shop-product-type">${typeLabel(product)}</p><div class="shop-product-title"><h3><a href="${productPath(product)}?finish=${finish}" data-product-link>${escape(displayName(product))}</a></h3><span class="shop-product-price">${price}</span></div>
    <div class="shop-product-bottom"><div class="shop-card-finishes" role="group" aria-label="Choose a finish for ${escape(displayName(product))}"><div class="shop-card-swatch-row">${cardFinishChoices.filter(([id])=>product.examples?.[id]).map(([id,label])=>`<button type="button" class="shop-card-swatch" data-card-finish="${id}" aria-pressed="${id===finish}" aria-label="${label} for ${escape(displayName(product))}" title="${escape(product.examples[id].finishLabel||label)}"><span class="shop-card-swatch-colour ${id==='sage-gold'?'is-sage':'is-anthracite'}" aria-hidden="true"></span></button>`).join('')}</div><span class="shop-card-finish-label" data-card-finish-label aria-live="polite">${cardFinishLabel(finish)}</span></div>
     <button class="shop-card-cta" type="button" data-choose="${escape(product.id)}" aria-label="Personalise ${escape(displayName(product))}">Make it yours ${arrow}</button>
    </div>
@@ -62,13 +64,14 @@ export function productCard(product,index){
  </article>`;
 }
 function syncCardFinish(card,finish){
+ card.querySelectorAll('[data-product-link]').forEach(link=>{const url=new URL(link.href);url.searchParams.set('finish',finish);link.href=url.pathname+url.search;});
  card.querySelectorAll('[data-card-finish]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.cardFinish===finish)));
  card.querySelector('[data-card-finish-label]').textContent=cardFinishLabel(finish);
 }
 async function switchCardFinish(card,product,finish,layout){
  if(!product.examples?.[finish]||selectedCardFinish(product)===finish)return;
  const previous=selectedCardFinish(product),request={};
- selectedCardFinishes.set(product.id,finish);pendingCardImages.set(card,request);syncCardFinish(card,finish);
+ selectedCardFinishes.set(product.id,finish);rememberFinish(product.id,finish);pendingCardImages.set(card,request);syncCardFinish(card,finish);
  const stage=card.querySelector('.shop-product-image');stage.setAttribute('aria-busy','true');
  try{
   const holder=document.createElement('div');
@@ -79,28 +82,25 @@ async function switchCardFinish(card,product,finish,layout){
   card.querySelector('.shop-product-preview').replaceChildren(media);
  }catch{
   if(!card.isConnected||pendingCardImages.get(card)!==request)return;
-  selectedCardFinishes.set(product.id,previous);syncCardFinish(card,previous);
+  selectedCardFinishes.set(product.id,previous);rememberFinish(product.id,previous);syncCardFinish(card,previous);
   card.querySelector('[data-card-finish-label]').textContent='Please try that colour again.';
  }finally{
   if(pendingCardImages.get(card)===request){stage.removeAttribute('aria-busy');pendingCardImages.delete(card);}
  }
 }
-function benefitsMarkup(){
- const benefits=[
-  {title:'Choose your favourite',copy:'Characterful or beautifully simple.',icon:'<path d="m5 15 11-9 11 9M8 13v14h16V13M13 27v-8h6v8"/>'},
-  {title:'Make it yours',copy:'Your wording, colours and finish.',icon:'<path d="m9 23 1-6L23 4l5 5-13 13-6 1ZM19 8l5 5M5 28h22"/>'},
-  {title:'Preview your sign',copy:'See your details before you decide.',icon:'<path d="M3 16s5-9 13-9 13 9 13 9-5 9-13 9S3 16 3 16Z"/><circle cx="16" cy="16" r="4"/>'}
- ];
- return `<section class="shop-promises" aria-label="Three simple steps to your sign">${benefits.map(item=>`<div><span class="shop-promise-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">${item.icon}</svg></span><span class="shop-promise-copy"><strong>${item.title}</strong><small>${item.copy}</small></span></div>`).join('')}</section>`;
+function howItWorksMarkup(){
+ return `<section class="shop-how" id="how-it-works" aria-labelledby="how-title"><div class="shop-how-intro"><p class="shop-kicker">SOMETHING PERSONAL. SOMETHING SIMPLE.</p><h2 id="how-title">From our collection<br> to <em>your front door.</em></h2></div><div><span class="shop-step-number">01</span><h3>Find your favourite</h3><p>Browse the collection and choose a design that feels like home.</p></div><div><span class="shop-step-number">02</span><h3>Make it yours</h3><p>Add your name or number, then choose the colours and size you love.</p></div><div><span class="shop-step-number">03</span><h3>See your sign</h3><p>Preview your own wording and give those finishing touches a little thought.</p></div></section>`;
 }
 export function storefrontMarkup(products){
- return `<main class="shopfront">${retailHomeMarkup(products)}${benefitsMarkup()}<section class="shop-collection" id="shop-designs" aria-labelledby="collection-title"><div class="shop-collection-heading"><div><p class="shop-kicker">THE HOUSE SIGN COLLECTION</p><h2 id="collection-title">Find your <em>kind of sign.</em></h2></div><p>Choose a design you love. Your wording, colours and finishing touches come next.</p></div><div class="shop-category-tabs" role="group" aria-label="Browse by style">${categories.map(([id,name])=>`<button type="button" data-category="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div><div class="shop-tools"><div class="shop-tools-right"><span id="shop-count" role="status" aria-live="polite">${products.length} designs</span><label class="shop-sort"><span>Sort by</span><select id="shop-sort" aria-label="Sort designs"><option value="featured">Featured</option><option value="az">Name: A–Z</option><option value="za">Name: Z–A</option></select></label></div></div><div class="shop-grid" id="shop-grid">${products.map(productCard).join('')}</div><div class="shop-empty" id="shop-empty" hidden><h3>No designs found just yet.</h3><p>Try another style or explore the full collection.</p><button type="button" class="shop-button" id="reset-shop">Show all designs ${arrow}</button></div><p class="shop-example-note">A little inspiration to start with. The wording shown is an example — you’ll add your own next.</p></section><section class="shop-how" id="how-it-works" aria-labelledby="how-title"><div class="shop-how-intro"><p class="shop-kicker">SOMETHING PERSONAL. SOMETHING SIMPLE.</p><h2 id="how-title">From our collection<br> to <em>your front door.</em></h2></div><div><span class="shop-step-number">01</span><h3>Find your favourite</h3><p>Browse the collection and choose a design that feels like home.</p></div><div><span class="shop-step-number">02</span><h3>Make it yours</h3><p>Add your name or number, then choose the colours and size you love.</p></div><div><span class="shop-step-number">03</span><h3>See your sign</h3><p>Preview your own wording and give those finishing touches a little thought.</p></div></section><section class="shop-faq" aria-labelledby="faq-title"><div><p class="shop-kicker">A FEW HELPFUL DETAILS</p><h2 id="faq-title">Before you<br> <em>make it yours.</em></h2></div><div><details><summary>Can I add a house name instead of a number?<span>+</span></summary><p>Yes. Explore House names to find designs made for a name. Each design shows the wording options it supports when you select Make it yours.</p></details><details><summary>Can I change the colours and size?<span>+</span></summary><p>Choose a starting finish when you add your details. You can explore the available colours, sizes and fixings in your selected design’s preview.</p></details><details><summary>Will I see my own wording before I decide?<span>+</span></summary><p>Yes. Choose your design, add your wording and open your personalised preview. Some designs are available to explore as examples while their personalised previews are being prepared.</p></details></div></section></main>`;
+ return `<main class="shopfront">${retailHomeMarkup(products)}${howItWorksMarkup()}<section class="shop-collection" id="shop-designs" aria-labelledby="collection-title"><div class="shop-collection-heading"><div><p class="shop-kicker">THE HOUSE SIGN COLLECTION</p><h2 id="collection-title">Find your <em>kind of sign.</em></h2><p class="shop-collection-intro">Choose a design you love. Your wording, colours and finishing touches come next.</p></div><div class="shop-collection-controls"><div class="shop-tools"><div class="shop-tools-right"><span id="shop-count" role="status" aria-live="polite">${products.length} designs</span><label class="shop-sort"><span>Sort by</span><select id="shop-sort" aria-label="Sort designs"><option value="featured">Featured</option><option value="az">Name: A–Z</option><option value="za">Name: Z–A</option></select></label></div></div><div class="shop-category-tabs" role="group" aria-label="Browse by style">${categories.map(([id,name])=>`<button type="button" data-category="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div></div></div><div class="shop-grid" id="shop-grid">${products.map(productCard).join('')}</div><div class="shop-empty" id="shop-empty" hidden><h3>No designs found just yet.</h3><p>Try another style or explore the full collection.</p><button type="button" class="shop-button" id="reset-shop">Show all designs ${arrow}</button></div><p class="shop-example-note">A little inspiration to start with. The wording shown is an example — you’ll add your own next.</p></section><section class="shop-faq" aria-labelledby="faq-title"><div><p class="shop-kicker">A FEW HELPFUL DETAILS</p><h2 id="faq-title">Before you<br> <em>make it yours.</em></h2></div><div><details><summary>Can I add a house name instead of a number?<span>+</span></summary><p>Yes. Explore House names to find designs made for a name. Each design shows the wording options it supports when you select Make it yours.</p></details><details><summary>Can I change the colours and size?<span>+</span></summary><p>Choose a starting finish when you add your details. You can explore the available colours, sizes and fixings in your selected design’s preview.</p></details><details><summary>Will I see my own wording before I decide?<span>+</span></summary><p>Yes. Choose your design, add your wording and open your personalised preview. Some designs are available to explore as examples while their personalised previews are being prepared.</p></details></div></section></main>`;
 }
 export function bindStorefront(root,products,onChoose){
- let category='all',sort='featured',wording='all';
- root.querySelector('.shop-tools').insertAdjacentHTML('beforebegin',wordingFilterMarkup());
+ const saved=readBrowseState();
+ let category=categories.some(([id])=>id===saved.category)?saved.category:'all',sort=['featured','az','za'].includes(saved.sort)?saved.sort:'featured',wording=wordingFilters.some(([id])=>id===saved.wording)?saved.wording:'all';
+ root.querySelector('.shop-category-tabs').insertAdjacentHTML('afterend',wordingFilterMarkup());
  const selectProduct=id=>{const product=products.find(p=>p.id===id);if(product)onChoose(product,selectedCardFinish(product));};
  function update(){
+  saveBrowseState({category,sort,wording});
   let matching=products.filter(p=>categoryMatches(p,category));
   if(sort!=='featured')matching=[...matching].sort((a,b)=>displayName(a).localeCompare(displayName(b))*(sort==='za'?-1:1));
   root.querySelector('#shop-grid').innerHTML=matching.map((product,index)=>productCard(wording==='all'?product:{...product,previewLayout:wording},index)).join('');
@@ -114,13 +114,16 @@ export function bindStorefront(root,products,onChoose){
  root.querySelector('.shopfront').addEventListener('click',event=>{
   const swatch=event.target.closest('[data-card-finish]');
   if(swatch){const card=swatch.closest('[data-design]'),product=products.find(p=>p.id===card?.dataset.design);if(product)switchCardFinish(card,product,swatch.dataset.cardFinish,wording);return;}
-  const choose=event.target.closest('[data-choose],[data-hero-choose]');if(choose){selectProduct(choose.dataset.choose||choose.dataset.heroChoose);return;}
+  const choose=event.target.closest('[data-choose],[data-hero-choose]');if(choose){if(choose.tagName==='A'&&(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey))return;event.preventDefault();selectProduct(choose.dataset.choose||choose.dataset.heroChoose);return;}
   const wordingButton=event.target.closest('[data-wording]');if(wordingButton){wording=wordingButton.dataset.wording;update();return;}
   const tab=event.target.closest('[data-category]');if(tab){category=tab.dataset.category;update();}
  });
  root.querySelector('#shop-sort').addEventListener('change',event=>{sort=event.target.value;update();});
  root.querySelector('#reset-shop').onclick=()=>{category='all';sort='featured';wording='all';root.querySelector('#shop-sort').value='featured';update();};
- return disposeHome;
+ root.querySelector('#shop-sort').value=sort;update();
+ const restoreFinishes=event=>{if(!event.persisted)return;selectedCardFinishes.clear();for(const [id,finish]of Object.entries(readBrowseState().finishes||{}))selectedCardFinishes.set(id,finish);update();};
+ window.addEventListener('pageshow',restoreFinishes);
+ return ()=>{disposeHome();window.removeEventListener('pageshow',restoreFinishes);};
 }
 const wordingChoices=[['NUMBER_AND_ADDRESS','Number & street name','57 · CEDAR LANE'],['NUMBER_ONLY','House number','57'],['HOUSE_NAME_ONLY','House name','THE WILLOWS']];
 function chosenDesign(product,draft){

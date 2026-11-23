@@ -1,11 +1,29 @@
 import path from 'node:path';
+import fs from 'node:fs';
 import {listingImages} from './listing-assets.mjs';
 import {darkListingImages} from './contrast-assets.mjs';
+export {productDocuments} from './product-documents.mjs';
+
+export const productRenderer = JSON.parse(fs.readFileSync(new URL('./product-renderer/manifest.json',import.meta.url),'utf8'));
+export const rendererRoutes = new Map(Object.entries(productRenderer.routes).map(([url,row])=>[url.slice(1),row]));
 
 // Shared by the local server and static export so they serve the same storefront.
 export const overlays = new Map([
   ['weekend/shopfront.mjs', 'shopfront.mjs'],
   ['weekend/shopfront.css', 'shopfront.css'],
+  ['weekend/product-page.mjs', 'product-page.mjs'],
+  ['weekend/product-page.css', 'product-page.css'],
+  ['weekend/product-gallery.mjs', 'product-gallery.mjs'],
+  ['weekend/product-copy.mjs', 'product-copy.mjs'],
+  ['weekend/product-content.css', 'product-content.css'],
+  ['weekend/product-guides.mjs', 'product-guides.mjs'],
+  ['weekend/product-guides.css', 'product-guides.css'],
+  ['weekend/customer-info.mjs', 'customer-info.mjs'],
+  ['weekend/product-overview.mjs', 'product-overview.mjs'],
+  ['weekend/store-header.mjs', 'store-header.mjs'],
+  ['weekend/store-header.css', 'store-header.css'],
+  ['weekend/preview-basket.mjs', 'preview-basket.mjs'],
+  ['weekend/browse-state.mjs', 'browse-state.mjs'],
   ['weekend/index.html', 'index.html'],
   ['weekend/bootstrap.js', 'bootstrap.mjs'],
   ['__responsive-check.html', 'responsive-check.html'],

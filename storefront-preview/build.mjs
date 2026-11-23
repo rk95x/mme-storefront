@@ -1,8 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {storefrontApp, storefrontAdapter} from './integration.mjs';
-import {overlays, serverOnlyFiles} from './routes.mjs';
+import {storefrontApp, storefrontAdapter, storefrontBrowserStills,storefrontPhotoController,storefrontRenderer} from './integration.mjs';
+import {overlays, serverOnlyFiles,rendererRoutes,productDocuments} from './routes.mjs';
 import {manifest, root as snapshot, safePath, check} from '../renderer-review/tools/manifest.mjs';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -11,6 +11,7 @@ const output = path.resolve(root, 'storefront-build');
 const site = path.join(snapshot, 'site');
 const cache = path.join(snapshot, '.asset-cache');
 const offline = process.argv.includes('--offline');
+const snapshotRows = new Map(manifest.files.map(row => [row.path, row]));
 
 // Delete only this script's generated directory, never the retained dist or snapshot.
 if (path.dirname(output) !== root || path.basename(output) !== 'storefront-build') {
@@ -72,6 +73,8 @@ async function exportGroup(rows) {
     let contents = data;
     if (row.path === 'weekend/app.js') contents = storefrontApp(data.toString('utf8'));
     if (row.path === 'weekend/adapter.js') contents = storefrontAdapter(data.toString('utf8'));
+    if (row.path === 'weekend/browser-stills.js') contents = storefrontBrowserStills(data.toString('utf8'));
+    if (row.path === 'weekend/customer-photo-controller.mjs') contents = storefrontPhotoController(data.toString('utf8'));
     const target = safePath(output, row.path);
     await fs.mkdir(path.dirname(target), {recursive: true});
     await fs.writeFile(target, contents);
@@ -93,5 +96,21 @@ for (const [relative, source] of overlays) {
   await fs.copyFile(safePath(directory, source), target);
   written++;
 }
+for (const [relative, row] of rendererRoutes) {
+  const target=safePath(output,relative);
+  await fs.mkdir(path.dirname(target),{recursive:true});
+  let data;
+  if (row.file) data=await fs.readFile(safePath(directory,row.file));
+  else {
+    const sourceRow=snapshotRows.get(row.snapshot);
+    if (!sourceRow) throw new Error('Renderer resource is missing from the snapshot manifest: '+row.snapshot);
+    // On a fresh checkout these binaries live in the verified download cache,
+    // not necessarily in the source tree. Reuse the normal asset restoration.
+    data=await loadGroup([sourceRow]);
+  }
+  await fs.writeFile(target,storefrontRenderer(relative,data));
+  written++;
+}
 await fs.writeFile(path.join(output, 'index.html'), '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/weekend/"><title>MME Direct</title></head><body><a href="/weekend/">Open the MME house-sign shop</a></body></html>\n');
+for(const [relative,html]of productDocuments){const target=safePath(output,relative);await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,html);written++;}
 console.log(`Built ${written + 1} static files in storefront-build (${downloaded} pinned assets downloaded).`);

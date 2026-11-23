@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><base href="/product-renderer/approved-gold-review-v1/warm-gold-v1/engine/site/viewer/"><script>addEventListener("error",e=>{if(e.message&&!window.mmeMetrics?.interactiveMs)window.__mmeStillStartupError=e.message})</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#eeeae2"><link rel="icon" href="data:,"><title>Approved photographic rendering frame</title><script>if(new URLSearchParams(location.search).get("blind")==="1"){document.documentElement.classList.add("blind-view");document.title="Interactive sign"}</script><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script><link rel="stylesheet" href="catalogue.css"><link rel="stylesheet" href="test.css"><link rel="stylesheet" href="live.css"><link rel="stylesheet" href="/product-renderer/approved-gold-review-v1/hero-wall-startup-fix-v1/live.css"></head><body>
+<header><a class="brand" href="./">MME <span>DIRECT</span></a><span class="tag">FULL CATALOGUE · TEST ONLY</span><a href="/shop">Photographic catalogue ↗</a></header>
+<main id="experience"><section id="stage" aria-label="Interactive Botanical Bee 3D viewer" tabindex="0"><canvas id="canvas" aria-label="Drag to orbit the sign; pinch or use zoom buttons"></canvas><div class="stage-heading"><span class="eyebrow">BOTANICAL BEE</span><h1>57 Cedar Lane</h1><p>Made in acrylic. Explored in your browser.</p></div><span id="status" role="status">Loading canonical geometry…</span><div id="error" hidden></div><div class="stage-bottom"><span id="hint">Drag to explore · Pinch to zoom</span><div class="view-controls"><button id="motion-short" aria-pressed="false">Motion OFF</button><button id="near" aria-label="Zoom in">＋</button><button id="far" aria-label="Zoom out">−</button><button id="reset">Reset view</button><button id="immersive">Immersive ↗</button></div></div></section>
+<aside><span class="eyebrow">YOUR SIGN IN 3D</span><h2>Choose your sign.</h2><p class="intro">Explore the cut lettering, polished edges and reflected daylight. Every movement is rendered on your device.</p>
+<div id="catalogue-controls">
+<p id="coverage" role="status"></p>
+<label for="product">Design</label><select id="product"></select>
+<p id="availability" role="status"></p>
+<label for="size">Size</label><select id="size"></select>
+<form id="personalise"><div class="number-fields"><label>House number<input id="number" maxlength="12" inputmode="numeric" autocomplete="off"></label><label>Suffix<input id="suffix" maxlength="1" pattern="[A-Za-z]?" autocomplete="off"></label></div>
+<label for="address" id="address-label">Address or house name</label><input id="address" maxlength="80" autocomplete="off"><button id="apply" type="submit">Preview my sign</button></form>
+<div class="select-row"><label for="mounting">Mounting</label><select id="mounting"></select></div>
+<label for="face-select">Face · <span id="face-name"></span></label><select id="face-select"></select>
+<label for="back-select">Backing · <span id="back-name"></span></label><select id="back-select"></select>
+<details id="photographic-fallback"><summary>Photographic example / fallback</summary><p>Existing catalogue photograph; wording and colours may differ from your selection.</p><img id="fallback-photo" alt="Existing catalogue photographic example" loading="lazy"><a href="/shop">Browse existing photographic catalogue</a></details>
+</div>
+
+<div class="motion-box"><button id="motion" aria-pressed="false">Phone Motion: OFF</button><button id="recenter">Recenter</button><p id="motion-hint">Use touch or a mouse to explore.</p></div>
+<div class="select-row"><label for="quality">Rendering quality</label><select id="quality"><option value="high">High</option><option value="low">Battery saver</option></select></div>
+<fieldset class="angles"><legend>Inspection views</legend><button data-view="front">Front</button><button data-view="oblique">Oblique</button><button data-view="close">Layers & cutouts</button></fieldset>
+<p class="construction">298 × 212.857 mm · 3 mm face + 3 mm backing<br>Adhesive construction · Holeless face · Pads supplied loose</p>
+<details><summary>Measure this device</summary><p>Keep this tab visible during the test. Results stay on your device. Physical battery and thermal checks are manual.</p><button id="benchmark">Run 60-second test</button><button id="download">Download results</button><pre id="metrics">Waiting for first 3D frame.</pre></details>
+<p class="review-note">TEST only. No orders, payment capture or manufacturing release. Unsafe or unsupported personalisation is held.</p></aside></main>
+<footer>MME DIRECT <span>Local interactive 3D · TEST catalogue</span><span>Three.js / WebGL</span></footer>
+<script type="module" src="/product-renderer/approved-gold-review-v1/hero-wall-startup-fix-v1/driver.js"></script></body></html>

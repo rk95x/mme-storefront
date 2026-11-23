@@ -1,0 +1,39 @@
+.store-announcement{min-height:32px;display:flex;align-items:center;justify-content:center;gap:22px;font:600 11px/1.5 'Nunito Sans',sans-serif;padding:7px 20px;text-align:center;background:#692f43;color:#fff;}
+.store-announcement span{padding-left:22px;border-left:1px solid #a77586;font-size:10px;}
+.store-header.site-header{box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:24px;min-height:90px;height:auto;width:100%;max-width:none;padding:18px clamp(20px,4vw,64px);margin:0;border:0;border-bottom:1px solid #e3dfe0;background:#faf9f6;color:#29272b;font:700 14px/1.4 'Nunito Sans',sans-serif;position:relative;z-index:5;}
+.store-header .brand{display:flex;grid-column:1;grid-row:1;min-width:0;align-items:center;gap:15px;flex-shrink:0;color:#29272b;text-decoration:none;}
+.store-header .brand-mark{font:900 46px/.9 'Nunito Sans',sans-serif;letter-spacing:-4px;color:#29272b;}
+.store-header .brand-mark>span:not(.brand-dot){color:inherit;}.store-header .brand-dot{color:#692f43;}
+.store-header .brand-caption{display:block;flex-shrink:0;padding-left:15px;border-left:1px solid #d9d2d5;font-size:12px;letter-spacing:2px;line-height:1.8;color:#29272b;}
+.store-header .brand-caption small{font-size:7px;letter-spacing:1px;white-space:nowrap;}
+/* Reset legacy flex sizing, link hiding and margins on every shopping surface. */
+.store-header.site-header nav{display:flex;grid-column:2;grid-row:1;align-items:center;justify-content:center;gap:clamp(16px,2vw,32px);position:static;inset:auto;order:0;flex:initial;width:auto;min-width:0;max-width:100%;margin:0;padding:0;border:0;min-height:0;overflow:visible;white-space:normal;}
+.store-header.site-header nav a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:0;color:#69646b;text-decoration:none;font:650 13px/1.5 'Nunito Sans',sans-serif;letter-spacing:0;white-space:nowrap;transition:color .18s;}
+.store-header nav a:hover{color:#692f43;}
+.store-header .shop-basket{display:flex;grid-column:3;grid-row:1;justify-self:end;margin:0;align-items:center;gap:8px;flex-shrink:0;min-height:44px;padding:5px 0;border:0;border-radius:0;background:none;color:#29272b;font:700 13px/1.4 'Nunito Sans',sans-serif;cursor:pointer;}
+.store-header .shop-basket svg{width:23px;height:25px;}.store-header .pdp-basket-count{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;margin:0;border-radius:50%;background:#692f43;color:#fff;font-size:10px;}
+.store-header a:focus-visible,.store-header button:focus-visible{outline:2px solid #692f43;outline-offset:5px;}
+.product-page .pdp-return{max-width:1500px;margin:0 auto;padding:18px 4vw 0;}.product-page .pdp-return .dialog-close.pdp-back{min-height:34px;font-family:inherit;font-size:22px;}.product-page .pdp-return+.pdp-content{padding-top:24px;}
+@media(max-width:900px){
+ .store-header.site-header{grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;min-height:0;padding:16px 28px 0;}
+ .store-header .brand-mark{font-size:42px;}.store-header .brand-caption{font-size:11px;}
+ .store-header .shop-basket{grid-column:2;}
+ .store-header.site-header nav{grid-column:1/-1;grid-row:2;justify-content:center;gap:clamp(18px,4vw,36px);width:100%;padding:0 0 8px;}
+ .store-header.site-header nav a{font-size:12px;}
+}
+@media(max-width:600px){
+ .store-announcement{min-height:30px;font-size:10px;gap:0;}.store-announcement span{display:none;}
+ .store-header.site-header{gap:8px 16px;padding:14px 20px 0;}
+ .store-header .brand{gap:12px;}.store-header .brand-mark{font-size:38px;}
+ .store-header .brand-caption{font-size:10px;padding-left:12px;}.store-header .brand-caption small{font-size:6px;}
+ .store-header.site-header nav{justify-content:space-between;gap:10px;padding-bottom:4px;}
+ .store-header.site-header nav a{font-size:11px;}
+ .store-header .shop-basket{font-size:12px;}.store-header .shop-basket svg{width:20px;}
+ .product-page .pdp-return{padding:12px 20px 0;}.product-page .pdp-return+.pdp-content{padding-top:18px;}
+}
+@media(max-width:380px){
+ .store-header .brand-caption{display:none;}
+ .store-header.site-header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:0;padding-bottom:6px;}
+ .store-header.site-header nav a{font-size:12px;justify-content:flex-start;}
+}
+@media(prefers-reduced-motion:reduce){.store-header nav a{transition:none;}}

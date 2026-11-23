@@ -1,0 +1,27 @@
+# Product page
+
+The existing design, wording and personalisation screens lead into a full-page product view. The renderer starts automatically when the matching personalised photograph has been verified. Canonical photo readiness and the lifestyle view use the existing personalised photo controller. Unsupported 3D combinations retain their photograph.
+
+The gallery presents 3D, Front, Detail and At home in one thumbnail rail. Front and Detail are captured from the identity-checked live viewer canvas using its bounded camera API, then its original pose is restored. Capture URLs are scoped to the current configuration revision and revoked on changes or close. The lifestyle photograph retains the existing matching-photo controller. A colour change invalidates the studio photos before they can be reused.
+
+Product images and names now open the permanent product overview; Make it yours still enters personalisation directly. The selected starter finish is preserved across both routes. The size guide compares each published size against a labelled 900 × 2100 mm reference doorway. It uses the listed overall dimensions and clearly labels the drawing as illustrative. Mounting diagrams describe only the options listed for the design; no exact hardware count, spacing or unverified material thickness is asserted.
+
+The collection, static product documents and personalised buying view use `store-header.mjs` and `store-header.css`. Their shared session basket lives in `preview-basket.mjs`. Basket images are small JPEG thumbnails of the accepted rendered asset, so temporary document-scoped blob URLs do not break when browsing between pages. This does not change the geometry/wording acceptance guard or connect a checkout.
+
+Before personalisation, `overview-gallery.mjs` provides front and clearly labelled enlarged detail crops for each starting finish. At-home images are included only for the matching Botanical Bee/Sage, Tree of Life/Anthracite and Simply Numbered/Sage combinations. All are labelled as examples. Other designs retain their own accurate images rather than unrelated lifestyle photographs. The gallery supports thumbnails, arrow keys, touch swipes, an enlarged-image dialog and image-loading feedback. A mobile personalisation action appears after the main action scrolls away. `browse-state.mjs` retains category, sort, wording filter and starter finishes for the session; explicit browse links bypass a previously saved personalisation step.
+
+The user confirmed dispatch within 48 hours on 22 November 2026. `customer-info.mjs` shares that wording across product overviews, buying pages and order review, and separates delivery time from dispatch. Delivery fees remain unconfirmed. The user supplied info@mmesales.co.uk as the direct customer support address. Customer review links and the direct email contact route are provided without copying review photos, inventing quotes or turning shop-wide feedback into product ratings.
+
+Order review includes a required wording/options checkbox before its local Confirm my design action. Confirmation is reset when basket contents or quantity change. This is a review interaction only; it does not enable payments or create an order.
+
+`storefrontRenderer()` applies a small presentation overlay to the served live adapter: the backdrop matches `#faf9f6`, the old grey gradient is removed, and the contact shadow is lighter. Geometry, material calibration, reflections, renderer identity and validation are retained. The original imported source stays byte-for-byte intact. The parent gallery styles the same-origin iframe, hides the duplicated colour drawer and toolbar, and exposes compact reset, expanded-view and optional phone-motion controls.
+
+The public viewer source is pinned to `MME-sales-Uk/isolated-phone-site`, branch `integration/retailer-launch-final-20261109`, commit `570dc23c94b5984a187b2685b8e3170be40d4ef8`. Its locked viewer matches the version served by `retail.mmesales.uk` at the time of import. The repository's default branch contains a fixed demonstration rather than this customer integration.
+
+`product-renderer/manifest.json` maps namespaced URLs to imported content or byte-identical assets from the existing snapshot. Run `node storefront-preview/import-product-renderer.mjs <checked-out-frontend-directory>` to reproduce the import. JS/HTML/CSS root URLs are relocated; JSON, geometry validation and binary integrity checks retain their original bytes and behavior. Git for Windows CRLF conversion is normalized to the deployed LF form. The original renderer snapshot is unchanged.
+
+The current catalogue, eligibility and personalised photograph pipeline are retained. Newer catalogue and manufacturing changes from Jon's branch are not silently merged into the storefront.
+
+The basket is a **local session preview** using the existing £39.99 temporary test price. Buy now opens an order review; neither action invokes a payment or production order endpoint. Final prices, production lead time, shipping charges, checkout, tax and policy links still require the actual commerce integration. Designs marked preview-only remain excluded from the basket. The public preview does not import retailer attribution, outreach data or backend workers.
+
+Validation: `npm run check`, `node storefront-preview/check-product-renderer.mjs`, `npm run build -- --offline`, `npm run check:build`, plus browser checks of the complete personalisation, 3D/photo/wall switching, quantity and order-review journey at desktop and mobile widths.

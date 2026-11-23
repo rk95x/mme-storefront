@@ -1,0 +1,60 @@
+{
+  "schema": "mme-customer-corrections.v1",
+  "revision": "customer-functional-ux-20261027.4",
+  "sourceHash": "4750131f355b45a57fc4fd0baa9220fc6c0a14e7c9d58b8f79ca9d0ea43492d5",
+  "baseDiagnosticRelease": "0.1.32-integrated-acceptance.3",
+  "baseDeployment": "2207eeaa-b7a7-4641-9192-525264b30d33",
+  "files": [
+    {
+      "file": "connected-routing.mjs",
+      "sha256": "c3ea9402aec10ee576113ba0d1500a1f2b661f49a0f6b59aacab4ccf6bafee25"
+    },
+    {
+      "file": "recovery-routing-helper.mjs",
+      "sha256": "3ab790a147a75a459f7d9ca3d06893a26a7cf8ba49e88e76c77d4f112fc4cb5d"
+    },
+    {
+      "file": "weekend/app.js",
+      "sha256": "21c9ffbfc1882d2f1106c77070960e10f1a1ae8e31a464b6b41aba7a938f156a"
+    },
+    {
+      "file": "weekend/bootstrap.js",
+      "sha256": "85c1470448ea9d3e2ad4a0de6c2900f8f0ac4a9811f8b296366f64dcb677a9e9"
+    },
+    {
+      "file": "weekend/checkout/customer-experience.mjs",
+      "sha256": "7984477900e60755bcee9e2e73ba998eeb4a79c344bb91d1434a1ef4070c80cf"
+    },
+    {
+      "file": "weekend/checkout/index.html",
+      "sha256": "5404bfb91ad85067b1982aed5a30b1f87d2572378695318589afff1f330ea79f"
+    },
+    {
+      "file": "weekend/customer-experience.css",
+      "sha256": "bfa5360e494b530523d5a84ecf0187a301afb4573f8c7da23f00011bae8271fd"
+    },
+    {
+      "file": "weekend/customer-guidance.mjs",
+      "sha256": "fb65e3d7f4618fc9b49ccafb92d37f503ef2b8ef2dfd3da603120f40e6c56475"
+    },
+    {
+      "file": "weekend/index.html",
+      "sha256": "202243406e5b4e7b46e3998c806468ed00cd07574f50f30990131c79cf6add51"
+    },
+    {
+      "file": "weekend/welcome.mjs",
+      "sha256": "e7f22a73c1db6586d22dfffb07347f42ca02029e4577e590304530852e8ddd90"
+    },
+    {
+      "file": "customer-order-branding.mjs",
+      "sha256": "8215a93af999bfcf0c78c1796707affc621e22346c8b1f18d4961ef99ec96cc4"
+    }
+  ],
+  "geometryChanged": false,
+  "rendererChanged": false,
+  "photographicAssetsChanged": false,
+  "diagnosticCollectorsChanged": false,
+  "orderingHoldsPreserved": true,
+  "addressFirstJourneyPreserved": true,
+  "optionalEmailSavingPreserved": true
+}
